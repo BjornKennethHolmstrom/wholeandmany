@@ -1,6 +1,18 @@
 <script lang="ts">
   import { resolve } from '$app/paths';
   import { language } from '../stores/language';
+  import FurtherDiscoveries from './FurtherDiscoveries.svelte';
+  import { moments, type Moment } from '../data/discovery-model';
+  import { discoveryText } from '../data/discovery-text';
+
+  let moment = $state<Moment>('points');
+  let menu = $derived(discoveryText[$language]);
+  let momentIndex = $derived(moments.indexOf(moment));
+  function another() { moment = moments[(momentIndex + 1) % moments.length]; }
+  function chooseMoment(value: string) {
+    const found = moments.find((item) => item === value);
+    if (found) moment = found;
+  }
 
   const groupings = ['whole', 'individual', 'rows', 'columns', 'overlap', 'none'] as const;
   type Grouping = (typeof groupings)[number];
@@ -75,10 +87,27 @@
   }
 </script>
 
-<section id="discovery" class="wm-wrap discovery" aria-labelledby="discovery-title">
-  <div class="discovery-card">
+<section id="discovery" class="wm-wrap discovery" aria-labelledby="discovery-menu-title">
+  <div class="discovery-menu">
+    <div>
+      <h2 id="discovery-menu-title" class="wm-eyebrow">{t.eyebrow}</h2>
+      <span class="discovery-time">{momentIndex + 1} / {moments.length}</span>
+    </div>
+    <div class="discovery-switch">
+      <label>
+        <span class="discovery-time">{menu.choose}</span>
+        <select value={moment} onchange={(event) => chooseMoment(event.currentTarget.value)}>
+          {#each moments as item (item)}
+            <option value={item}>{menu.titles[item]}</option>
+          {/each}
+        </select>
+      </label>
+      <button type="button" onclick={another}>{menu.another} <span aria-hidden="true">→</span></button>
+    </div>
+  </div>
+  <div class="discovery-card" hidden={moment !== 'points'}>
     <div class="discovery-header">
-      <p class="wm-eyebrow">{t.eyebrow}</p>
+      <p class="wm-eyebrow">{menu.themes.points}</p>
       <span class="discovery-time">{t.duration}</span>
     </div>
     <h2 id="discovery-title">{t.title}</h2>
@@ -139,10 +168,18 @@
       <a class="wm-text-link" href="#explore">{t.browse} <span aria-hidden="true">↓</span></a>
     </div>
   </div>
+  <FurtherDiscoveries active={moment === 'points' ? null : moment} />
 </section>
 
 <style>
   .discovery { padding-block: 0 48px; scroll-margin-top: 20px; }
+  .discovery-menu { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:end; gap:12px 24px; margin-bottom:16px; }
+  .discovery-menu h2 { font-family:var(--wm-sans); font-size:13px; margin:0; }
+  .discovery-switch { display:flex; flex-wrap:wrap; align-items:end; gap:8px; max-width:100%; min-width:0; }
+  .discovery-switch label { display:grid; min-width:0; max-width:100%; gap:4px; flex:1 1 260px; }
+  .discovery-switch select { background:var(--wm-surface); color:var(--wm-ink); border:1px solid var(--wm-control-line); border-radius:9px; font:inherit; font-size:14px; padding:10px; min-height:48px; max-width:100%; width:340px; min-width:0; }
+  .discovery-switch button { padding-inline:14px; }
+  .discovery-card[hidden] { display:none !important; }
   .discovery-card {
     background: var(--wm-surface);
     border: 1px solid var(--wm-closing-line);
@@ -169,6 +206,9 @@
   .discovery-reflection p { color: var(--wm-muted); font-size: 15px; margin: 0; }
   .discovery-footer { border-top: 1px solid var(--wm-line); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px 20px; padding-top: 20px; margin-top: 24px; }
   @media (max-width: 760px) {
+    .discovery-switch { width: 100%; }
+    .discovery-switch label { flex-basis: 100%; }
+    .discovery-switch select { width: 100%; }
     .discovery-grid { grid-template-columns: minmax(0, 1fr); gap: 20px; }
     .discovery-figure svg { max-width: 260px; }
     .discovery-reflection { min-height: 104px; }
