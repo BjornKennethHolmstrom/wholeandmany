@@ -1,0 +1,27 @@
+/* Shared experiment primitives: inherit Foundation v0.2 semantic theme tokens. */
+.wm-experiment { max-width:1100px; padding-block:clamp(28px,5vw,64px) 80px; }
+.wm-experiment-body { min-width:0; max-width:960px; margin-inline:auto; }
+.wm-experiment .wm-panel { min-width:0; background:var(--wm-surface); border:1px solid var(--wm-line); border-radius:18px; padding:clamp(16px,3vw,30px); overflow-wrap:anywhere; }
+.wm-experiment .wm-experiment-hero { background:var(--wm-tint); padding:clamp(20px,4vw,40px); }
+.wm-experiment .wm-lens { padding:20px; }
+.wm-experiment .wm-muted { color:var(--wm-muted); }
+.wm-experiment .wm-accent { color:var(--wm-accent); }
+.wm-experiment .wm-border { border-color:var(--wm-line); }
+.wm-experiment nav a, .wm-experiment summary { color:var(--wm-accent); text-decoration:underline; text-underline-offset:4px; }
+.wm-experiment h1 { font-size:clamp(36px,5vw,58px); letter-spacing:-.035em; }
+.wm-experiment h2 { font-size:clamp(25px,3vw,32px); margin-bottom:8px; }
+.wm-experiment h3 { font-size:21px; }
+.wm-experiment .wm-choice, .wm-experiment .wm-field { background:var(--wm-surface); color:var(--wm-ink); border:1px solid var(--wm-control-line); border-radius:10px; padding:10px 14px; max-width:100%; font-family:var(--wm-sans); }
+.wm-experiment .wm-choice { cursor:pointer; font-weight:550; text-align:left; }
+.wm-experiment .wm-choice:hover { background:var(--wm-surface-raised); }
+.wm-experiment .wm-choice[aria-pressed=true] { background:var(--wm-button-bg); color:var(--wm-button-fg); border-color:var(--wm-button-bg); }
+.wm-experiment .wm-field { display:block; width:100%; min-width:0; }
+.wm-experiment textarea.wm-field { resize:vertical; }
+.wm-experiment :is(input[type=checkbox],input[type=radio]) { flex:none; width:1.05rem; height:1.05rem; accent-color:var(--wm-accent); }
+.wm-experiment .wm-reference { background:var(--wm-tint); border:1px solid var(--wm-line); padding:16px; border-radius:12px; }
+.wm-experiment .wm-threshold { color:var(--wm-distinction); background:var(--wm-distinction-tint); font-weight:700; }
+.wm-experiment summary:focus-visible { outline:3px solid var(--wm-focus); outline-offset:4px; }
+.wm-experiment .wm-wing-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
+.wm-experiment .wm-case-link { display:block; padding:10px 12px; color:var(--wm-accent); background:var(--wm-surface-raised); border:1px solid var(--wm-line); border-radius:8px; font-size:14px; text-decoration:underline; text-underline-offset:3px; }
+.wm-experiment .wm-case-link:hover { background:var(--wm-tint); }
+@media (max-width:680px) { .wm-experiment .wm-wing-grid { grid-template-columns:1fr; } }

@@ -1,0 +1,1702 @@
+{
+  "en": {
+    "title": "Paradox Playground",
+    "subtitle": "Explore the creative tension between opposites.",
+    "intro": "Some tensions dissolve when we change our perspective. Some become a source of creativity. Others ask us to make a difficult choice. There is no ideal balance or maturity score here.",
+    "lab": "Perspective Lab",
+    "choose": "Choose a tension",
+    "two": "Two things can matter at once",
+    "protect": "What this protects",
+    "shadow": "When taken too far",
+    "turn": "Turn the situation",
+    "turnHint": "Change the circumstances without changing the values. Does your preferred approach still work?",
+    "compare": "Try two approaches",
+    "compareHint": "Compare two possible responses. These are qualitative illustrations, not predictions or scores.",
+    "approachA": "First approach",
+    "approachB": "Second approach",
+    "gain": "What it could protect",
+    "cost": "What it could cost",
+    "test": "What would need to be true?",
+    "same": "Choose two different approaches to see the contrast.",
+    "moves": "Ways through a tension",
+    "movesHint": "These are invitations, not a sequence or hierarchy. You can use more than one, or none.",
+    "reflection": "Make it your own",
+    "notesHint": "What becomes possible? What remains unresolved? Try a different approach or imagine one that is not listed.",
+    "response": "My response or new possibility",
+    "residual": "What cannot be reconciled (yet)? Who bears the cost?",
+    "evidence": "What could change my mind?",
+    "export": "Show reflection to copy",
+    "reset": "Clear notes for this tension",
+    "privacy": "Notes remain in this page while you switch tensions or languages. Reloading clears them. This tool adds no submission or storage of notes.",
+    "notice": "A philosophical sandbox, not a psychological assessment or a decision algorithm. All scenarios are fictional. The two poles are not exhaustive; rights, consent, power and material limits still matter.",
+    "situation": "Situation",
+    "context": "Context",
+    "footer": "Sometimes integration changes the question. Sometimes integrity means accepting that no synthesis is available.",
+    "movesList": [
+      [
+        "Both / and",
+        "Find a design that protects both values, without pretending there are no costs."
+      ],
+      [
+        "Sequence",
+        "Give different values priority at different moments, with explicit transitions."
+      ],
+      [
+        "Different scales",
+        "Let each value operate where it makes sense: person, group, institution or ecosystem."
+      ],
+      [
+        "Redesign",
+        "Change the constraints that created the conflict, if that is feasible."
+      ],
+      [
+        "Choose with care",
+        "When values genuinely conflict, name the loss, protect those affected, and stay open to revision."
+      ]
+    ],
+    "cases": [
+      {
+        "id": "freedom",
+        "title": "Freedom ↔ safety",
+        "situation": "A community arts festival offers open access to its courtyard. Organizers want visitors to feel welcome while preventing dangerous overcrowding.",
+        "poles": [
+          [
+            "Freedom",
+            "Spontaneity, access and trust.",
+            "Unrestricted entry can expose people to risks they did not choose."
+          ],
+          [
+            "Safety",
+            "Physical security and confidence that help is available.",
+            "Controls can become intrusive, exclusionary or needlessly rigid."
+          ]
+        ],
+        "contexts": [
+          {
+            "id": "0",
+            "title": "Room to breathe",
+            "description": "The venue has spare capacity, clear exits and trained volunteers."
+          },
+          {
+            "id": "1",
+            "title": "A bottleneck",
+            "description": "A second exit becomes unavailable, and the remaining exit has a verified lower safe capacity."
+          }
+        ],
+        "approaches": [
+          {
+            "id": "0",
+            "name": "Keep access open",
+            "move": "Prioritize openness",
+            "outcomes": [
+              {
+                "gain": "Visitors can come and go easily.",
+                "cost": "Unexpected crowding still needs a response.",
+                "test": "Can volunteers detect and prevent unsafe crowding?"
+              },
+              {
+                "gain": "Visitors retain easy access in the short term.",
+                "cost": "Entry beyond verified capacity endangers others; this is not a feasible option if the limit cannot be enforced.",
+                "test": "Can open entry coexist with an enforceable safe capacity?"
+              }
+            ]
+          },
+          {
+            "id": "1",
+            "name": "Limit entry",
+            "move": "Prioritize protection",
+            "outcomes": [
+              {
+                "gain": "Capacity is predictable.",
+                "cost": "Unnecessary queues may exclude people with limited time or mobility.",
+                "test": "Is a restriction proportionate to the actual risk?"
+              },
+              {
+                "gain": "A hard capacity limit protects evacuation access.",
+                "cost": "Some people miss the event unless there is another opportunity.",
+                "test": "Are limits enforced fairly and are accessible waiting arrangements available?"
+              }
+            ]
+          },
+          {
+            "id": "2",
+            "name": "Open access with live capacity checks",
+            "move": "Both / and",
+            "outcomes": [
+              {
+                "gain": "Spontaneity is retained until space becomes scarce.",
+                "cost": "Monitoring requires trained people and clear signals.",
+                "test": "Can counts be kept reliable without collecting personal information?"
+              },
+              {
+                "gain": "Admission can stop at the lower verified limit.",
+                "cost": "Queues and interruptions remain; monitoring must never substitute for the hard limit.",
+                "test": "Can the lower limit be enforced before the courtyard fills?"
+              }
+            ]
+          },
+          {
+            "id": "3",
+            "name": "Move activities into more spaces",
+            "move": "Redesign",
+            "outcomes": [
+              {
+                "gain": "More room may make entry restrictions unnecessary.",
+                "cost": "Extra spaces require staffing and resources.",
+                "test": "Are additional accessible spaces actually available?"
+              },
+              {
+                "gain": "Separating activities may reduce pressure on the bottleneck.",
+                "cost": "Relocation takes time; unsafe entry cannot continue while arranging it.",
+                "test": "Can alternative venues operate safely before reopening?"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "belonging",
+        "title": "Individuality ↔ belonging",
+        "situation": "A community choir wants a shared repertoire and a place for members to express their individual musical ideas.",
+        "poles": [
+          [
+            "Individuality",
+            "Authenticity, experimentation and personal expression.",
+            "Unchecked individual preferences can crowd out others or undermine shared commitments."
+          ],
+          [
+            "Belonging",
+            "Trust, shared identity and the joy of creating together.",
+            "Pressure to conform can silence unfamiliar voices."
+          ]
+        ],
+        "contexts": [
+          {
+            "id": "0",
+            "title": "An open rehearsal",
+            "description": "The group has time to experiment and no imminent performance."
+          },
+          {
+            "id": "1",
+            "title": "A performance tomorrow",
+            "description": "The choir has a promised program and one short rehearsal left."
+          }
+        ],
+        "approaches": [
+          {
+            "id": "0",
+            "name": "Give each singer a solo choice",
+            "move": "Prioritize expression",
+            "outcomes": [
+              {
+                "gain": "Members can bring their musical identities into the room.",
+                "cost": "Time and confidence are unevenly distributed.",
+                "test": "Can quieter members opt in without pressure?"
+              },
+              {
+                "gain": "A few singers gain expressive freedom.",
+                "cost": "Last-minute changes may jeopardize the agreed performance.",
+                "test": "Can changes fit within the time and commitments already made?"
+              }
+            ]
+          },
+          {
+            "id": "1",
+            "name": "Stick to the common repertoire",
+            "move": "Prioritize belonging",
+            "outcomes": [
+              {
+                "gain": "Members build a common musical foundation.",
+                "cost": "The group may miss new ideas.",
+                "test": "Is the common repertoire open to later revision?"
+              },
+              {
+                "gain": "The choir can focus on its shared commitment.",
+                "cost": "Individual ideas must wait and some may feel unheard.",
+                "test": "Can the group offer a credible later opportunity to revisit them?"
+              }
+            ]
+          },
+          {
+            "id": "2",
+            "name": "Reserve part of rehearsal for experiments",
+            "move": "Sequence",
+            "outcomes": [
+              {
+                "gain": "Both shared practice and individual creativity get protected time.",
+                "cost": "Less time is available for each.",
+                "test": "Is the allocation agreed and flexible enough?"
+              },
+              {
+                "gain": "A very short optional experiment could preserve some room for expression.",
+                "cost": "Even a small diversion may cost crucial rehearsal time.",
+                "test": "Is there actually spare time after essential practice?"
+              }
+            ]
+          },
+          {
+            "id": "3",
+            "name": "Create a separate improvisation group",
+            "move": "Different scales",
+            "outcomes": [
+              {
+                "gain": "People can choose a setting that suits them.",
+                "cost": "Separate groups can fragment community and require more coordination.",
+                "test": "Can members move between groups without stigma or exclusion?"
+              },
+              {
+                "gain": "Tomorrow’s program stays intact while experimentation has a future home.",
+                "cost": "This does not satisfy the wish to express oneself in tomorrow’s performance.",
+                "test": "Is the new group genuinely supported, rather than a way to sideline dissent?"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cooperation",
+        "title": "Competition ↔ cooperation",
+        "situation": "A makerspace hosts a design challenge: teams build low-cost tools using shared equipment and knowledge.",
+        "poles": [
+          [
+            "Competition",
+            "Challenge, excellence, motivation and diverse experiments.",
+            "Winning can become more important than learning or other people’s needs."
+          ],
+          [
+            "Cooperation",
+            "Shared knowledge, mutual support and collective capability.",
+            "Group pressures can hide disagreement or reduce independent initiative."
+          ]
+        ],
+        "contexts": [
+          {
+            "id": "0",
+            "title": "Plentiful equipment",
+            "description": "Several workstations are available, and learning is the main purpose."
+          },
+          {
+            "id": "1",
+            "title": "A scarce machine",
+            "description": "Only one machine can complete the final parts; there is not enough time for every team to use it fully."
+          }
+        ],
+        "approaches": [
+          {
+            "id": "0",
+            "name": "Give prizes to the best design",
+            "move": "Prioritize competition",
+            "outcomes": [
+              {
+                "gain": "Teams may try ambitious and different designs.",
+                "cost": "Teams may hoard discoveries or start with unequal advantages.",
+                "test": "Can the challenge account for unequal access and reward learning?"
+              },
+              {
+                "gain": "Teams have a clear goal.",
+                "cost": "Winning may depend on control of the machine rather than design quality.",
+                "test": "Can access be allocated independently of competitive advantage?"
+              }
+            ]
+          },
+          {
+            "id": "1",
+            "name": "Build one shared design",
+            "move": "Prioritize cooperation",
+            "outcomes": [
+              {
+                "gain": "Knowledge and materials can be pooled.",
+                "cost": "An early consensus may suppress promising alternatives.",
+                "test": "Can dissenting ideas be tried before committing?"
+              },
+              {
+                "gain": "The group can coordinate scarce machine time around one design.",
+                "cost": "Some teams lose the chance to develop their own ideas.",
+                "test": "Is there a fair way to choose the design and acknowledge contributions?"
+              }
+            ]
+          },
+          {
+            "id": "2",
+            "name": "Compete in designs, share tools and lessons",
+            "move": "Both / and",
+            "outcomes": [
+              {
+                "gain": "Independent exploration and collective learning can reinforce each other.",
+                "cost": "Sharing takes time and rules are needed.",
+                "test": "Do participants trust that sharing will not unfairly penalize them?"
+              },
+              {
+                "gain": "Sharing may improve designs before using the machine.",
+                "cost": "The bottleneck remains; a fair allocation or reduced scope is still necessary.",
+                "test": "Can designs be tested without full machine access?"
+              }
+            ]
+          },
+          {
+            "id": "3",
+            "name": "Change the challenge: reward complementary modules",
+            "move": "Redesign",
+            "outcomes": [
+              {
+                "gain": "Different teams can develop parts that fit together.",
+                "cost": "Interfaces constrain creative freedom and take coordination.",
+                "test": "Can modules be independently useful and interoperable?"
+              },
+              {
+                "gain": "Fewer machine-intensive components might fit the time.",
+                "cost": "A late redesign may waste work already done.",
+                "test": "Can the new design really reduce machine use before the deadline?"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "acceptance",
+        "title": "Acceptance ↔ transformation",
+        "situation": "A community garden has been designed around water-intensive plants. A long dry period prompts gardeners to reconsider what they want the garden to be.",
+        "poles": [
+          [
+            "Acceptance",
+            "Recognition of reality, limits, grief and what is already present.",
+            "Acceptance can become resignation when change is possible."
+          ],
+          [
+            "Transformation",
+            "Imagination, agency and the possibility of a different future.",
+            "Constant striving can deny real limits or destroy what deserves care."
+          ]
+        ],
+        "contexts": [
+          {
+            "id": "0",
+            "title": "A dry summer",
+            "description": "Water remains available within a modest agreed budget; the next season is uncertain."
+          },
+          {
+            "id": "1",
+            "title": "A strict water limit",
+            "description": "A binding local water limit leaves too little water for the existing planting plan."
+          }
+        ],
+        "approaches": [
+          {
+            "id": "0",
+            "name": "Accept a smaller garden",
+            "move": "Honor limits",
+            "outcomes": [
+              {
+                "gain": "Gardeners can reduce demand and preserve energy for future seasons.",
+                "cost": "Some beloved plants or shared aspirations may be lost.",
+                "test": "Which parts matter most and can realistically be sustained?"
+              },
+              {
+                "gain": "The plan can stay within the binding limit.",
+                "cost": "The garden may change substantially; loss deserves acknowledgment.",
+                "test": "Can essential care and fair allocation be maintained within the limit?"
+              }
+            ]
+          },
+          {
+            "id": "1",
+            "name": "Invest in more efficient irrigation",
+            "move": "Pursue transformation",
+            "outcomes": [
+              {
+                "gain": "A better system could retain more of the garden while reducing water use.",
+                "cost": "It needs money, labor and realistic savings estimates.",
+                "test": "Will the installation save enough water in practice?"
+              },
+              {
+                "gain": "Efficiency might protect part of the planting.",
+                "cost": "Efficiency cannot create water beyond the limit; the existing plan may still be infeasible.",
+                "test": "Are savings sufficient under the actual limit, not just an optimistic forecast?"
+              }
+            ]
+          },
+          {
+            "id": "2",
+            "name": "Protect some plants, redesign the rest",
+            "move": "Both / and",
+            "outcomes": [
+              {
+                "gain": "Continuity and experimentation can coexist.",
+                "cost": "Choosing what to preserve can cause disagreement.",
+                "test": "Can the group agree on criteria and review the results?"
+              },
+              {
+                "gain": "A smaller protected area and drought-tolerant planting might fit the limit.",
+                "cost": "Some plants must still be relinquished if water is insufficient.",
+                "test": "Does the revised budget meet the hard limit?"
+              }
+            ]
+          },
+          {
+            "id": "3",
+            "name": "Observe first, experiment in a small plot",
+            "move": "Sequence",
+            "outcomes": [
+              {
+                "gain": "The garden becomes a place of learning before major changes.",
+                "cost": "Waiting may delay improvements.",
+                "test": "Can the group learn enough within the remaining season?"
+              },
+              {
+                "gain": "A compliant pilot can teach the group about a new future.",
+                "cost": "Immediate reductions are still necessary; observation cannot postpone them.",
+                "test": "Can the pilot operate within the limit from the first day?"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "unity",
+        "title": "Unity ↔ diversity",
+        "situation": "A network of local communities wants to share a fund and exchange knowledge while preserving distinct languages, customs and ways of organizing.",
+        "poles": [
+          [
+            "Unity",
+            "Solidarity, mutual obligations and the ability to act together.",
+            "Uniformity may erase meaningful differences or concentrate authority."
+          ],
+          [
+            "Diversity",
+            "Local knowledge, cultural expression and experimentation.",
+            "Fragmentation may leave people without support or make shared commitments difficult."
+          ]
+        ],
+        "contexts": [
+          {
+            "id": "0",
+            "title": "Shared abundance",
+            "description": "The communities have enough resources to contribute to the fund and time to negotiate."
+          },
+          {
+            "id": "1",
+            "title": "Uneven need",
+            "description": "One community faces a sudden shortage, and the common fund cannot cover every request."
+          }
+        ],
+        "approaches": [
+          {
+            "id": "0",
+            "name": "Adopt common rules",
+            "move": "Prioritize unity",
+            "outcomes": [
+              {
+                "gain": "Predictable contributions and obligations make cooperation easier.",
+                "cost": "A single rule may disregard local conditions.",
+                "test": "Can communities contest or amend the rules?"
+              },
+              {
+                "gain": "A common allocation rule can organize an urgent response.",
+                "cost": "Equal contributions may burden poorer communities disproportionately.",
+                "test": "Does the allocation reflect needs and capacity, not just formal equality?"
+              }
+            ]
+          },
+          {
+            "id": "1",
+            "name": "Leave decisions local",
+            "move": "Prioritize diversity",
+            "outcomes": [
+              {
+                "gain": "Communities can experiment with arrangements suited to them.",
+                "cost": "Shared projects may lack reliable support.",
+                "test": "Which commitments require coordination across boundaries?"
+              },
+              {
+                "gain": "Local knowledge helps each community respond to its own needs.",
+                "cost": "The community with the greatest need may lack enough resources.",
+                "test": "Is there a credible mechanism for mutual aid?"
+              }
+            ]
+          },
+          {
+            "id": "2",
+            "name": "Agree on a shared floor, allow local variation",
+            "move": "Different scales",
+            "outcomes": [
+              {
+                "gain": "Common guarantees can coexist with different practices.",
+                "cost": "Negotiating the boundaries takes time.",
+                "test": "What minimum protections are genuinely shared?"
+              },
+              {
+                "gain": "A shared emergency rule can protect urgent needs while leaving other choices local.",
+                "cost": "Scarcity may still require rejecting some claims.",
+                "test": "Who decides priorities, and how can affected people appeal?"
+              }
+            ]
+          },
+          {
+            "id": "3",
+            "name": "Build a rotating solidarity forum",
+            "move": "Redesign",
+            "outcomes": [
+              {
+                "gain": "Communities exchange knowledge without one permanent center.",
+                "cost": "Rotation may reduce continuity and accountability.",
+                "test": "Can records and responsibilities survive rotation?"
+              },
+              {
+                "gain": "A trusted forum may coordinate a transparent temporary allocation.",
+                "cost": "A new process cannot create resources that are absent.",
+                "test": "Is a timely, accountable decision possible with the existing fund?"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "knowing",
+        "title": "Knowing ↔ not knowing",
+        "situation": "A local group notices fewer pollinating insects in its park. Members must decide what to investigate and whether to change their gardening practices.",
+        "poles": [
+          [
+            "Knowing",
+            "Reliable evidence, shared understanding and grounds for action.",
+            "Confidence may harden into certainty beyond the available evidence."
+          ],
+          [
+            "Not knowing",
+            "Curiosity, humility and openness to unexpected explanations.",
+            "Endless doubt may prevent learning from good evidence or taking timely action."
+          ]
+        ],
+        "contexts": [
+          {
+            "id": "0",
+            "title": "Time to investigate",
+            "description": "Observations are sparse, and there is time for a season of low-risk experimentation."
+          },
+          {
+            "id": "1",
+            "title": "An imminent decision",
+            "description": "A maintenance contract must be renewed soon; the cause remains uncertain."
+          }
+        ],
+        "approaches": [
+          {
+            "id": "0",
+            "name": "Act on the leading explanation",
+            "move": "Prioritize knowing",
+            "outcomes": [
+              {
+                "gain": "A clear hypothesis gives the group something concrete to test.",
+                "cost": "A favored explanation may crowd out alternatives.",
+                "test": "What evidence would contradict the hypothesis?"
+              },
+              {
+                "gain": "A plausible explanation can guide a timely, reversible change.",
+                "cost": "An incorrect assumption may waste resources or harm habitat.",
+                "test": "Is the action low-risk even if the explanation is wrong?"
+              }
+            ]
+          },
+          {
+            "id": "1",
+            "name": "Keep the question open",
+            "move": "Prioritize not knowing",
+            "outcomes": [
+              {
+                "gain": "Alternative explanations and overlooked observations get attention.",
+                "cost": "Without a plan, uncertainty may simply persist.",
+                "test": "What observations would help distinguish the alternatives?"
+              },
+              {
+                "gain": "The group avoids overstating what it knows.",
+                "cost": "A missed decision can lock in an unsuitable contract.",
+                "test": "What is the cost of postponement?"
+              }
+            ]
+          },
+          {
+            "id": "2",
+            "name": "Act provisionally and test",
+            "move": "Both / and",
+            "outcomes": [
+              {
+                "gain": "Small trials can produce evidence while leaving other explanations open.",
+                "cost": "Monitoring requires sustained attention and a meaningful comparison.",
+                "test": "Can the group compare results against an unchanged area?"
+              },
+              {
+                "gain": "Reversible habitat-friendly measures may be useful across several plausible explanations.",
+                "cost": "Not every contract change is reversible or equally beneficial.",
+                "test": "Which options are robust across plausible causes?"
+              }
+            ]
+          },
+          {
+            "id": "3",
+            "name": "Negotiate a learning contract",
+            "move": "Redesign",
+            "outcomes": [
+              {
+                "gain": "The group can build monitoring and review into routine maintenance.",
+                "cost": "Flexibility may cost more and require new skills.",
+                "test": "Can the contractor collect usable observations?"
+              },
+              {
+                "gain": "A review clause may allow later adjustments as knowledge improves.",
+                "cost": "The contractor may refuse, and urgent choices remain.",
+                "test": "Can revisions be made in time and at a feasible cost?"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "effort",
+        "title": "Effort ↔ surrender",
+        "situation": "A musician wants to rediscover the joy of playing after a period of practicing mainly to improve. They wonder how to relate to ambition, discipline and spontaneous expression.",
+        "poles": [
+          [
+            "Effort",
+            "Craft, commitment and the ability to develop skills over time.",
+            "Practice can become rigid or turn every experience into a performance test."
+          ],
+          [
+            "Surrender",
+            "Receptivity, rest and allowing expression to emerge without force.",
+            "Letting go can become avoidance of meaningful commitments or difficult learning."
+          ]
+        ],
+        "contexts": [
+          {
+            "id": "0",
+            "title": "Free exploration",
+            "description": "There is no performance scheduled, and the musician has room to experiment."
+          },
+          {
+            "id": "1",
+            "title": "A shared commitment",
+            "description": "A small ensemble has agreed to perform together soon and depends on everyone being prepared."
+          }
+        ],
+        "approaches": [
+          {
+            "id": "0",
+            "name": "Follow a structured practice plan",
+            "move": "Prioritize effort",
+            "outcomes": [
+              {
+                "gain": "Regular practice can restore familiarity and reveal progress.",
+                "cost": "Targets may crowd out curiosity and play.",
+                "test": "Does practice leave room for enjoyment and rest?"
+              },
+              {
+                "gain": "Preparation can honor the agreement with the ensemble.",
+                "cost": "Over-practice or rigid targets may make playing less sustainable.",
+                "test": "What preparation is actually necessary for the shared performance?"
+              }
+            ]
+          },
+          {
+            "id": "1",
+            "name": "Play only when inspired",
+            "move": "Prioritize surrender",
+            "outcomes": [
+              {
+                "gain": "Spontaneous playing may reconnect the musician with intrinsic enjoyment.",
+                "cost": "Some desired skills may develop more slowly.",
+                "test": "Is the absence of practice freeing, or does something important remain unaddressed?"
+              },
+              {
+                "gain": "Unforced expression may help the musician find a more authentic musical contribution.",
+                "cost": "Other musicians may be left carrying the preparation burden.",
+                "test": "Can expectations be renegotiated with the group rather than silently abandoned?"
+              }
+            ]
+          },
+          {
+            "id": "2",
+            "name": "Alternate craft and free play",
+            "move": "Sequence",
+            "outcomes": [
+              {
+                "gain": "Short periods of deliberate practice can support open-ended improvisation.",
+                "cost": "Even a flexible routine can become another obligation.",
+                "test": "Can the structure change when it stops serving its purpose?"
+              },
+              {
+                "gain": "Focused rehearsal can meet shared commitments while free playing preserves discovery.",
+                "cost": "Limited time may leave less room for each activity.",
+                "test": "Which commitments are essential, and which can be released?"
+              }
+            ]
+          },
+          {
+            "id": "3",
+            "name": "Change what counts as success",
+            "move": "Redesign",
+            "outcomes": [
+              {
+                "gain": "Attention shifts from constant improvement to listening, connection and discovery.",
+                "cost": "Some technical ambitions may need to be postponed.",
+                "test": "Does the new aim reflect what the musician actually values?"
+              },
+              {
+                "gain": "The ensemble could agree to a simpler or more improvisational program.",
+                "cost": "Others may prefer the original program and have legitimate expectations.",
+                "test": "Can changes be agreed together without shifting costs unfairly?"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "order",
+        "title": "Order ↔ chaos",
+        "situation": "A shared arts space wants to encourage unexpected collaborations while keeping equipment accessible, activities coordinated and the space welcoming.",
+        "poles": [
+          [
+            "Order",
+            "Reliability, continuity and predictable access.",
+            "Too much structure can inhibit experiments and favor established participants."
+          ],
+          [
+            "Chaos",
+            "Surprise, emergence and openness to unconventional combinations.",
+            "Unbounded disorder can exclude people who need predictability or leave essential work undone."
+          ]
+        ],
+        "contexts": [
+          {
+            "id": "0",
+            "title": "An open studio",
+            "description": "There is spare space and equipment, and no public event is imminent."
+          },
+          {
+            "id": "1",
+            "title": "A crowded exhibition",
+            "description": "A public exhibition is approaching; several groups need the same room and equipment."
+          }
+        ],
+        "approaches": [
+          {
+            "id": "0",
+            "name": "Set schedules and clear procedures",
+            "move": "Prioritize order",
+            "outcomes": [
+              {
+                "gain": "Predictable access helps participants plan.",
+                "cost": "Unused reservations can block spontaneous encounters.",
+                "test": "Can unused slots be released easily?"
+              },
+              {
+                "gain": "A schedule can reduce conflicts and protect exhibition preparation.",
+                "cost": "Rigid allocations may overlook unforeseen needs.",
+                "test": "Is there a transparent way to request changes?"
+              }
+            ]
+          },
+          {
+            "id": "1",
+            "name": "Let activities emerge freely",
+            "move": "Prioritize emergence",
+            "outcomes": [
+              {
+                "gain": "Unexpected collaborations may flourish.",
+                "cost": "Confident participants may dominate shared space.",
+                "test": "Can quieter participants gain access without having to compete socially?"
+              },
+              {
+                "gain": "Spontaneous ideas can enliven the exhibition.",
+                "cost": "Uncoordinated use may prevent promised work from being completed.",
+                "test": "Which commitments cannot be left to chance?"
+              }
+            ]
+          },
+          {
+            "id": "2",
+            "name": "Protect a structured core and an open fringe",
+            "move": "Different scales",
+            "outcomes": [
+              {
+                "gain": "Essential routines coexist with flexible space for discovery.",
+                "cost": "The boundary can become arbitrary or unequal.",
+                "test": "Who can use the open area, and on what terms?"
+              },
+              {
+                "gain": "Reserved preparation slots can coexist with some experimental time.",
+                "cost": "Scarce room and equipment still impose limits.",
+                "test": "Is there enough capacity for both uses without displacing others?"
+              }
+            ]
+          },
+          {
+            "id": "3",
+            "name": "Create lightweight rules that adapt",
+            "move": "Redesign",
+            "outcomes": [
+              {
+                "gain": "Participants can revise simple rules as they learn what works.",
+                "cost": "Frequent changes may undermine predictability.",
+                "test": "Can changes be documented and communicated clearly?"
+              },
+              {
+                "gain": "A temporary coordination plan can respond to changing needs.",
+                "cost": "Last-minute revision consumes time and can destabilize commitments.",
+                "test": "Which rules must stay fixed until the exhibition ends?"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "sv": {
+    "title": "Paradoxverkstaden",
+    "subtitle": "Utforska den skapande spänningen mellan motsatser.",
+    "intro": "Vissa spänningar upplöses när vi byter perspektiv. Andra blir en källa till kreativitet. Ytterligare andra kräver svåra val. Här finns ingen ideal balans eller poäng för mognad.",
+    "lab": "Perspektivlabbet",
+    "choose": "Välj en spänning",
+    "two": "Två saker kan vara viktiga samtidigt",
+    "protect": "Vad detta värnar",
+    "shadow": "När det drivs för långt",
+    "turn": "Vänd på situationen",
+    "turnHint": "Ändra omständigheterna utan att ändra värdena. Håller ditt föredragna tillvägagångssätt fortfarande?",
+    "compare": "Pröva två tillvägagångssätt",
+    "compareHint": "Jämför två möjliga svar. Det här är kvalitativa illustrationer, inte prognoser eller poäng.",
+    "approachA": "Första tillvägagångssättet",
+    "approachB": "Andra tillvägagångssättet",
+    "gain": "Vad det kan värna",
+    "cost": "Vad det kan kosta",
+    "test": "Vad skulle behöva vara sant?",
+    "same": "Välj två olika tillvägagångssätt för att se kontrasten.",
+    "moves": "Vägar genom en spänning",
+    "movesHint": "Det här är inbjudningar, inte en ordningsföljd eller hierarki. Använd flera, ett eller inget av dem.",
+    "reflection": "Gör det till ditt eget",
+    "notesHint": "Vad blir möjligt? Vad förblir olöst? Pröva ett annat tillvägagångssätt eller föreställ dig ett som inte finns med.",
+    "response": "Mitt svar eller en ny möjlighet",
+    "residual": "Vad går inte att förena (ännu)? Vem bär kostnaden?",
+    "evidence": "Vad skulle kunna få mig att ändra uppfattning?",
+    "export": "Visa reflektion för kopiering",
+    "reset": "Rensa anteckningar för denna spänning",
+    "privacy": "Anteckningarna finns kvar på sidan när du byter spänning eller språk. De försvinner vid omladdning. Verktyget skickar inte in eller sparar anteckningar.",
+    "notice": "En filosofisk lekplats, inte ett psykologiskt test eller en beslutsalgoritm. Alla scenarier är fiktiva. De två polerna är inte uttömmande; rättigheter, samtycke, makt och materiella gränser spelar fortfarande roll.",
+    "situation": "Situation",
+    "context": "Omständigheter",
+    "footer": "Ibland förändrar integration själva frågan. Ibland innebär integritet att acceptera att ingen syntes står till buds.",
+    "movesList": [
+      [
+        "Både och",
+        "Hitta en utformning som värnar båda värdena utan att låtsas att det är kostnadsfritt."
+      ],
+      [
+        "Olika tidpunkter",
+        "Ge olika värden företräde vid olika tillfällen, med tydliga övergångar."
+      ],
+      [
+        "Olika skalor",
+        "Låt varje värde verka där det passar: individ, grupp, institution eller ekosystem."
+      ],
+      [
+        "Nya förutsättningar",
+        "Förändra de villkor som skapade konflikten, om det är möjligt."
+      ],
+      [
+        "Välj med omsorg",
+        "När värden faktiskt står i konflikt: synliggör förlusten, skydda dem som påverkas och var beredd att ompröva."
+      ]
+    ],
+    "cases": [
+      {
+        "id": "freedom",
+        "title": "Frihet ↔ trygghet",
+        "situation": "En lokal konstfestival har öppet tillträde till sin innergård. Arrangörerna vill att besökarna ska känna sig välkomna och samtidigt förhindra farlig trängsel.",
+        "poles": [
+          [
+            "Frihet",
+            "Spontanitet, tillgänglighet och tillit.",
+            "Fritt tillträde kan utsätta människor för risker de inte själva valt."
+          ],
+          [
+            "Trygghet",
+            "Fysisk säkerhet och tillit till att hjälp finns.",
+            "Kontroller kan bli påträngande, utestängande eller onödigt rigida."
+          ]
+        ],
+        "contexts": [
+          {
+            "id": "0",
+            "title": "Gott om utrymme",
+            "description": "Platsen har ledig kapacitet, tydliga utgångar och utbildade volontärer."
+          },
+          {
+            "id": "1",
+            "title": "En flaskhals",
+            "description": "En andra utgång blir obrukbar, och den återstående utgången innebär en verifierad lägre säker kapacitet."
+          }
+        ],
+        "approaches": [
+          {
+            "id": "0",
+            "name": "Behåll fritt tillträde",
+            "move": "Prioritera öppenhet",
+            "outcomes": [
+              {
+                "gain": "Besökarna kan enkelt komma och gå.",
+                "cost": "Oväntad trängsel behöver ändå hanteras.",
+                "test": "Kan volontärerna upptäcka och förhindra farlig trängsel?"
+              },
+              {
+                "gain": "Besökarna behåller enkelt tillträde på kort sikt.",
+                "cost": "Tillträde utöver säker kapacitet utsätter andra för fara; om gränsen inte kan upprätthållas är alternativet inte genomförbart.",
+                "test": "Kan fritt tillträde förenas med en säker kapacitetsgräns som kan upprätthållas?"
+              }
+            ]
+          },
+          {
+            "id": "1",
+            "name": "Begränsa insläppet",
+            "move": "Prioritera skydd",
+            "outcomes": [
+              {
+                "gain": "Kapaciteten blir förutsägbar.",
+                "cost": "Onödiga köer kan utestänga personer med begränsad tid eller rörlighet.",
+                "test": "Står begränsningen i proportion till den faktiska risken?"
+              },
+              {
+                "gain": "En fast kapacitetsgräns värnar möjligheten till utrymning.",
+                "cost": "Vissa missar evenemanget om det inte finns andra tillfällen.",
+                "test": "Tillämpas gränsen rättvist och finns tillgängliga väntemöjligheter?"
+              }
+            ]
+          },
+          {
+            "id": "2",
+            "name": "Öppet tillträde med löpande kapacitetskontroll",
+            "move": "Både och",
+            "outcomes": [
+              {
+                "gain": "Spontaniteten bevaras tills utrymmet blir knappt.",
+                "cost": "Kontrollen kräver utbildade personer och tydliga signaler.",
+                "test": "Kan antalet följas tillförlitligt utan att samla in personuppgifter?"
+              },
+              {
+                "gain": "Insläppet kan stoppas vid den lägre verifierade gränsen.",
+                "cost": "Köer och avbrott kvarstår; övervakning får aldrig ersätta en fast gräns.",
+                "test": "Kan den lägre gränsen upprätthållas innan gården fylls?"
+              }
+            ]
+          },
+          {
+            "id": "3",
+            "name": "Sprid aktiviteterna till fler platser",
+            "move": "Nya förutsättningar",
+            "outcomes": [
+              {
+                "gain": "Mer utrymme kan göra insläppsbegränsningar onödiga.",
+                "cost": "Fler platser kräver bemanning och resurser.",
+                "test": "Finns faktiskt fler tillgängliga platser?"
+              },
+              {
+                "gain": "Uppdelade aktiviteter kan avlasta flaskhalsen.",
+                "cost": "Flytt tar tid; osäkert insläpp får inte fortsätta under tiden.",
+                "test": "Kan alternativa platser fungera säkert innan de öppnas?"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "belonging",
+        "title": "Individualitet ↔ gemenskap",
+        "situation": "En kör vill ha en gemensam repertoar och samtidigt ge utrymme för medlemmarnas egna musikaliska idéer.",
+        "poles": [
+          [
+            "Individualitet",
+            "Äkthet, experiment och personligt uttryck.",
+            "Obegränsade individuella önskemål kan tränga undan andra eller undergräva gemensamma åtaganden."
+          ],
+          [
+            "Gemenskap",
+            "Tillit, delad identitet och glädjen i att skapa tillsammans.",
+            "Anpassningskrav kan tysta ovana röster."
+          ]
+        ],
+        "contexts": [
+          {
+            "id": "0",
+            "title": "En öppen repetition",
+            "description": "Gruppen har tid att experimentera och inget nära förestående framträdande."
+          },
+          {
+            "id": "1",
+            "title": "Konsert i morgon",
+            "description": "Kören har utlovat ett program och har en kort repetition kvar."
+          }
+        ],
+        "approaches": [
+          {
+            "id": "0",
+            "name": "Låt varje sångare välja ett solo",
+            "move": "Prioritera uttryck",
+            "outcomes": [
+              {
+                "gain": "Medlemmarna kan bidra med sina musikaliska identiteter.",
+                "cost": "Tid och självförtroende är ojämnt fördelade.",
+                "test": "Kan de tystare medlemmarna delta utan press?"
+              },
+              {
+                "gain": "Några får större frihet att uttrycka sig.",
+                "cost": "Sena ändringar kan äventyra det överenskomna framträdandet.",
+                "test": "Ryms ändringarna inom tiden och de gjorda åtagandena?"
+              }
+            ]
+          },
+          {
+            "id": "1",
+            "name": "Håll fast vid den gemensamma repertoaren",
+            "move": "Prioritera gemenskap",
+            "outcomes": [
+              {
+                "gain": "Medlemmarna bygger en gemensam musikalisk grund.",
+                "cost": "Gruppen kan gå miste om nya idéer.",
+                "test": "Kan repertoaren omprövas senare?"
+              },
+              {
+                "gain": "Kören kan fokusera på sitt gemensamma åtagande.",
+                "cost": "Individuella idéer får vänta och några kanske känner sig ohörda.",
+                "test": "Kan gruppen erbjuda ett trovärdigt senare tillfälle att återkomma till dem?"
+              }
+            ]
+          },
+          {
+            "id": "2",
+            "name": "Avsätt en del av repetitionen för experiment",
+            "move": "Olika tidpunkter",
+            "outcomes": [
+              {
+                "gain": "Gemensam övning och individuell kreativitet får skyddad tid.",
+                "cost": "Varje del får mindre tid.",
+                "test": "Är fördelningen förankrad och tillräckligt flexibel?"
+              },
+              {
+                "gain": "Ett mycket kort frivilligt experiment kan ge visst utrymme för uttryck.",
+                "cost": "Även en liten avvikelse kan kosta viktig repetitionstid.",
+                "test": "Finns faktiskt tid över efter nödvändig övning?"
+              }
+            ]
+          },
+          {
+            "id": "3",
+            "name": "Skapa en separat improvisationsgrupp",
+            "move": "Olika skalor",
+            "outcomes": [
+              {
+                "gain": "Människor kan välja ett sammanhang som passar dem.",
+                "cost": "Separata grupper kan splittra gemenskapen och kräva samordning.",
+                "test": "Kan medlemmar röra sig mellan grupper utan stigma eller utestängning?"
+              },
+              {
+                "gain": "Morgondagens program består och experimenten får en framtida plats.",
+                "cost": "Det möter inte önskemålet om att uttrycka sig vid morgondagens konsert.",
+                "test": "Får den nya gruppen verkligt stöd, eller är den ett sätt att marginalisera oliktänkande?"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cooperation",
+        "title": "Konkurrens ↔ samarbete",
+        "situation": "En gemensam skaparverkstad anordnar en konstruktionsutmaning där lag bygger billiga verktyg med gemensam utrustning och kunskap.",
+        "poles": [
+          [
+            "Konkurrens",
+            "Utmaning, skicklighet, motivation och varierade experiment.",
+            "Att vinna kan bli viktigare än lärande eller andras behov."
+          ],
+          [
+            "Samarbete",
+            "Kunskapsdelning, ömsesidigt stöd och gemensam förmåga.",
+            "Grupptryck kan dölja oenighet eller hämma egna initiativ."
+          ]
+        ],
+        "contexts": [
+          {
+            "id": "0",
+            "title": "Gott om utrustning",
+            "description": "Flera arbetsstationer finns tillgängliga och lärande är huvudsyftet."
+          },
+          {
+            "id": "1",
+            "title": "En knapp maskinresurs",
+            "description": "Endast en maskin kan slutföra delarna; tiden räcker inte för att alla lag ska få använda den fullt ut."
+          }
+        ],
+        "approaches": [
+          {
+            "id": "0",
+            "name": "Ge pris till bästa konstruktion",
+            "move": "Prioritera konkurrens",
+            "outcomes": [
+              {
+                "gain": "Lagen kan pröva ambitiösa och olika lösningar.",
+                "cost": "Lag kan hålla inne upptäckter eller ha olika utgångslägen.",
+                "test": "Kan utmaningen ta hänsyn till ojämn tillgång och belöna lärande?"
+              },
+              {
+                "gain": "Lagen har ett tydligt mål.",
+                "cost": "Vinst kan avgöras av kontrollen över maskinen snarare än konstruktionens kvalitet.",
+                "test": "Kan tillgång fördelas oberoende av konkurrensfördelar?"
+              }
+            ]
+          },
+          {
+            "id": "1",
+            "name": "Bygg en gemensam konstruktion",
+            "move": "Prioritera samarbete",
+            "outcomes": [
+              {
+                "gain": "Kunskap och material kan samlas.",
+                "cost": "Tidig enighet kan tränga undan lovande alternativ.",
+                "test": "Kan avvikande idéer prövas innan beslut fattas?"
+              },
+              {
+                "gain": "Gruppen kan samordna knapp maskintid kring en konstruktion.",
+                "cost": "Vissa lag förlorar möjligheten att utveckla sina egna idéer.",
+                "test": "Finns ett rättvist sätt att välja konstruktion och uppmärksamma bidrag?"
+              }
+            ]
+          },
+          {
+            "id": "2",
+            "name": "Tävla om idéer, dela verktyg och lärdomar",
+            "move": "Både och",
+            "outcomes": [
+              {
+                "gain": "Självständigt utforskande och gemensamt lärande kan förstärka varandra.",
+                "cost": "Delning tar tid och kräver regler.",
+                "test": "Litar deltagarna på att delning inte missgynnar dem på ett orättvist sätt?"
+              },
+              {
+                "gain": "Delning kan förbättra konstruktionerna före maskinanvändningen.",
+                "cost": "Flaskhalsen kvarstår; rättvis fördelning eller minskad omfattning behövs ändå.",
+                "test": "Kan konstruktioner testas utan full maskintillgång?"
+              }
+            ]
+          },
+          {
+            "id": "3",
+            "name": "Ändra utmaningen: belöna kompletterande moduler",
+            "move": "Nya förutsättningar",
+            "outcomes": [
+              {
+                "gain": "Olika lag kan utveckla delar som passar ihop.",
+                "cost": "Gränssnitt begränsar skaparfriheten och kräver samordning.",
+                "test": "Kan modulerna vara självständigt användbara och fungera tillsammans?"
+              },
+              {
+                "gain": "Färre maskinkrävande delar kan rymmas inom tiden.",
+                "cost": "En sen omkonstruktion kan göra redan utfört arbete förgäves.",
+                "test": "Kan den nya konstruktionen faktiskt minska maskinbehovet före tidsgränsen?"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "acceptance",
+        "title": "Acceptans ↔ förändring",
+        "situation": "En gemensam trädgård har anlagts med vattenkrävande växter. En lång torrperiod får odlarna att ompröva vad de vill att trädgården ska vara.",
+        "poles": [
+          [
+            "Acceptans",
+            "Att erkänna verkligheten, begränsningar, sorg och det som redan finns.",
+            "Acceptans kan bli uppgivenhet när förändring är möjlig."
+          ],
+          [
+            "Förändring",
+            "Fantasi, handlingskraft och möjligheten till en annan framtid.",
+            "Ständig strävan kan förneka verkliga gränser eller förstöra det som förtjänar omsorg."
+          ]
+        ],
+        "contexts": [
+          {
+            "id": "0",
+            "title": "En torr sommar",
+            "description": "Vatten finns inom en begränsad överenskommen budget; nästa säsong är osäker."
+          },
+          {
+            "id": "1",
+            "title": "En bindande vattengräns",
+            "description": "En bindande lokal vattenbegränsning lämnar för lite vatten för den befintliga planteringen."
+          }
+        ],
+        "approaches": [
+          {
+            "id": "0",
+            "name": "Acceptera en mindre trädgård",
+            "move": "Respektera gränser",
+            "outcomes": [
+              {
+                "gain": "Odlarna kan minska behovet och spara energi till framtida säsonger.",
+                "cost": "Några älskade växter eller gemensamma drömmar kan gå förlorade.",
+                "test": "Vilka delar betyder mest och kan faktiskt bevaras?"
+              },
+              {
+                "gain": "Planen kan hållas inom den bindande gränsen.",
+                "cost": "Trädgården kan förändras betydligt; förlusten förtjänar att uppmärksammas.",
+                "test": "Kan nödvändig omsorg och rättvis fördelning rymmas inom gränsen?"
+              }
+            ]
+          },
+          {
+            "id": "1",
+            "name": "Investera i effektivare bevattning",
+            "move": "Sträva efter förändring",
+            "outcomes": [
+              {
+                "gain": "Ett bättre system kan bevara mer av trädgården och minska vattenanvändningen.",
+                "cost": "Det kräver pengar, arbete och realistiska sparbedömningar.",
+                "test": "Kommer anläggningen att spara tillräckligt med vatten i praktiken?"
+              },
+              {
+                "gain": "Effektivisering kan skydda en del av planteringen.",
+                "cost": "Effektivisering skapar inte vatten utöver gränsen; den gamla planen kan fortfarande vara ogenomförbar.",
+                "test": "Räcker besparingarna vid den faktiska gränsen, inte bara i en optimistisk prognos?"
+              }
+            ]
+          },
+          {
+            "id": "2",
+            "name": "Skydda några växter, gör om resten",
+            "move": "Både och",
+            "outcomes": [
+              {
+                "gain": "Kontinuitet och experiment kan samexistera.",
+                "cost": "Valet av vad som ska bevaras kan leda till oenighet.",
+                "test": "Kan gruppen enas om kriterier och följa upp resultaten?"
+              },
+              {
+                "gain": "En mindre skyddad yta och torktålig plantering kan rymmas inom gränsen.",
+                "cost": "Vissa växter måste ändå lämnas om vattnet inte räcker.",
+                "test": "Håller den nya vattenbudgeten den fasta gränsen?"
+              }
+            ]
+          },
+          {
+            "id": "3",
+            "name": "Observera först, experimentera i en liten odlingsyta",
+            "move": "Olika tidpunkter",
+            "outcomes": [
+              {
+                "gain": "Trädgården blir en plats för lärande före större förändringar.",
+                "cost": "Väntan kan försena förbättringar.",
+                "test": "Kan gruppen lära sig tillräckligt under återstoden av säsongen?"
+              },
+              {
+                "gain": "Ett försök inom gränsen kan ge kunskap om en ny framtid.",
+                "cost": "Omedelbara minskningar behövs ändå; observation får inte skjuta upp dem.",
+                "test": "Kan försöket hållas inom gränsen från första dagen?"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "unity",
+        "title": "Enhet ↔ mångfald",
+        "situation": "Ett nätverk av lokalsamhällen vill dela en fond och utbyta kunskap, samtidigt som olika språk, traditioner och sätt att organisera sig bevaras.",
+        "poles": [
+          [
+            "Enhet",
+            "Solidaritet, gemensamma åtaganden och förmåga att agera tillsammans.",
+            "Likriktning kan utplåna betydelsefulla skillnader eller koncentrera makt."
+          ],
+          [
+            "Mångfald",
+            "Lokal kunskap, kulturella uttryck och experimenterande.",
+            "Splittring kan lämna människor utan stöd eller försvåra gemensamma åtaganden."
+          ]
+        ],
+        "contexts": [
+          {
+            "id": "0",
+            "title": "Gemensamt överskott",
+            "description": "Samhällena har råd att bidra till fonden och tid att förhandla."
+          },
+          {
+            "id": "1",
+            "title": "Ojämna behov",
+            "description": "Ett samhälle drabbas av plötslig resursbrist, och fonden räcker inte till alla önskemål."
+          }
+        ],
+        "approaches": [
+          {
+            "id": "0",
+            "name": "Inför gemensamma regler",
+            "move": "Prioritera enhet",
+            "outcomes": [
+              {
+                "gain": "Förutsägbara bidrag och åtaganden underlättar samarbete.",
+                "cost": "En enda regel kan bortse från lokala villkor.",
+                "test": "Kan samhällena ifrågasätta och ändra reglerna?"
+              },
+              {
+                "gain": "En gemensam fördelningsregel kan underlätta ett snabbt agerande.",
+                "cost": "Lika stora bidrag kan belasta fattigare samhällen oproportionerligt.",
+                "test": "Speglar fördelningen behov och förmåga, inte bara formell likhet?"
+              }
+            ]
+          },
+          {
+            "id": "1",
+            "name": "Låt besluten fattas lokalt",
+            "move": "Prioritera mångfald",
+            "outcomes": [
+              {
+                "gain": "Samhällena kan pröva lösningar som passar dem.",
+                "cost": "Gemensamma projekt kan sakna tillförlitligt stöd.",
+                "test": "Vilka åtaganden kräver samordning över gränserna?"
+              },
+              {
+                "gain": "Lokal kunskap hjälper varje samhälle att möta sina egna behov.",
+                "cost": "Samhället med störst behov kanske saknar tillräckliga resurser.",
+                "test": "Finns en trovärdig mekanism för ömsesidig hjälp?"
+              }
+            ]
+          },
+          {
+            "id": "2",
+            "name": "Enas om en gemensam grundnivå, tillåt lokal variation",
+            "move": "Olika skalor",
+            "outcomes": [
+              {
+                "gain": "Gemensamma garantier kan samexistera med olika arbetssätt.",
+                "cost": "Att förhandla om gränserna tar tid.",
+                "test": "Vilka minimiskydd är faktiskt gemensamma?"
+              },
+              {
+                "gain": "En gemensam krisregel kan värna akuta behov medan andra val förblir lokala.",
+                "cost": "Bristen kan ändå kräva att vissa önskemål avslås.",
+                "test": "Vem beslutar om prioriteringar, och hur kan berörda överklaga?"
+              }
+            ]
+          },
+          {
+            "id": "3",
+            "name": "Skapa ett roterande solidaritetsforum",
+            "move": "Nya förutsättningar",
+            "outcomes": [
+              {
+                "gain": "Samhällena kan utbyta kunskap utan ett permanent centrum.",
+                "cost": "Rotation kan försvåra kontinuitet och ansvarsutkrävande.",
+                "test": "Kan dokumentation och ansvar överleva rotationen?"
+              },
+              {
+                "gain": "Ett forum med förtroende kan samordna en öppen tillfällig fördelning.",
+                "cost": "En ny process kan inte skapa resurser som saknas.",
+                "test": "Går det att fatta ett snabbt och ansvarsfullt beslut med den befintliga fonden?"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "knowing",
+        "title": "Vetande ↔ icke-vetande",
+        "situation": "En lokal grupp märker att färre pollinerande insekter syns i parken. Gruppen behöver välja vad den ska undersöka och om skötseln ska förändras.",
+        "poles": [
+          [
+            "Vetande",
+            "Tillförlitlig evidens, gemensam förståelse och grund för handling.",
+            "Övertygelse kan stelna till en visshet som går längre än underlaget."
+          ],
+          [
+            "Icke-vetande",
+            "Nyfikenhet, ödmjukhet och öppenhet för oväntade förklaringar.",
+            "Ändlösa tvivel kan hindra oss från att lära av god evidens eller agera i tid."
+          ]
+        ],
+        "contexts": [
+          {
+            "id": "0",
+            "title": "Tid att undersöka",
+            "description": "Observationerna är få, och det finns tid för en säsong av försök med låg risk."
+          },
+          {
+            "id": "1",
+            "title": "Ett nära förestående beslut",
+            "description": "Ett skötselavtal måste snart förnyas, men orsaken är ännu oklar."
+          }
+        ],
+        "approaches": [
+          {
+            "id": "0",
+            "name": "Agera utifrån den främsta förklaringen",
+            "move": "Prioritera vetande",
+            "outcomes": [
+              {
+                "gain": "En tydlig hypotes ger gruppen något konkret att pröva.",
+                "cost": "En omtyckt förklaring kan tränga undan andra alternativ.",
+                "test": "Vilken evidens skulle tala emot hypotesen?"
+              },
+              {
+                "gain": "En rimlig förklaring kan vägleda en snabb förändring som går att återställa.",
+                "cost": "Ett felaktigt antagande kan slösa resurser eller skada livsmiljön.",
+                "test": "Är åtgärden förenad med låg risk även om förklaringen är fel?"
+              }
+            ]
+          },
+          {
+            "id": "1",
+            "name": "Håll frågan öppen",
+            "move": "Prioritera icke-vetande",
+            "outcomes": [
+              {
+                "gain": "Alternativa förklaringar och förbisedda observationer får uppmärksamhet.",
+                "cost": "Utan en plan kan ovissheten bara bestå.",
+                "test": "Vilka observationer skulle hjälpa oss skilja mellan alternativen?"
+              },
+              {
+                "gain": "Gruppen undviker att överdriva vad den vet.",
+                "cost": "Ett uteblivet beslut kan låsa fast ett olämpligt avtal.",
+                "test": "Vad kostar det att vänta?"
+              }
+            ]
+          },
+          {
+            "id": "2",
+            "name": "Agera provisoriskt och pröva",
+            "move": "Både och",
+            "outcomes": [
+              {
+                "gain": "Små försök kan ge evidens samtidigt som andra förklaringar hålls öppna.",
+                "cost": "Uppföljning kräver uthållighet och en meningsfull jämförelse.",
+                "test": "Kan gruppen jämföra resultaten med ett oförändrat område?"
+              },
+              {
+                "gain": "Återställbara, livsmiljövänliga åtgärder kan vara nyttiga vid flera rimliga förklaringar.",
+                "cost": "Alla avtalsändringar går inte att återställa eller är lika gynnsamma.",
+                "test": "Vilka alternativ fungerar vid flera tänkbara orsaker?"
+              }
+            ]
+          },
+          {
+            "id": "3",
+            "name": "Förhandla fram ett lärande avtal",
+            "move": "Nya förutsättningar",
+            "outcomes": [
+              {
+                "gain": "Gruppen kan bygga in observation och omprövning i den löpande skötseln.",
+                "cost": "Flexibilitet kan kosta mer och kräva nya färdigheter.",
+                "test": "Kan entreprenören samla in användbara observationer?"
+              },
+              {
+                "gain": "En omprövningsklausul kan möjliggöra justeringar när kunskapen ökar.",
+                "cost": "Entreprenören kan säga nej, och akuta val kvarstår.",
+                "test": "Kan ändringar göras i tid till en rimlig kostnad?"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "effort",
+        "title": "Ansträngning ↔ överlåtelse",
+        "situation": "En musiker vill återupptäcka spelglädjen efter en tid då övandet främst handlat om att bli bättre. Hur kan ambition, disciplin och spontana uttryck få plats?",
+        "poles": [
+          [
+            "Ansträngning",
+            "Hantverk, engagemang och förmågan att utveckla färdigheter över tid.",
+            "Övandet kan bli stelt eller förvandla varje upplevelse till ett prestationstest."
+          ],
+          [
+            "Överlåtelse",
+            "Mottaglighet, vila och att låta uttryck växa fram utan tvång.",
+            "Att släppa taget kan övergå i undvikande av meningsfulla åtaganden eller svåra lärprocesser."
+          ]
+        ],
+        "contexts": [
+          {
+            "id": "0",
+            "title": "Fritt utforskande",
+            "description": "Inget framträdande är planerat, och musikern har utrymme att experimentera."
+          },
+          {
+            "id": "1",
+            "title": "Ett gemensamt åtagande",
+            "description": "En liten ensemble har kommit överens om att snart framträda tillsammans och behöver att alla är förberedda."
+          }
+        ],
+        "approaches": [
+          {
+            "id": "0",
+            "name": "Följ en strukturerad övningsplan",
+            "move": "Prioritera ansträngning",
+            "outcomes": [
+              {
+                "gain": "Regelbunden övning kan återge förtrogenhet och synliggöra framsteg.",
+                "cost": "Mål kan tränga undan nyfikenhet och lek.",
+                "test": "Finns utrymme för glädje och vila i övandet?"
+              },
+              {
+                "gain": "Förberedelser kan värna överenskommelsen med ensemblen.",
+                "cost": "Överdriven övning eller rigida mål kan göra spelandet mindre hållbart.",
+                "test": "Vilka förberedelser behövs faktiskt inför framträdandet?"
+              }
+            ]
+          },
+          {
+            "id": "1",
+            "name": "Spela bara när inspirationen finns",
+            "move": "Prioritera överlåtelse",
+            "outcomes": [
+              {
+                "gain": "Spontant spelande kan återknyta till den egna spelglädjen.",
+                "cost": "Vissa önskade färdigheter kan utvecklas långsammare.",
+                "test": "Är frånvaron av övning befriande, eller förblir något viktigt ouppmärksammat?"
+              },
+              {
+                "gain": "Otvingade uttryck kan hjälpa musikern att hitta ett mer genuint musikaliskt bidrag.",
+                "cost": "Andra musiker kan få bära en större del av förberedelserna.",
+                "test": "Kan förväntningarna omförhandlas med gruppen i stället för att tyst överges?"
+              }
+            ]
+          },
+          {
+            "id": "2",
+            "name": "Växla mellan hantverk och fri lek",
+            "move": "Växla över tid",
+            "outcomes": [
+              {
+                "gain": "Korta perioder av medveten övning kan stödja fri improvisation.",
+                "cost": "Även en flexibel rutin kan bli ännu ett krav.",
+                "test": "Kan strukturen förändras när den inte längre tjänar sitt syfte?"
+              },
+              {
+                "gain": "Fokuserade repetitioner kan möta gemensamma åtaganden medan fritt spel bevarar upptäckarglädjen.",
+                "cost": "Begränsad tid kan ge mindre utrymme åt båda.",
+                "test": "Vilka åtaganden är nödvändiga, och vilka kan släppas?"
+              }
+            ]
+          },
+          {
+            "id": "3",
+            "name": "Förändra vad framgång betyder",
+            "move": "Nya förutsättningar",
+            "outcomes": [
+              {
+                "gain": "Uppmärksamheten flyttas från ständig förbättring till lyssnande, kontakt och upptäckande.",
+                "cost": "Vissa tekniska ambitioner kan behöva skjutas upp.",
+                "test": "Speglar det nya syftet vad musikern faktiskt värdesätter?"
+              },
+              {
+                "gain": "Ensemblen skulle kunna enas om ett enklare eller mer improviserat program.",
+                "cost": "Andra kan föredra det ursprungliga programmet och ha legitima förväntningar.",
+                "test": "Kan förändringar förankras gemensamt utan att kostnaderna förskjuts orättvist?"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "order",
+        "title": "Ordning ↔ kaos",
+        "situation": "En gemensam konstlokal vill uppmuntra oväntade samarbeten samtidigt som utrustning är tillgänglig, aktiviteter samordnas och lokalen är välkomnande.",
+        "poles": [
+          [
+            "Ordning",
+            "Tillförlitlighet, kontinuitet och förutsägbar tillgång.",
+            "För mycket struktur kan hämma experiment och gynna etablerade deltagare."
+          ],
+          [
+            "Kaos",
+            "Överraskningar, framväxande möjligheter och oväntade kombinationer.",
+            "Gränslös oordning kan utestänga dem som behöver förutsägbarhet eller lämna viktiga uppgifter ogjorda."
+          ]
+        ],
+        "contexts": [
+          {
+            "id": "0",
+            "title": "En öppen ateljé",
+            "description": "Det finns ledig plats och utrustning, och inget publikt evenemang är nära förestående."
+          },
+          {
+            "id": "1",
+            "title": "En fullbokad utställning",
+            "description": "En publik utställning närmar sig, och flera grupper behöver samma rum och utrustning."
+          }
+        ],
+        "approaches": [
+          {
+            "id": "0",
+            "name": "Inför scheman och tydliga rutiner",
+            "move": "Prioritera ordning",
+            "outcomes": [
+              {
+                "gain": "Förutsägbar tillgång hjälper deltagarna att planera.",
+                "cost": "Outnyttjade bokningar kan blockera spontana möten.",
+                "test": "Kan oanvända tider enkelt frigöras?"
+              },
+              {
+                "gain": "Ett schema kan minska konflikter och värna utställningsförberedelserna.",
+                "cost": "Stela fördelningar kan förbise oväntade behov.",
+                "test": "Finns ett öppet sätt att begära ändringar?"
+              }
+            ]
+          },
+          {
+            "id": "1",
+            "name": "Låt aktiviteter växa fram fritt",
+            "move": "Prioritera det framväxande",
+            "outcomes": [
+              {
+                "gain": "Oväntade samarbeten kan blomstra.",
+                "cost": "Självsäkra deltagare kan dominera det gemensamma utrymmet.",
+                "test": "Kan mer lågmälda deltagare få tillgång utan att behöva konkurrera socialt?"
+              },
+              {
+                "gain": "Spontana idéer kan berika utställningen.",
+                "cost": "Osamordnad användning kan göra att utlovade verk inte blir klara.",
+                "test": "Vilka åtaganden kan inte lämnas åt slumpen?"
+              }
+            ]
+          },
+          {
+            "id": "2",
+            "name": "Värna en strukturerad kärna och ett öppet utrymme",
+            "move": "Olika skalor",
+            "outcomes": [
+              {
+                "gain": "Nödvändiga rutiner kan samexistera med flexibelt utrymme för upptäckande.",
+                "cost": "Gränsen kan bli godtycklig eller ojämlik.",
+                "test": "Vem kan använda det öppna utrymmet, och på vilka villkor?"
+              },
+              {
+                "gain": "Reserverade förberedelsetider kan samexistera med viss experimenttid.",
+                "cost": "Brist på plats och utrustning sätter fortfarande gränser.",
+                "test": "Räcker kapaciteten för båda utan att tränga undan andra?"
+              }
+            ]
+          },
+          {
+            "id": "3",
+            "name": "Skapa enkla regler som kan anpassas",
+            "move": "Nya förutsättningar",
+            "outcomes": [
+              {
+                "gain": "Deltagarna kan ändra enkla regler när de lär sig vad som fungerar.",
+                "cost": "Täta ändringar kan underminera förutsägbarheten.",
+                "test": "Kan ändringar dokumenteras och kommuniceras tydligt?"
+              },
+              {
+                "gain": "En tillfällig samordningsplan kan möta förändrade behov.",
+                "cost": "Ändringar i sista minuten tar tid och kan göra åtaganden osäkra.",
+                "test": "Vilka regler måste förbli fasta tills utställningen är slut?"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

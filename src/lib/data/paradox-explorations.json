@@ -1,0 +1,474 @@
+{
+  "en": {
+    "title": "Paradox Playground",
+    "subtitle": "Explore opposites, tensions and the limits of our distinctions.",
+    "intro": "Three complementary ways to inquire. Navigate tensions, explore relationships or contemplate. Not every opposition is a paradox. Start anywhere.",
+    "home": "Playground",
+    "navigate": "Navigate",
+    "interrelate": "Interrelate",
+    "contemplate": "Contemplate",
+    "navDesc": "Compare responses to real-world dilemmas as conditions change.",
+    "relDesc": "The paradox behind the paradox: explore mutual enabling, constraint and emergence.",
+    "conDesc": "A quieter space for philosophical questions, poetry and gentle reflection.",
+    "lab": "Perspective Lab",
+    "notice": "These are philosophical explorations, not assessments, predictions or spiritual instructions. No mode is a higher level. Not every tension needs to be resolved.",
+    "choose": "Choose a paradox",
+    "enable": "Mutual enabling",
+    "undermine": "Mutual constraint",
+    "emerge": "Possible emergence",
+    "limit": "Where this relationship breaks down",
+    "question": "Question to carry with you",
+    "reflection": "Your reflection",
+    "export": "Show reflection to copy",
+    "reset": "Clear this reflection",
+    "privacy": "Notes stay in this page session; leaving or reloading the page clears them. Copy anything you wish to keep.",
+    "back": "Previous",
+    "next": "Continue",
+    "steps": [
+      "Encounter",
+      "Ways of seeing",
+      "Experience",
+      "Turn the paradox",
+      "Integration",
+      "Remain open"
+    ],
+    "gentle": "All steps are optional. Read, skip or stop at any time. No particular experience or conclusion is required.",
+    "practical": "Explore the practical dilemma",
+    "relLink": "Explore the relationship between the poles",
+    "mode": "Relationship",
+    "bridge": "Related explorations",
+    "complete": "An open question, not a finish line.",
+    "relations": [
+      {
+        "id": "freedom",
+        "title": "Freedom ↔ safety",
+        "poles": [
+          "Freedom",
+          "Safety"
+        ],
+        "ab": "Freedom to experiment can reveal safer designs.",
+        "ba": "Reliable safety allows people to take meaningful risks.",
+        "lossA": "Unrestricted entry can expose others to danger.",
+        "lossB": "Overly restrictive controls can prevent participation.",
+        "emergence": "Trusted openness: people can act freely within well-justified boundaries.",
+        "limitText": "A venue with a verified capacity limit cannot admit everyone simultaneously; trust alone does not increase capacity.",
+        "prompt": "Which protections expand freedom, and which merely restrict it?"
+      },
+      {
+        "id": "belonging",
+        "title": "Individuality ↔ belonging",
+        "poles": [
+          "Individuality",
+          "Belonging"
+        ],
+        "ab": "Personal expression can enrich a group and help it adapt.",
+        "ba": "Secure belonging can make honest self-expression less risky.",
+        "lossA": "Individual choices can break shared commitments.",
+        "lossB": "Pressure to conform can silence distinctive voices.",
+        "emergence": "A community in which difference is welcome and commitments are negotiated.",
+        "limitText": "A choir may still need a common tempo; one singer cannot unilaterally change a shared performance.",
+        "prompt": "What makes belonging spacious enough for individuality?"
+      },
+      {
+        "id": "cooperation",
+        "title": "Competition ↔ cooperation",
+        "poles": [
+          "Competition",
+          "Cooperation"
+        ],
+        "ab": "Independent attempts can produce diverse solutions to share.",
+        "ba": "Shared resources and fair rules can make competition more meaningful.",
+        "lossA": "Winner-takes-all incentives can encourage secrecy.",
+        "lossB": "Premature agreement can suppress experimentation.",
+        "emergence": "A learning ecosystem of independent experiments and shared discoveries.",
+        "limitText": "A single machine with too little time remains a bottleneck even if everyone shares knowledge.",
+        "prompt": "When does competition enrich the commons rather than deplete it?"
+      },
+      {
+        "id": "acceptance",
+        "title": "Acceptance ↔ transformation",
+        "poles": [
+          "Acceptance",
+          "Transformation"
+        ],
+        "ab": "Facing actual conditions can reveal realistic possibilities for change.",
+        "ba": "Changing harmful conditions can make peace with the present more possible.",
+        "lossA": "Acceptance can turn into resignation when action is needed.",
+        "lossB": "Constant improvement can become refusal to acknowledge reality.",
+        "emergence": "Responsive change grounded in what is already here.",
+        "limitText": "Accepting that a garden lacks water does not supply water; some losses cannot be reversed.",
+        "prompt": "Can we acknowledge what is without accepting that it must remain?"
+      },
+      {
+        "id": "unity",
+        "title": "Unity ↔ diversity",
+        "poles": [
+          "Unity",
+          "Diversity"
+        ],
+        "ab": "Shared commitments can make differences less threatening.",
+        "ba": "Different skills and perspectives can strengthen a common project.",
+        "lossA": "Forced unity can erase differences and suppress dissent.",
+        "lossB": "Fragmentation without shared commitments can make coordination impossible.",
+        "emergence": "A whole whose richness depends on its differences.",
+        "limitText": "Communities may still disagree over a binding rule or a scarce resource; shared identity does not settle who decides.",
+        "prompt": "Can unity arise through difference rather than despite it?"
+      },
+      {
+        "id": "knowing",
+        "title": "Knowing ↔ not knowing",
+        "poles": [
+          "Knowing",
+          "Not knowing"
+        ],
+        "ab": "Knowledge reveals new questions and the boundaries of current explanations.",
+        "ba": "Acknowledging ignorance makes genuine inquiry possible.",
+        "lossA": "Certainty can close inquiry prematurely.",
+        "lossB": "Indiscriminate doubt can undermine justified conclusions and timely action.",
+        "emergence": "Grounded, open and self-correcting understanding.",
+        "limitText": "An imminent hazard may require action on imperfect evidence; uncertainty is not a reason to ignore strong evidence.",
+        "prompt": "What do I know, what do I infer, and what would change my mind?"
+      },
+      {
+        "id": "effort",
+        "title": "Effort ↔ surrender",
+        "poles": [
+          "Effort",
+          "Surrender"
+        ],
+        "ab": "Practice develops skills that can later be expressed spontaneously.",
+        "ba": "Letting go of excessive control can make practice more responsive.",
+        "lossA": "Compulsive striving can crowd out joy and rest.",
+        "lossB": "Letting go can become avoidance of necessary action.",
+        "emergence": "Wholehearted action without compulsive attachment to results.",
+        "limitText": "A performance commitment may still require rehearsal; surrender cannot substitute for preparation.",
+        "prompt": "Can I act wholeheartedly without making the outcome my identity?"
+      },
+      {
+        "id": "order",
+        "title": "Order ↔ chaos",
+        "poles": [
+          "Order",
+          "Chaos"
+        ],
+        "ab": "Predictable access and simple rules can make experimentation safer.",
+        "ba": "Unexpected discoveries can reveal which rules need revision.",
+        "lossA": "Rigid routines can stifle novelty and exclude outsiders.",
+        "lossB": "Uncoordinated activity can undermine access and commitments.",
+        "emergence": "Adaptive structure: reliable foundations with room for surprise.",
+        "limitText": "Two groups cannot use the same indivisible resource at once; some coordination is still required.",
+        "prompt": "Which structures make room for the unexpected?"
+      }
+    ],
+    "contemplations": [
+      {
+        "id": "being",
+        "title": "Being ↔ Becoming",
+        "steps": [
+          "Nothing needs to be added to this moment for it to exist. Yet everything within it is changing.",
+          "Acceptance emphasizes what is; growth emphasizes what could be. Process philosophy offers a third possibility: being as ongoing becoming. These are interpretations, not settled facts.",
+          "Notice an ordinary sensation or sound, then notice whether it changes. You may simply read instead.",
+          "Acceptance sometimes makes change possible. Change sometimes makes acceptance possible. When might neither be true?",
+          "Imagine growth arising from curiosity rather than a belief that you are deficient. What would that change?",
+          "Can I be complete in this moment and still unfinished?"
+        ]
+      },
+      {
+        "id": "self",
+        "title": "Self ↔ No-self",
+        "steps": [
+          "A name gathers a life into a word. A life exceeds its name.",
+          "Some traditions see the self as an enduring subject; others emphasize impermanence or relational processes. Psychology uses multiple concepts of self. No conclusion about ultimate reality is required.",
+          "Notice one ordinary role you occupy, such as friend or neighbor. Consider what it helps you express and what it leaves out. Stay with everyday experience; skip if uncomfortable.",
+          "A stable sense of self can support openness to others. Seeing how relationships shape identity can soften rigid self-definitions.",
+          "Could a flexible identity coexist with personal boundaries, responsibility and agency? Nondual interpretations do not cancel those needs.",
+          "What is useful about the word “I”, and where does it become too narrow?"
+        ]
+      },
+      {
+        "id": "attachment",
+        "title": "Attachment ↔ Detachment",
+        "steps": [
+          "A hand can hold gently. It can also close into a fist.",
+          "Attachment can mean a secure bond or a need to control; detachment can mean spaciousness or withdrawal. These meanings are not interchangeable.",
+          "Think of something you care about, such as a plant or a creative project. What is yours to care for, and what is not yours to control?",
+          "Secure connection may make letting go easier. Letting go of control may make connection more generous. Distance can also harm relationships.",
+          "Explore care that respects another’s autonomy while preserving commitments and boundaries.",
+          "Can I care deeply without needing life to obey me?"
+        ]
+      },
+      {
+        "id": "love",
+        "title": "Love ↔ Hate",
+        "steps": [
+          "Can the heart make room for what it wishes were absent?",
+          "Love and hate may arise in relation to what matters deeply. One philosophical interpretation distinguishes affection from a wider Love that acknowledges difficult feelings without endorsing harm. Not all hatred arises from care.",
+          "Consider a mild everyday irritation, not a traumatic memory. What concern might be underneath it? It is also fine if no insight appears.",
+          "Care sometimes motivates fierce resistance to injustice. Hatred can also distort judgment and harm innocent people. Neither observation justifies harmful action.",
+          "Could compassion acknowledge anger or hatred while refusing cruelty, protecting boundaries and holding people accountable?",
+          "What would an encompassing Love include, and what must it refuse to permit?"
+        ]
+      },
+      {
+        "id": "finite",
+        "title": "Finite ↔ Infinite",
+        "steps": [
+          "A window has edges. The view is not the window.",
+          "Mathematics distinguishes several notions of infinity; philosophy and spirituality use the word in other ways. An experience of boundlessness is not proof of an infinite universe or self.",
+          "Look at an ordinary bounded object. Notice how the object relates to what surrounds it, without needing to imagine infinity.",
+          "Limits give shape to possibilities; openness to what lies beyond can reveal limits we had not noticed.",
+          "Could honoring our finite lives coexist with wonder at what we cannot comprehend?",
+          "What does the idea of infinity illuminate, and what does it leave mysterious?"
+        ]
+      },
+      {
+        "id": "silence",
+        "title": "Silence ↔ Expression",
+        "steps": [
+          "A pause gives a note room to resonate. A note gives a pause a different meaning.",
+          "Silence can be attention, rest or suppression. Expression can be connection, discovery or noise. Neither is always preferable.",
+          "Notice a sound or read a sentence slowly. Consider how the pauses affect what you perceive.",
+          "Listening can make speech more thoughtful. Speaking can make previously hidden needs audible. Silence can also preserve injustice.",
+          "Imagine a conversation with space for both reflection and the courage to speak. Who needs to be heard?",
+          "What is better left unspoken, and what deserves a voice?"
+        ]
+      }
+    ]
+  },
+  "sv": {
+    "title": "Paradoxverkstaden",
+    "subtitle": "Utforska motsatser, spänningar och gränserna för våra distinktioner.",
+    "intro": "Tre kompletterande sätt att utforska. Navigera spänningar, undersök samspel eller kontemplera. Alla motsatser är inte paradoxer. Börja var du vill.",
+    "home": "Verkstaden",
+    "navigate": "Navigera",
+    "interrelate": "Samspel",
+    "contemplate": "Kontemplera",
+    "navDesc": "Jämför svar på vardagliga dilemman när förutsättningarna förändras.",
+    "relDesc": "Paradoxen bakom paradoxen: utforska ömsesidiga möjligheter, begränsningar och framväxande helheter.",
+    "conDesc": "Ett stillsammare rum för filosofiska frågor, poesi och varsam reflektion.",
+    "lab": "Perspektivlabbet",
+    "notice": "Filosofiska undersökningar, inte bedömningar, förutsägelser eller andliga instruktioner. Inget sätt är en högre nivå. Alla spänningar behöver inte lösas.",
+    "choose": "Välj en paradox",
+    "enable": "Ömsesidigt möjliggörande",
+    "undermine": "Ömsesidig begränsning",
+    "emerge": "Möjlig framväxt",
+    "limit": "Där samspelet inte räcker",
+    "question": "En fråga att bära med sig",
+    "reflection": "Din reflektion",
+    "export": "Visa reflektion att kopiera",
+    "reset": "Rensa denna reflektion",
+    "privacy": "Anteckningar stannar i sidans session; när du lämnar eller laddar om sidan försvinner de. Kopiera det du vill spara.",
+    "back": "Föregående",
+    "next": "Fortsätt",
+    "steps": [
+      "Möte",
+      "Sätt att se",
+      "Erfarenhet",
+      "Vänd på paradoxen",
+      "Integration",
+      "Förbli öppen"
+    ],
+    "gentle": "Alla steg är frivilliga. Läs, hoppa över eller avsluta när du vill. Ingen särskild upplevelse eller slutsats krävs.",
+    "practical": "Utforska det praktiska dilemmat",
+    "relLink": "Utforska samspelet mellan polerna",
+    "mode": "Samspel",
+    "bridge": "Närliggande utforskningar",
+    "complete": "En öppen fråga, inte en mållinje.",
+    "relations": [
+      {
+        "id": "freedom",
+        "title": "Frihet ↔ trygghet",
+        "poles": [
+          "Frihet",
+          "Trygghet"
+        ],
+        "ab": "Frihet att experimentera kan visa vägen till tryggare lösningar.",
+        "ba": "Pålitlig trygghet gör det möjligt att våga ta meningsfulla risker.",
+        "lossA": "Obegränsat tillträde kan utsätta andra för fara.",
+        "lossB": "Alltför strikta kontroller kan hindra deltagande.",
+        "emergence": "Tillit och öppenhet: människor kan agera fritt inom välgrundade gränser.",
+        "limitText": "En lokal med en fastställd maxkapacitet kan inte ta emot alla samtidigt; tillit ökar inte kapaciteten.",
+        "prompt": "Vilka skydd vidgar friheten, och vilka begränsar den bara?"
+      },
+      {
+        "id": "belonging",
+        "title": "Individualitet ↔ gemenskap",
+        "poles": [
+          "Individualitet",
+          "Gemenskap"
+        ],
+        "ab": "Personliga uttryck kan berika en grupp och hjälpa den att anpassa sig.",
+        "ba": "Trygg gemenskap kan göra det lättare att uttrycka sig ärligt.",
+        "lossA": "Individuella val kan bryta gemensamma åtaganden.",
+        "lossB": "Krav på anpassning kan tysta särpräglade röster.",
+        "emergence": "En gemenskap där olikheter välkomnas och åtaganden förhandlas.",
+        "limitText": "En kör kan ändå behöva ett gemensamt tempo; en sångare kan inte ensidigt ändra ett gemensamt framträdande.",
+        "prompt": "Vad gör gemenskapen tillräckligt rymlig för individualitet?"
+      },
+      {
+        "id": "cooperation",
+        "title": "Konkurrens ↔ samarbete",
+        "poles": [
+          "Konkurrens",
+          "Samarbete"
+        ],
+        "ab": "Oberoende försök kan ge olika lösningar att dela.",
+        "ba": "Gemensamma resurser och rättvisa regler kan göra konkurrensen mer meningsfull.",
+        "lossA": "Incitament där vinnaren tar allt kan uppmuntra hemlighållande.",
+        "lossB": "För tidig enighet kan hämma experiment.",
+        "emergence": "Ett lärande ekosystem av oberoende försök och gemensamma upptäckter.",
+        "limitText": "En ensam maskin med för lite tid förblir en flaskhals även om alla delar kunskap.",
+        "prompt": "När berikar konkurrensen det gemensamma i stället för att utarma det?"
+      },
+      {
+        "id": "acceptance",
+        "title": "Acceptans ↔ förändring",
+        "poles": [
+          "Acceptans",
+          "Förändring"
+        ],
+        "ab": "Att möta de faktiska villkoren kan synliggöra realistiska möjligheter till förändring.",
+        "ba": "Att förändra skadliga villkor kan göra det lättare att finna ro i nuet.",
+        "lossA": "Acceptans kan övergå i uppgivenhet när handling behövs.",
+        "lossB": "Ständiga förbättringskrav kan bli en vägran att se verkligheten.",
+        "emergence": "Lyhörd förändring med grund i det som redan finns.",
+        "limitText": "Att acceptera att en trädgård saknar vatten tillför inget vatten; vissa förluster går inte att återställa.",
+        "prompt": "Kan vi erkänna det som är utan att godta att det måste förbli så?"
+      },
+      {
+        "id": "unity",
+        "title": "Enhet ↔ mångfald",
+        "poles": [
+          "Enhet",
+          "Mångfald"
+        ],
+        "ab": "Gemensamma åtaganden kan göra olikheter mindre hotfulla.",
+        "ba": "Olika förmågor och perspektiv kan stärka ett gemensamt projekt.",
+        "lossA": "Påtvingad enhet kan utplåna skillnader och tysta kritik.",
+        "lossB": "Splittring utan gemensamma åtaganden kan göra samordning omöjlig.",
+        "emergence": "En helhet vars rikedom beror på dess olikheter.",
+        "limitText": "Gemenskaper kan ändå vara oense om en bindande regel eller en knapp resurs; gemensam identitet avgör inte vem som bestämmer.",
+        "prompt": "Kan enhet uppstå genom olikhet snarare än trots den?"
+      },
+      {
+        "id": "knowing",
+        "title": "Vetande ↔ icke-vetande",
+        "poles": [
+          "Vetande",
+          "Icke-vetande"
+        ],
+        "ab": "Kunskap synliggör nya frågor och gränserna för dagens förklaringar.",
+        "ba": "Att erkänna okunskap möjliggör verkligt undersökande.",
+        "lossA": "Tvärsäkerhet kan avsluta en undersökning för tidigt.",
+        "lossB": "Urskillningslöst tvivel kan undergräva välgrundade slutsatser och handling i tid.",
+        "emergence": "En grundad, öppen och självkorrigerande förståelse.",
+        "limitText": "En omedelbar fara kan kräva handling trots ofullständig kunskap; osäkerhet är inget skäl att bortse från starka belägg.",
+        "prompt": "Vad vet jag, vad sluter jag mig till och vad skulle få mig att ändra uppfattning?"
+      },
+      {
+        "id": "effort",
+        "title": "Ansträngning ↔ överlåtelse",
+        "poles": [
+          "Ansträngning",
+          "Överlåtelse"
+        ],
+        "ab": "Övning utvecklar färdigheter som senare kan uttryckas spontant.",
+        "ba": "Att släppa överdriven kontroll kan göra övandet mer lyhört.",
+        "lossA": "Tvångsmässig strävan kan tränga undan glädje och vila.",
+        "lossB": "Att släppa taget kan bli ett undvikande av nödvändig handling.",
+        "emergence": "Helhjärtad handling utan tvångsmässig bundenhet till resultatet.",
+        "limitText": "Ett utlovat framträdande kan ändå kräva repetition; överlåtelse ersätter inte förberedelse.",
+        "prompt": "Kan jag handla helhjärtat utan att göra resultatet till min identitet?"
+      },
+      {
+        "id": "order",
+        "title": "Ordning ↔ kaos",
+        "poles": [
+          "Ordning",
+          "Kaos"
+        ],
+        "ab": "Förutsägbar tillgång och enkla regler kan göra experiment tryggare.",
+        "ba": "Oväntade upptäckter kan visa vilka regler som behöver ändras.",
+        "lossA": "Stela rutiner kan kväva nyskapande och stänga ute utomstående.",
+        "lossB": "Osamordnade aktiviteter kan undergräva tillgång och åtaganden.",
+        "emergence": "Anpassningsbar struktur: en pålitlig grund med utrymme för överraskningar.",
+        "limitText": "Två grupper kan inte använda samma odelbara resurs samtidigt; viss samordning krävs ändå.",
+        "prompt": "Vilka strukturer ger plats åt det oväntade?"
+      }
+    ],
+    "contemplations": [
+      {
+        "id": "being",
+        "title": "Varande ↔ Blivande",
+        "steps": [
+          "Inget behöver läggas till detta ögonblick för att det ska finnas. Ändå förändras allt i det.",
+          "Acceptans betonar det som är; utveckling det som kan bli. Processfilosofi erbjuder en tredje möjlighet: varande som pågående blivande. Det är tolkningar, inte fastslagna fakta.",
+          "Lägg märke till ett vanligt sinnesintryck eller ljud, och om det förändras. Du kan också bara läsa.",
+          "Acceptans möjliggör ibland förändring. Förändring möjliggör ibland acceptans. När stämmer ingetdera?",
+          "Föreställ dig utveckling som växer ur nyfikenhet snarare än en känsla av brist. Vad skulle det förändra?",
+          "Kan jag vara hel i detta ögonblick och ändå ofärdig?"
+        ]
+      },
+      {
+        "id": "self",
+        "title": "Själv ↔ Icke-själv",
+        "steps": [
+          "Ett namn samlar ett liv i ett ord. Ett liv är större än sitt namn.",
+          "Vissa traditioner ser självet som ett bestående subjekt; andra betonar förgänglighet eller relationella processer. Psykologin använder flera självbegrepp. Ingen slutsats om den yttersta verkligheten krävs.",
+          "Lägg märke till en vardaglig roll, till exempel vän eller granne. Vad hjälper den dig att uttrycka, och vad lämnar den utanför? Håll dig till vardagserfarenheten; hoppa över om det känns obehagligt.",
+          "En stabil självkänsla kan stödja öppenhet för andra. Insikt om relationernas betydelse kan mjuka upp stela självbilder.",
+          "Kan en flexibel identitet samexistera med personliga gränser, ansvar och handlingskraft? Icke-duala tolkningar upphäver inte de behoven.",
+          "Vad är användbart med ordet ”jag”, och när blir det för snävt?"
+        ]
+      },
+      {
+        "id": "attachment",
+        "title": "Anknytning ↔ Icke-bundenhet",
+        "steps": [
+          "En hand kan hålla varsamt. Den kan också sluta sig till en knytnäve.",
+          "Anknytning kan betyda trygga band eller ett behov av kontroll; icke-bundenhet kan betyda rymd eller tillbakadragande. Betydelserna är inte utbytbara.",
+          "Tänk på något du bryr dig om, som en växt eller ett kreativt projekt. Vad är ditt att vårda, och vad är inte ditt att styra?",
+          "Trygg anknytning kan göra det lättare att släppa taget. Mindre kontroll kan göra omsorgen friare. Avstånd kan också skada relationer.",
+          "Utforska omsorg som respekterar den andres självbestämmande samtidigt som åtaganden och gränser värnas.",
+          "Kan jag bry mig djupt utan att kräva att livet lyder mig?"
+        ]
+      },
+      {
+        "id": "love",
+        "title": "Kärlek ↔ Hat",
+        "steps": [
+          "Kan hjärtat ge plats åt det som det önskar inte fanns?",
+          "Kärlek och hat kan uppstå i relation till det som betyder mycket. En filosofisk tolkning skiljer kärleksfulla känslor från en vidare Kärlek som erkänner svåra känslor utan att rättfärdiga skada. Allt hat springer inte ur omsorg.",
+          "Tänk på en mild vardaglig irritation, inte ett traumatiskt minne. Vilken angelägenhet kan finnas under den? Det är också i sin ordning om ingen insikt uppstår.",
+          "Omsorg kan ibland motivera ett kraftfullt motstånd mot orättvisa. Hat kan också förvränga omdömet och skada oskyldiga. Ingetdera rättfärdigar skadliga handlingar.",
+          "Kan medkänsla erkänna ilska eller hat samtidigt som den avvisar grymhet, värnar gränser och utkräver ansvar?",
+          "Vad skulle en omslutande Kärlek innefatta, och vad måste den vägra tillåta?"
+        ]
+      },
+      {
+        "id": "finite",
+        "title": "Ändligt ↔ Oändligt",
+        "steps": [
+          "Ett fönster har kanter. Utsikten är inte fönstret.",
+          "Matematiken skiljer mellan flera begrepp om oändlighet; filosofi och andlighet använder ordet på andra sätt. En upplevelse av gränslöshet bevisar inte ett oändligt universum eller själv.",
+          "Betrakta ett vanligt avgränsat föremål. Lägg märke till dess relation till omgivningen, utan att behöva föreställa dig oändligheten.",
+          "Gränser ger möjligheter form; öppenhet för det som ligger bortom kan synliggöra gränser vi inte sett.",
+          "Kan vördnad för våra ändliga liv samexistera med förundran inför det vi inte kan förstå?",
+          "Vad belyser tanken om oändlighet, och vad lämnar den gåtfullt?"
+        ]
+      },
+      {
+        "id": "silence",
+        "title": "Tystnad ↔ Uttryck",
+        "steps": [
+          "En paus ger tonen utrymme att klinga. En ton ger pausen en annan mening.",
+          "Tystnad kan vara uppmärksamhet, vila eller förtryck. Uttryck kan vara kontakt, upptäckt eller brus. Ingetdera är alltid att föredra.",
+          "Lägg märke till ett ljud eller läs en mening långsamt. Fundera på hur pauserna påverkar det du uppfattar.",
+          "Lyssnande kan göra talet mer eftertänksamt. Att tala kan göra tidigare dolda behov hörbara. Tystnad kan också bevara orättvisa.",
+          "Föreställ dig ett samtal med plats för både eftertanke och modet att tala. Vem behöver höras?",
+          "Vad bör förbli osagt, och vad förtjänar en röst?"
+        ]
+      }
+    ]
+  }
+}

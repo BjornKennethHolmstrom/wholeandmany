@@ -1,0 +1,78 @@
+{
+  "en": {
+    "title": "The Perspective Lab",
+    "subtitle": "One dilemma. Many legitimate concerns. No developmental ranking.",
+    "notice": "An experimental reflection exercise inspired by Spiral Dynamics. These eight lenses are interpretive prompts, not validated psychological categories. People can express any combination of them. The exercise is not a test, and no answer receives a maturity score.",
+    "choose": "Choose a dilemma", "voices": "Explore the voices", "prompt": "What is worth protecting here? What might this perspective miss?", "protect": "Concern", "blind": "Question to test", "select": "Give this concern special attention", "selected": "Concerns selected for attention", "none": "None selected yet. You can still consider all eight.", "compose": "Compose a response", "composeHint": "Selection is a reflection aid, not a vote. Unselected concerns may still matter, and rights and basic needs cannot be set aside simply because they are unpopular.", "plan": "What would you do, and why?", "tradeoff": "Who could lose, and what safeguards or alternatives would you offer?", "evidence": "What evidence or testimony might change your mind?", "reset": "Clear this exercise", "privacy": "Your notes stay in this page's memory and disappear on reload. Nothing is submitted or scored.", "traditional": "Show Spiral Dynamics color names", "copy": "Copyable reflection", "draftHint": "Your draft will appear here as plain text.",
+    "lenses": [
+      {"id":"beige","name":"Basic needs","stage":"Beige","color":"#C1AA8E"},
+      {"id":"purple","name":"Belonging","stage":"Purple","color":"#9673B6"},
+      {"id":"red","name":"Agency","stage":"Red","color":"#D65C56"},
+      {"id":"blue","name":"Duty and fairness","stage":"Blue","color":"#527FBE"},
+      {"id":"orange","name":"Effectiveness","stage":"Orange","color":"#E99441"},
+      {"id":"green","name":"Care and inclusion","stage":"Green","color":"#66A65E"},
+      {"id":"yellow","name":"System interactions","stage":"Yellow","color":"#D6B73F"},
+      {"id":"turquoise","name":"Interdependence","stage":"Turquoise","color":"#3FAFA9"}
+    ],
+    "scenarios": [
+      {"id":"heat","name":"A town in a heatwave","description":"A fictional town has limited funds for a severe heatwave. It could open cooling centers, improve homes, subsidize electricity or invest in trees and shade. Not all measures can be funded immediately. What should it do?", "voices":[
+        ["People need water, a safe temperature and reliable electricity now.","Who cannot reach a cooling center, and how will they get help tonight?"],
+        ["Neighbors and trusted local groups know who may be isolated.","Who is outside these networks or uncomfortable asking them for help?"],
+        ["Residents need the freedom and means to protect themselves without waiting for permission.","When does personal choice depend on resources or infrastructure people cannot control?"],
+        ["Emergency duties, eligibility and allocation rules should be clear and consistent.","Could uniform rules exclude people with unusually urgent needs?"],
+        ["Limited money should prevent as much harm as possible, using evidence and practical delivery.","Which harms are difficult to measure, and are cost savings shifting burdens onto others?"],
+        ["Older people, low-income tenants and others with limited options must have a voice.","How can participation be meaningful without delaying immediate assistance?"],
+        ["Housing, electricity, transport, health and land use are linked; measures can reinforce or undermine each other.","What dependencies matter now, and where is further analysis not worth the delay?"],
+        ["Long-term resilience should include ecosystems, water, future residents and nonhuman life.","How can longer-term commitments coexist with immediate protection?"]
+      ]},
+      {"id":"wood","name":"Homes or woodland?","description":"A fictional municipality needs affordable housing. One proposed building site is a woodland used by residents and wildlife. Other locations are possible, but may cost more or take longer. What should guide the decision?", "voices":[
+        ["People need safe, affordable places to live.","Who is currently without adequate housing, and how long can they wait?"],
+        ["The woodland holds shared memories and is a place of community connection.","Whose sense of belonging is recognized, including newcomers?"],
+        ["Residents and landowners should be able to shape their own lives and defend their interests.","Whose agency is limited by unequal power or resources?"],
+        ["Planning law, equal treatment and public commitments must be respected.","Are existing procedures adequate for the conflict, and are there legitimate appeal routes?"],
+        ["Compare housing delivered, costs, delays and feasible alternative locations.","What is left out when the comparison focuses on easily counted benefits?"],
+        ["People priced out of housing and those losing access to nature should both be heard.","How can less organized or absent groups participate?"],
+        ["Consider transport, land use, housing supply, ecological corridors and future demand together.","Which uncertainties could reverse the decision, and which are not decisive?"],
+        ["Consider biodiversity, ecological continuity and obligations to future generations.","What loss is irreversible, and what ecological alternatives are actually feasible?"]
+      ]}
+    ]
+  },
+  "sv": {
+    "title": "Perspektivlabbet",
+    "subtitle": "Ett dilemma. Många legitima hänsyn. Ingen rangordning av människors utveckling.",
+    "notice": "En experimentell reflektionsövning inspirerad av Spiral Dynamics. De åtta perspektiven är tolkningsverktyg, inte validerade psykologiska kategorier. En människa kan uttrycka flera av dem samtidigt. Övningen är inget test och inga svar får mognadspoäng.",
+    "choose": "Välj ett dilemma", "voices": "Utforska rösterna", "prompt": "Vad är värt att värna här? Vad kan perspektivet missa?", "protect": "Hänsyn", "blind": "Fråga att pröva", "select": "Ge denna hänsyn särskild uppmärksamhet", "selected": "Hänsyn du valt att uppmärksamma", "none": "Inga val ännu. Du kan fortfarande beakta alla åtta.", "compose": "Forma ett svar", "composeHint": "Dina val är ett reflektionsstöd, inte en omröstning. Även andra hänsyn kan vara viktiga. Rättigheter och grundläggande behov kan inte åsidosättas bara för att de saknar stöd.", "plan": "Vad skulle du göra, och varför?", "tradeoff": "Vem riskerar att förlora, och vilka skydd eller alternativ skulle du erbjuda?", "evidence": "Vilka belägg eller vittnesmål skulle kunna få dig att ändra uppfattning?", "reset": "Rensa övningen", "privacy": "Dina anteckningar finns bara i sidans minne och försvinner när du laddar om den. Ingenting skickas in eller poängsätts.", "traditional": "Visa färgnamnen i Spiral Dynamics", "copy": "Reflektion att kopiera", "draftHint": "Ditt utkast visas här som vanlig text.",
+    "lenses": [
+      {"id":"beige","name":"Grundläggande behov","stage":"Beige","color":"#C1AA8E"},
+      {"id":"purple","name":"Tillhörighet","stage":"Lila","color":"#9673B6"},
+      {"id":"red","name":"Handlingskraft","stage":"Röd","color":"#D65C56"},
+      {"id":"blue","name":"Plikt och rättvisa","stage":"Blå","color":"#527FBE"},
+      {"id":"orange","name":"Ändamålsenlighet","stage":"Orange","color":"#E99441"},
+      {"id":"green","name":"Omsorg och inkludering","stage":"Grön","color":"#66A65E"},
+      {"id":"yellow","name":"Systemsamspel","stage":"Gul","color":"#D6B73F"},
+      {"id":"turquoise","name":"Ömsesidigt beroende","stage":"Turkos","color":"#3FAFA9"}
+    ],
+    "scenarios": [
+      {"id":"heat","name":"En ort i en värmebölja","description":"En fiktiv ort har begränsade medel inför en svår värmebölja. Den kan öppna svala samlingslokaler, förbättra bostäder, subventionera el eller investera i träd och skugga. Alla åtgärder kan inte finansieras omedelbart. Vad bör den göra?", "voices":[
+        ["Människor behöver vatten, en säker temperatur och tillförlitlig el nu.","Vem kan inte ta sig till en sval samlingslokal, och hur får de hjälp redan i kväll?"],
+        ["Grannar och lokala grupper som människor litar på vet vilka som kan vara isolerade.","Vilka står utanför dessa nätverk eller känner sig obekväma med att be dem om hjälp?"],
+        ["Invånarna behöver frihet och möjlighet att skydda sig själva utan att invänta tillstånd.","När är den egna handlingsfriheten beroende av resurser eller infrastruktur som man inte råder över?"],
+        ["Ansvar, villkor och fördelningsregler i krisen bör vara tydliga och konsekventa.","Kan enhetliga regler utestänga människor med ovanligt akuta behov?"],
+        ["Begränsade medel bör förebygga så mycket skada som möjligt, med stöd av belägg och praktiskt genomförande.","Vilka skador är svåra att mäta, och flyttar besparingarna bördor till andra?"],
+        ["Äldre, hyresgäster med låga inkomster och andra med begränsade möjligheter måste få komma till tals.","Hur kan delaktigheten bli meningsfull utan att den akuta hjälpen fördröjs?"],
+        ["Bostäder, el, transporter, hälsa och markanvändning hänger samman. Åtgärder kan förstärka eller motverka varandra.","Vilka beroenden spelar roll nu, och när är mer analys inte värd fördröjningen?"],
+        ["Långsiktig motståndskraft bör omfatta ekosystem, vatten, framtida invånare och annat liv.","Hur kan långsiktiga åtaganden förenas med omedelbart skydd?"]
+      ]},
+      {"id":"wood","name":"Bostäder eller skog?","description":"En fiktiv kommun behöver bostäder till överkomliga priser. En föreslagen byggplats är ett skogsområde som används av invånare och djurliv. Andra platser är möjliga, men kan kosta mer eller ta längre tid. Vad bör styra beslutet?", "voices":[
+        ["Människor behöver trygga bostäder som de har råd med.","Vilka saknar i dag en tillräckligt bra bostad, och hur länge kan de vänta?"],
+        ["Skogen bär gemensamma minnen och är en plats för gemenskap.","Vems tillhörighet erkänns, även bland nyinflyttade?"],
+        ["Invånare och markägare bör kunna forma sina liv och försvara sina intressen.","Vems handlingsutrymme begränsas av ojämlik makt eller ojämnt fördelade resurser?"],
+        ["Planlagstiftning, likabehandling och offentliga åtaganden måste respekteras.","Räcker de befintliga förfarandena för konflikten, och finns rättssäkra möjligheter att överklaga?"],
+        ["Jämför antalet bostäder, kostnader, förseningar och genomförbara alternativa platser.","Vad försvinner ur jämförelsen om vi fokuserar på det som är lätt att mäta?"],
+        ["Både de som inte har råd med en bostad och de som förlorar tillgången till natur bör få komma till tals.","Hur kan mindre organiserade eller frånvarande grupper delta?"],
+        ["Se transporter, markanvändning, bostadsutbud, ekologiska spridningsvägar och framtida efterfrågan i ett sammanhang.","Vilka osäkerheter skulle kunna ändra beslutet, och vilka är inte avgörande?"],
+        ["Beakta biologisk mångfald, ekologisk kontinuitet och ansvar för framtida generationer.","Vad riskerar att gå förlorat oåterkalleligt, och vilka ekologiska alternativ är faktiskt möjliga?"]
+      ]}
+    ]
+  }
+}

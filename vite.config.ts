@@ -40,14 +40,18 @@ export default defineConfig({
 			]
 		}),
 		tailwindcss(),
-		sveltekit({
-			compilerOptions: {
-				// Force runes mode for the project, except for libraries. Can be removed in svelte 6.
-				runes: ({ filename }) =>
-					filename.split(/[/\\]/).includes('node_modules') ? undefined : true
-			},
-			adapter: adapter()
-		})
+  sveltekit({
+      compilerOptions: {
+          runes: ({ filename }) =>
+              filename.split(/[/\\]/).includes('node_modules')
+                  ? undefined
+                  : true
+      },
+      paths: {
+          base: (process.env.BASE_PATH || '') as '' | `/${string}`
+      },
+      adapter: adapter()
+  })
 	],
 	test: {
 		expect: { requireAssertions: true },
