@@ -34,9 +34,9 @@
 <DiscoveryMoment />
 
 <section id="explore" class="wm-explore wm-wrap" aria-labelledby="explore-title">
-  <h2 id="explore-title">{t.three}</h2>
-  <p class="wm-section-intro">{t.threeDesc}</p>
-  <div class="wm-grid">
+  <h2 id="explore-title">{t.four}</h2>
+  <p class="wm-section-intro">{t.fourDesc}</p>
+  <div class="wm-grid wm-home-grid">
     {#each t.labs as lab (lab.id)}
       <ExplorationCard {lab} visit={t.visit} />
     {/each}
@@ -51,3 +51,8 @@
     <p class="wm-motto">{t.motto}</p>
   </div>
 </section>
+
+<style>
+  .wm-home-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  @media (max-width: 720px) { .wm-home-grid { grid-template-columns: 1fr; } }
+</style>

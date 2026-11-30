@@ -20,7 +20,7 @@
     "motto": "The whole need not diminish the many. The many need not diminish the whole.",
     "footer": "An evolving experiment in inquiry",
     "aboutTitle": "A space for inquiry, experience and discovery.",
-    "aboutIntro": "Whole & Many explores how we see, how things relate, and how we draw distinctions. It grew out of experiments on Spiralize, and invites many ways of investigating reality without demanding a shared worldview.",
+    "aboutIntro": "Whole & Many explores how we see, how things relate, how we draw distinctions and how we inquire. It grew out of experiments on Spiralize, and invites many ways of investigating reality without demanding a shared worldview.",
     "principlesTitle": "What guides us",
     "principles": [
       [
@@ -81,8 +81,19 @@
           "Maps & Reality"
         ],
         "source": "https://spiralize.org/distinction/"
+      },
+      {
+        "id": "garden",
+        "title": "Inquiry Garden",
+        "question": "How do we discover?",
+        "desc": "Cultivate open questions through thought, experience, imagination and reflection.",
+        "wings": [
+          "Living Questions"
+        ]
       }
-    ]
+    ],
+    "four": "Four ways to inquire",
+    "fourDesc": "Start anywhere. Each environment opens a different window onto the world and our experience of it."
   },
   "sv": {
     "skip": "Hoppa till innehållet",
@@ -105,7 +116,7 @@
     "motto": "Helheten behöver inte förminska mångfalden. Mångfalden behöver inte förminska helheten.",
     "footer": "Ett växande experiment i utforskande",
     "aboutTitle": "En plats för frågor, erfarenhet och upptäckter.",
-    "aboutIntro": "Whole & Many utforskar hur vi ser, hur saker förhåller sig till varandra och hur vi gör åtskillnader. Projektet växte fram ur experiment på Spiralize och välkomnar många sätt att undersöka verkligheten, utan krav på en gemensam världsbild.",
+    "aboutIntro": "Whole & Many utforskar hur vi ser, hur saker förhåller sig till varandra, hur vi gör åtskillnader och hur vi undersöker det vi möter. Projektet växte fram ur experiment på Spiralize och välkomnar många sätt att undersöka verkligheten, utan krav på en gemensam världsbild.",
     "principlesTitle": "Vad vägleder oss",
     "principles": [
       [
@@ -166,7 +177,18 @@
           "Kartor och verklighet"
         ],
         "source": "https://spiralize.org/distinction/"
+      },
+      {
+        "id": "garden",
+        "title": "Utforskandets trädgård",
+        "question": "Hur upptäcker vi?",
+        "desc": "Odla öppna frågor genom tanke, erfarenhet, fantasi och reflektion.",
+        "wings": [
+          "Levande frågor"
+        ]
       }
-    ]
+    ],
+    "four": "Fyra sätt att utforska",
+    "fourDesc": "Börja var du vill. Varje miljö öppnar ett annat fönster mot världen och vår upplevelse av den."
   }
 }

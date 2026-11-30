@@ -1,0 +1,32 @@
+.garden-page { max-width: 950px; padding-block: 36px 80px; --garden-accent: var(--wm-contemplation); }
+.garden-nav { display: flex; flex-wrap: wrap; gap: 12px 24px; font-size: .9rem; }
+.garden-nav a { color: var(--wm-link); text-decoration: underline; text-underline-offset: 4px; }
+.garden-hero { text-align: center; padding: 38px 0; }
+.garden-hero h1 { font-size: clamp(2.4rem, 6vw, 4.2rem); margin: 12px 0; letter-spacing: -.035em; }
+.garden-flower { display:block; width: min(100%, 190px); margin-inline:auto; height:auto; color: var(--garden-accent); }
+.garden-tagline { font-family: var(--wm-serif); font-style: italic; color: var(--garden-accent); font-size: 1.4rem; margin: 12px 0; }
+.garden-intro { max-width: 65ch; margin: 15px auto 0; color: var(--wm-muted); }
+.garden-hero-small { padding-block: 30px; }
+.garden-panel { background:var(--wm-surface); border:1px solid var(--wm-line); border-radius:20px; padding:clamp(18px,4vw,36px); margin-bottom:18px; min-width:0; }
+.garden-panel p { margin: 0 0 14px; }
+.garden-panel .garden-small-heading { font-family:var(--wm-sans); font-size:1rem; font-weight:650; margin:0 0 12px; line-height:1.5; }
+.garden-question-list { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; padding:0; margin:24px 0; list-style:none; }
+.garden-question-list li { padding:12px; border-radius:10px; background:var(--wm-closing); color:var(--garden-accent); }
+.garden-choices { display:flex; flex-wrap:wrap; gap:8px; }
+.garden-choice { cursor:pointer; padding:10px 15px; border:1px solid var(--wm-control-line); border-radius:10px; color:var(--wm-ink); background:var(--wm-surface); font:inherit; font-size:.9rem; text-align:left; overflow-wrap:anywhere; }
+.garden-choice:hover { background:var(--wm-surface-raised); }
+.garden-choice[aria-pressed=true] { background:var(--wm-button-bg); color:var(--wm-button-fg); border-color:var(--wm-button-bg); }
+.garden-opening { display:grid; grid-template-columns:minmax(0,1fr) minmax(100px,160px); gap:20px; align-items:center; margin-bottom:24px; }
+.garden-opening p { color:var(--wm-muted); }
+.garden-doors { margin-bottom:20px; }
+.garden-prompt { border:1px solid var(--wm-closing-line); background:var(--wm-closing); border-radius:16px; padding:clamp(18px,4vw,30px); }
+.garden-prompt .wm-eyebrow { color:var(--garden-accent); }
+.garden-prompt h3 { font-size:clamp(1.5rem,3vw,2rem); margin:0 0 15px; }
+.garden-prompt .garden-follow { color:var(--wm-motto); font-family:var(--wm-serif); font-style:italic; font-size:1.18rem; margin:20px 0 0; }
+.garden-panel .garden-muted { color:var(--wm-muted); font-size:.85rem; margin:12px 0 0; }
+.garden-notes,.garden-related { margin-top:26px; padding-top:22px; border-top:1px solid var(--wm-line); }
+.garden-notes label { display:block; font-weight:650; margin-bottom:10px; }
+.garden-notes textarea { width:100%; box-sizing:border-box; resize:vertical; border:1px solid var(--wm-control-line); border-radius:10px; color:var(--wm-ink); background:var(--wm-paper); padding:14px; font:inherit; }
+.garden-notes textarea::placeholder { color:var(--wm-muted); opacity:1; }
+.garden-rhythm { text-align:center; font-family:var(--wm-serif); font-size:1.2rem; font-style:italic; color:var(--wm-motto); max-width:55ch; margin:32px auto 0; }
+@media (max-width:560px) { .garden-opening,.garden-question-list { grid-template-columns:1fr; } .garden-opening .garden-flower { width:115px; } .garden-choices .garden-choice { flex:1 1 130px; } }
