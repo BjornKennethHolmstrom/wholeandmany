@@ -98,14 +98,20 @@
 					SV
 				</button>
 			</div>
-			<label class="wm-theme">
-				<span>{$language === 'sv' ? 'Tema' : 'Theme'}</span>
-				<select value={theme} onchange={(event) => chooseTheme(event.currentTarget.value)}>
+			<div class="wm-theme">
+				<label for="wm-theme-select">
+					{$language === 'sv' ? 'Tema' : 'Theme'}
+				</label>
+				<select
+					id="wm-theme-select"
+					value={theme}
+					onchange={(event) => chooseTheme(event.currentTarget.value)}
+				>
 					<option value="system">System</option>
 					<option value="light">{$language === 'sv' ? 'Ljust' : 'Light'}</option>
 					<option value="dark">{$language === 'sv' ? 'Mörkt' : 'Dark'}</option>
 				</select>
-			</label>
+			</div>
 		</nav>
 	</header>
 	<main id="main" tabindex="-1">{@render children()}</main>

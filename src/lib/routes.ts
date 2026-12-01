@@ -77,7 +77,10 @@ export const pages: Record<PageKey, PageInfo> = {
 	},
 	garden: { route: '/garden', label: { en: 'Inquiry Garden', sv: 'Utforskandets trädgård' } },
 	living: { route: '/garden/living', label: { en: 'Living Questions', sv: 'Levande frågor' } },
-	possibilities: { route: '/garden/possibilities', label: { en: 'Possibilities', sv: 'Möjligheter' } }
+	possibilities: {
+		route: '/garden/possibilities',
+		label: { en: 'Possibilities', sv: 'Möjligheter' }
+	}
 };
 
 /** Visible label for the "related pages" landmark. */

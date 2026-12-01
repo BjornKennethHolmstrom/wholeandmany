@@ -21,14 +21,8 @@
 		"aboutIntro": "Whole & Many explores how we see, how things relate, how we draw distinctions and how we inquire. It grew out of experiments on Spiralize, and invites many ways of investigating reality without demanding a shared worldview.",
 		"principlesTitle": "What guides us",
 		"principles": [
-			[
-				"Openness",
-				"Make room for different worldviews, and for questions that remain unanswered."
-			],
-			[
-				"Discernment",
-				"Distinguish evidence, interpretation, illustration and speculation."
-			],
+			["Openness", "Make room for different worldviews, and for questions that remain unanswered."],
+			["Discernment", "Distinguish evidence, interpretation, illustration and speculation."],
 			[
 				"Integration",
 				"Explore relationships without forcing agreement or dissolving real differences."
@@ -37,10 +31,7 @@
 				"Care",
 				"Attend to consequences and people, without confusing understanding with endorsement."
 			],
-			[
-				"Play",
-				"Make room for curiosity, creativity and wonder."
-			]
+			["Play", "Make room for curiosity, creativity and wonder."]
 		],
 		"aboutEnd": "The experiments are invitations, not assessments of maturity or prescriptions for how to live.",
 		"labs": [
@@ -50,10 +41,7 @@
 				"title": "Perspective Lab",
 				"question": "How do we see?",
 				"desc": "Encounter different values, viewpoints and ways of observing the same reality.",
-				"wings": [
-					"Dilemmas",
-					"Observer & Observed"
-				]
+				"wings": ["Dilemmas", "Observer & Observed"]
 			},
 			{
 				"id": "paradox",
@@ -61,11 +49,7 @@
 				"title": "Paradox Playground",
 				"question": "How do things relate?",
 				"desc": "Play with opposites, tensions, complementarities and the possibilities between them.",
-				"wings": [
-					"Navigate",
-					"Interrelate",
-					"Contemplate"
-				]
+				"wings": ["Navigate", "Interrelate", "Contemplate"]
 			},
 			{
 				"id": "distinction",
@@ -73,22 +57,14 @@
 				"title": "Distinction Lab",
 				"question": "How do we differentiate?",
 				"desc": "Investigate categories, boundaries, identity and the relationship between parts and wholes.",
-				"wings": [
-					"Experiments",
-					"Canvas",
-					"Parts & Wholes",
-					"Maps & Reality"
-				]
+				"wings": ["Experiments", "Canvas", "Parts & Wholes", "Maps & Reality"]
 			},
 			{
 				"id": "garden",
 				"title": "Inquiry Garden",
 				"question": "How do we discover?",
 				"desc": "Cultivate open questions through thought, experience, imagination and reflection.",
-				"wings": [
-					"Living Questions",
-					"Possibilities"
-				],
+				"wings": ["Living Questions", "Possibilities"],
 				"page": "garden"
 			}
 		],
@@ -117,14 +93,8 @@
 		"aboutIntro": "Whole & Many utforskar hur vi ser, hur saker förhåller sig till varandra, hur vi gör åtskillnader och hur vi undersöker det vi möter. Projektet växte fram ur experiment på Spiralize och välkomnar många sätt att undersöka verkligheten, utan krav på en gemensam världsbild.",
 		"principlesTitle": "Vad vägleder oss",
 		"principles": [
-			[
-				"Öppenhet",
-				"Ge utrymme för olika världsbilder och för frågor som förblir obesvarade."
-			],
-			[
-				"Urskillning",
-				"Skilj mellan evidens, tolkning, illustration och spekulation."
-			],
+			["Öppenhet", "Ge utrymme för olika världsbilder och för frågor som förblir obesvarade."],
+			["Urskillning", "Skilj mellan evidens, tolkning, illustration och spekulation."],
 			[
 				"Integration",
 				"Utforska samband utan att tvinga fram enighet eller upplösa verkliga skillnader."
@@ -133,10 +103,7 @@
 				"Omsorg",
 				"Var uppmärksam på människor och konsekvenser, utan att förväxla förståelse med godkännande."
 			],
-			[
-				"Lekfullhet",
-				"Ge utrymme för nyfikenhet, kreativitet och förundran."
-			]
+			["Lekfullhet", "Ge utrymme för nyfikenhet, kreativitet och förundran."]
 		],
 		"aboutEnd": "Experimenten är inbjudningar, inte mätningar av mognad eller föreskrifter om hur man bör leva.",
 		"labs": [
@@ -146,10 +113,7 @@
 				"title": "Perspektivlabbet",
 				"question": "Hur ser vi?",
 				"desc": "Möt olika värderingar, synsätt och sätt att observera samma verklighet.",
-				"wings": [
-					"Dilemman",
-					"Observatör och observerat"
-				]
+				"wings": ["Dilemman", "Observatör och observerat"]
 			},
 			{
 				"id": "paradox",
@@ -157,11 +121,7 @@
 				"title": "Paradoxverkstaden",
 				"question": "Hur förhåller sig saker till varandra?",
 				"desc": "Lek med motsatser, spänningar, komplementaritet och möjligheterna däremellan.",
-				"wings": [
-					"Navigera",
-					"Samspel",
-					"Kontemplera"
-				]
+				"wings": ["Navigera", "Samspel", "Kontemplera"]
 			},
 			{
 				"id": "distinction",
@@ -169,22 +129,14 @@
 				"title": "Distinktionslabbet",
 				"question": "Hur skiljer vi saker åt?",
 				"desc": "Undersök kategorier, gränser, identitet och relationen mellan delar och helheter.",
-				"wings": [
-					"Experiment",
-					"Canvas",
-					"Delar och helheter",
-					"Kartor och verklighet"
-				]
+				"wings": ["Experiment", "Canvas", "Delar och helheter", "Kartor och verklighet"]
 			},
 			{
 				"id": "garden",
 				"title": "Utforskandets trädgård",
 				"question": "Hur upptäcker vi?",
 				"desc": "Odla öppna frågor genom tanke, erfarenhet, fantasi och reflektion.",
-				"wings": [
-					"Levande frågor",
-					"Möjligheter"
-				],
+				"wings": ["Levande frågor", "Möjligheter"],
 				"page": "garden"
 			}
 		],

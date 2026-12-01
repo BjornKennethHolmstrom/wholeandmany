@@ -4,7 +4,7 @@ test('theme follows system, supports overrides and persists', async ({ page }) =
 	await page.emulateMedia({ colorScheme: 'dark' });
 	await page.goto('/');
 	const html = page.locator('html');
-	const theme = page.getByLabel('Theme');
+ const theme = page.getByLabel('Theme', { exact: true });
 	await expect(theme).toHaveValue('system');
 	await expect(html).toHaveAttribute('data-theme', 'dark');
 	await theme.selectOption('light');
@@ -22,5 +22,7 @@ test('theme follows system, supports overrides and persists', async ({ page }) =
 	await page.emulateMedia({ colorScheme: 'dark' });
 	await expect(html).toHaveAttribute('data-theme', 'dark');
 	await page.getByRole('button', { name: 'SV', exact: true }).click();
-	await expect(page.getByLabel('Tema')).toHaveValue('system');
+	await expect(
+    page.getByLabel('Tema', { exact: true })
+ ).toHaveValue('system');
 });
