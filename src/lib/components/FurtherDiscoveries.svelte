@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { resolve } from '$app/paths';
+  import DeepLink from './DeepLink.svelte';
   import { language } from '../stores/language';
   import { discoveryText } from '../data/discovery-text';
   import { aggregate } from '../data/maps-model';
@@ -21,8 +21,8 @@
   const nameOptions = ['none', 'leaf', 'flame', 'wave'] as const;
   let regions = $derived(aggregate(heat === 'average' ? 'whole' : 'cells'));
   const destinations = {
-    heat: '/distinction/maps', figure: '/perspective/observer',
-    network: '/distinction/parts', naming: '/paradox/contemplate'
+    heat: 'maps', figure: 'observer',
+    network: 'parts', naming: 'contemplate'
   } as const;
   const silhouette = 'M98 18 C110 37 112 57 107 75 L103 85 L127 105 Q129 110 116 113 L109 116 Q122 121 116 126 Q121 131 111 135 Q122 149 108 156 L98 159 Q92 174 104 183 L73 222 H247 L216 183 Q228 174 222 159 L212 156 Q198 149 209 135 Q199 131 204 126 Q198 121 211 116 L204 113 Q191 110 193 105 L217 85 L213 75 C208 57 210 37 222 18 Z';
   let reflectionVisible = $derived(active === 'heat' ? heatExplored : active === 'figure' ? figureExplored : active === 'network' ? networkExplored : namingExplored);
@@ -116,7 +116,7 @@
       </div>
     </div>
     <div class="discovery-footer">
-      <a class="wm-text-link" href={resolve(destinations[active])}>{t[active].link} <span aria-hidden="true">↗</span></a>
+      <DeepLink page={destinations[active]} class="wm-text-link">{t[active].link} <span aria-hidden="true">↗</span></DeepLink>
       <a class="wm-text-link" href="#explore">{t.browse} <span aria-hidden="true">↓</span></a>
     </div>
   </div>

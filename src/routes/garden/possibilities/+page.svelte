@@ -1,4 +1,6 @@
 <script lang="ts">
+  import DeepLink from '../../../lib/components/DeepLink.svelte';
+  import Seo from '../../../lib/components/Seo.svelte';
   import { tick } from 'svelte';
   import { resolve } from '$app/paths';
   import { language } from '../../../lib/stores/language';
@@ -48,16 +50,13 @@
   }
 </script>
 
-<svelte:head>
-  <title>{t.name} — {$language === 'sv' ? 'Utforskandets trädgård' : 'Inquiry Garden'} | Whole &amp; Many</title>
-  <meta name="description" content={t.intro} />
-</svelte:head>
+<Seo title={`${t.name} — ${$language === 'sv' ? 'Utforskandets trädgård' : 'Inquiry Garden'} | Whole & Many`} description={t.intro} />
 
 <div class="wm-wrap garden-page possibilities-page">
   <nav class="garden-nav" aria-label={$language === 'sv' ? 'Relaterade sidor' : 'Related pages'}>
-    <a href={`${resolve('/')}#explore`}>{t.all}</a>
-    <a href={resolve('/garden')}>{t.garden}</a>
-    <a href={resolve('/garden/living')}>{t.living}</a>
+    <DeepLink page="explore">{t.all}</DeepLink>
+    <DeepLink page="garden">{t.garden}</DeepLink>
+    <DeepLink page="living">{t.living}</DeepLink>
   </nav>
 
   <header class="garden-hero garden-hero-small">
@@ -176,7 +175,7 @@
   <section class="garden-panel" aria-labelledby="possibility-related">
     <h2 id="possibility-related" class="garden-small-heading">{t.related}</h2>
     <div class="garden-nav">
-      <a href={resolve('/garden/living')}>{t.living}</a>
+      <DeepLink page="living">{t.living}</DeepLink>
       <a href={resolve('/distinction/maps')}>{t.maps}</a>
       <a href={resolve('/distinction/parts')}>{t.parts}</a>
     </div>

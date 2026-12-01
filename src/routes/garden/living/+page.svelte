@@ -1,7 +1,8 @@
 <script lang="ts">
-  import { resolve } from '$app/paths';
+  import DeepLink from '../../../lib/components/DeepLink.svelte';
+  import Seo from '../../../lib/components/Seo.svelte';
   import { language } from '../../../lib/stores/language';
-  import { gardenText, doorIds, questionIds, type DoorId, type QuestionId, type LinkId } from '../../../lib/data/garden';
+  import { gardenText, doorIds, questionIds, type DoorId, type QuestionId } from '../../../lib/data/garden';
   let t = $derived(gardenText[$language]);
   let selected = $state<QuestionId>('self');
   let selections = $state<Record<QuestionId, DoorId>>({self:'consider',knowing:'consider',freedom:'consider',understanding:'consider',meaning:'consider'});
@@ -9,30 +10,15 @@
   let door = $derived(selections[selected]);
   let inquiry = $derived(t.questions[selected]);
   let prompt = $derived(inquiry.doors[door]);
-  function linkPath(id: LinkId) {
-    switch(id) {
-      case 'observer': return resolve('/perspective/observer');
-      case 'canvas': return resolve('/distinction/canvas');
-      case 'maps': return resolve('/distinction/maps');
-      case 'navigate': return resolve('/paradox/navigate');
-      case 'dilemmas': return resolve('/perspective/dilemmas');
-      case 'interrelate': return resolve('/paradox/interrelate');
-      case 'contemplate': return resolve('/paradox/contemplate');
-      case 'parts': return resolve('/distinction/parts');
-    }
-  }
 </script>
 
-<svelte:head>
-  <title>{t.living} — {t.name} | Whole &amp; Many</title>
-  <meta name="description" content={t.livingIntro} />
-</svelte:head>
+<Seo title={`${t.living} — ${t.name} | Whole & Many`} description={t.livingIntro} />
 
 <div class="wm-wrap garden-page">
   <nav class="garden-nav" aria-label={$language === 'sv' ? 'Relaterade sidor' : 'Related pages'}>
-    <a href={`${resolve('/')}#explore`}>{t.all}</a>
-    <a href={resolve('/garden')}>{t.gardenLink}</a>
-    <a href={resolve('/garden/possibilities')}>{$language === 'sv' ? 'Möjligheter' : 'Possibilities'}</a>
+    <DeepLink page="explore">{t.all}</DeepLink>
+    <DeepLink page="garden">{t.gardenLink}</DeepLink>
+    <DeepLink page="possibilities">{$language === 'sv' ? 'Möjligheter' : 'Possibilities'}</DeepLink>
   </nav>
   <header class="garden-hero garden-hero-small">
     <p class="wm-eyebrow">{t.name}</p>
@@ -83,7 +69,7 @@
       <h3 class="garden-small-heading">{t.related}</h3>
       <div class="garden-nav">
         {#each inquiry.related as id (id)}
-          <a href={linkPath(id)}>{t.linkNames[id]} <span aria-hidden="true">→</span></a>
+          <DeepLink page={id}>{t.linkNames[id]} <span aria-hidden="true">→</span></DeepLink>
         {/each}
       </div>
     </div>

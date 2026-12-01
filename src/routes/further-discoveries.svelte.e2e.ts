@@ -1,4 +1,4 @@
-import { expect, test } from '@playwright/test';
+import { expect, test } from './e2e-utils';
 
 test('five discoveries can be selected without losing state', async ({ page }) => {
   await page.goto('/');

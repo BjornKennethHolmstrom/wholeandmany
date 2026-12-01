@@ -1,8 +1,9 @@
 <script lang="ts">
-  import { resolve } from '$app/paths';
-  type Lab = { id: string; title: string; question: string; desc: string; wings: string[] };
+  import DeepLink from './DeepLink.svelte';
+  import type { PageKey } from '../routes';
+  type Lab = { id: string; page: string; title: string; question: string; desc: string; wings: string[] };
   let { lab, visit }: { lab: Lab; visit: string } = $props();
-  let href = $derived(lab.id === 'perspective' ? resolve('/perspective') : lab.id === 'paradox' ? resolve('/paradox') : lab.id === 'garden' ? resolve('/garden') : resolve('/distinction'));
+
 </script>
 <article class={`wm-card wm-${lab.id}`}>
   <div class="wm-card-mark" aria-hidden="true">
@@ -24,9 +25,6 @@
   </div>
   <h3>{lab.title}</h3><p class="wm-question">{lab.question}</p><p>{lab.desc}</p>
   <ul class="wm-wings">{#each lab.wings as wing (wing)}<li>{wing}</li>{/each}</ul>
-  <a class="wm-card-link" href={href}>{visit}<span class="wm-visually-hidden"> {lab.title}</span><span aria-hidden="true">↗</span></a>
+  <DeepLink page={lab.page as PageKey} class="wm-card-link">{visit}<span class="wm-visually-hidden"> {lab.title}</span><span aria-hidden="true">↗</span></DeepLink>
 </article>
 
-<style>
-  .wm-garden { --wm-accent: var(--wm-contemplation); --wm-tint: var(--wm-closing); }
-</style>

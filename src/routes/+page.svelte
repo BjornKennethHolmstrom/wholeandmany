@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Seo from '../lib/components/Seo.svelte';
   import { resolve } from '$app/paths';
   import Logo from '../lib/components/Logo.svelte';
   import ExplorationCard from '../lib/components/ExplorationCard.svelte';
@@ -9,10 +10,7 @@
   let t = $derived(content[$language]);
 </script>
 
-<svelte:head>
-  <title>Whole &amp; Many — {t.headline}</title>
-  <meta name="description" content={t.intro} />
-</svelte:head>
+<Seo title={`Whole & Many — ${t.headline}`} description={t.intro} />
 
 <section class="wm-hero wm-wrap">
   <div class="wm-hero-copy">

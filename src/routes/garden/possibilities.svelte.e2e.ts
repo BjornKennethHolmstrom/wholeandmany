@@ -1,4 +1,4 @@
-import { expect, test } from '@playwright/test';
+import { expect, test } from '../e2e-utils';
 
 test('discover possibilities from the garden and switch between premises', async ({ page }) => {
   await page.goto('/garden/');

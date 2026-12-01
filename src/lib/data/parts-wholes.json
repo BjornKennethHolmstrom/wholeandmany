@@ -1,708 +1,632 @@
 {
-  "en": {
-    "title": "Parts & Wholes",
-    "subtitle": "Change the boundary, not the world.",
-    "intro": "Explore three simplified systems. Choose what counts as the whole, compare it with another framing, or draw your own membership. The entities and connections stay the same.",
-    "choose": "Choose a system",
-    "frame": "Choose a boundary",
-    "custom": "Custom boundary",
-    "members": "Included entities",
-    "compare": "Compare with",
-    "none": "No comparison",
-    "inside": "Within the selected boundary",
-    "cross": "Across the selected boundary",
-    "outside": "Outside the selected boundary",
-    "both": "In both",
-    "onlyA": "Only in selected boundary",
-    "onlyB": "Only in comparison boundary",
-    "neither": "In neither",
-    "connections": "Connections",
-    "fixed": "The diagram shows membership through colored outlines, not physical borders. Connections are illustrative and unweighted; counting them does not measure importance.",
-    "question": "Reflect",
-    "notes": "Your reflection",
-    "export": "Copyable reflection",
-    "reset": "Reset this system",
-    "selected": "Selected",
-    "compared": "Comparison",
-    "empty": "No connections in this group.",
-    "customHint": "Select any entities. This constructs a model boundary; it does not establish that the resulting collection is a coherent system.",
-    "privacy": "Notes stay on this page until you leave or reset. No data is submitted.",
-    "legend": "Solid teal: selected · dashed amber: comparison · dashed line: crosses selected boundary",
-    "compareHint": "The two boundaries may overlap, be nested, or be disjoint.",
-    "cases": [
-      {
-        "id": "tree",
-        "title": "A tree and its surroundings",
-        "intro": "A tree is a recognizable organism, but its life also depends on exchanges with its surroundings. The diagram is a simplified model, not a complete ecology.",
-        "nodes": [
-          {
-            "id": "leaf",
-            "label": "Leaf",
-            "x": 105,
-            "y": 45
-          },
-          {
-            "id": "trunk",
-            "label": "Trunk",
-            "x": 105,
-            "y": 110
-          },
-          {
-            "id": "roots",
-            "label": "Roots",
-            "x": 105,
-            "y": 175
-          },
-          {
-            "id": "fungi",
-            "label": "Fungi",
-            "x": 245,
-            "y": 175
-          },
-          {
-            "id": "soil",
-            "label": "Soil",
-            "x": 245,
-            "y": 110
-          },
-          {
-            "id": "air",
-            "label": "Air",
-            "x": 245,
-            "y": 45
-          }
-        ],
-        "edges": [
-          {
-            "a": "air",
-            "b": "leaf",
-            "label": "Gas exchange"
-          },
-          {
-            "a": "leaf",
-            "b": "trunk",
-            "label": "Sugars"
-          },
-          {
-            "a": "trunk",
-            "b": "roots",
-            "label": "Transport"
-          },
-          {
-            "a": "roots",
-            "b": "fungi",
-            "label": "Exchange"
-          },
-          {
-            "a": "soil",
-            "b": "roots",
-            "label": "Water & minerals"
-          },
-          {
-            "a": "fungi",
-            "b": "soil",
-            "label": "Nutrient cycling"
-          }
-        ],
-        "frames": [
-          {
-            "id": "leaf",
-            "title": "A leaf",
-            "members": [
-              "leaf"
-            ],
-            "desc": "A leaf can be studied as a whole with its own internal structures, while remaining a part of the tree."
-          },
-          {
-            "id": "organism",
-            "title": "The tree",
-            "members": [
-              "leaf",
-              "trunk",
-              "roots"
-            ],
-            "desc": "This boundary foregrounds the organism. It does not make its environmental dependencies disappear."
-          },
-          {
-            "id": "ecosystem",
-            "title": "A local ecological system",
-            "members": [
-              "leaf",
-              "trunk",
-              "roots",
-              "fungi",
-              "soil",
-              "air"
-            ],
-            "desc": "A broader boundary includes more exchanges. Other influences, such as weather and sunlight, are still omitted."
-          }
-        ],
-        "prompt": "Which boundary is useful for treating a damaged leaf? For understanding the health of the tree? For conserving a forest?"
-      },
-      {
-        "id": "community",
-        "title": "A person in overlapping communities",
-        "intro": "One person can participate in several communities at once. Their relationships do not necessarily form a single nested hierarchy.",
-        "nodes": [
-          {
-            "id": "person",
-            "label": "Person",
-            "x": 175,
-            "y": 110
-          },
-          {
-            "id": "family",
-            "label": "Family",
-            "x": 80,
-            "y": 45
-          },
-          {
-            "id": "friend",
-            "label": "Friend",
-            "x": 270,
-            "y": 45
-          },
-          {
-            "id": "team",
-            "label": "Team",
-            "x": 80,
-            "y": 175
-          },
-          {
-            "id": "neighbor",
-            "label": "Neighbor",
-            "x": 270,
-            "y": 175
-          }
-        ],
-        "edges": [
-          {
-            "a": "person",
-            "b": "family",
-            "label": "Care"
-          },
-          {
-            "a": "person",
-            "b": "friend",
-            "label": "Friendship"
-          },
-          {
-            "a": "person",
-            "b": "team",
-            "label": "Shared work"
-          },
-          {
-            "a": "person",
-            "b": "neighbor",
-            "label": "Local ties"
-          },
-          {
-            "a": "friend",
-            "b": "neighbor",
-            "label": "Shared interests"
-          },
-          {
-            "a": "family",
-            "b": "neighbor",
-            "label": "Mutual help"
-          }
-        ],
-        "frames": [
-          {
-            "id": "home",
-            "title": "Household",
-            "members": [
-              "person",
-              "family"
-            ],
-            "desc": "A household boundary can help clarify shared responsibilities and resources."
-          },
-          {
-            "id": "work",
-            "title": "Working group",
-            "members": [
-              "person",
-              "team"
-            ],
-            "desc": "The person is part of both groups. Neither group is a subset of the other."
-          },
-          {
-            "id": "local",
-            "title": "Local social network",
-            "members": [
-              "person",
-              "family",
-              "friend",
-              "neighbor"
-            ],
-            "desc": "A network can cross institutional categories, but not every meaningful relationship is local."
-          }
-        ],
-        "prompt": "Can someone belong to several wholes without any of them fully defining who that person is?"
-      },
-      {
-        "id": "water",
-        "title": "A river across boundaries",
-        "intro": "The same river can be represented through ecological, administrative or infrastructure boundaries. This fictional example shows only a few connections.",
-        "nodes": [
-          {
-            "id": "upper",
-            "label": "Upper river",
-            "x": 80,
-            "y": 40
-          },
-          {
-            "id": "town",
-            "label": "Town A",
-            "x": 80,
-            "y": 115
-          },
-          {
-            "id": "farm",
-            "label": "Farm",
-            "x": 80,
-            "y": 190
-          },
-          {
-            "id": "lower",
-            "label": "Lower river",
-            "x": 270,
-            "y": 40
-          },
-          {
-            "id": "townb",
-            "label": "Town B",
-            "x": 270,
-            "y": 115
-          },
-          {
-            "id": "wet",
-            "label": "Wetland",
-            "x": 270,
-            "y": 190
-          }
-        ],
-        "edges": [
-          {
-            "a": "upper",
-            "b": "lower",
-            "label": "River flow"
-          },
-          {
-            "a": "upper",
-            "b": "town",
-            "label": "Water intake"
-          },
-          {
-            "a": "farm",
-            "b": "lower",
-            "label": "Runoff"
-          },
-          {
-            "a": "lower",
-            "b": "townb",
-            "label": "Water intake"
-          },
-          {
-            "a": "lower",
-            "b": "wet",
-            "label": "Water flow"
-          },
-          {
-            "a": "town",
-            "b": "farm",
-            "label": "Local exchange"
-          }
-        ],
-        "frames": [
-          {
-            "id": "municipal",
-            "title": "Municipality A",
-            "members": [
-              "upper",
-              "town",
-              "farm"
-            ],
-            "desc": "An administrative boundary can clarify authority, but water and consequences cross it."
-          },
-          {
-            "id": "watershed",
-            "title": "Watershed",
-            "members": [
-              "upper",
-              "lower",
-              "farm",
-              "wet"
-            ],
-            "desc": "An ecological framing highlights water flows. It may leave out people and institutions essential for decisions."
-          },
-          {
-            "id": "service",
-            "title": "Shared water service",
-            "members": [
-              "upper",
-              "lower",
-              "town",
-              "townb"
-            ],
-            "desc": "A service boundary brings users and infrastructure together while leaving some ecological impacts outside."
-          }
-        ],
-        "prompt": "Who gains or loses visibility when responsibility is organized around municipal, ecological or service boundaries?"
-      }
-    ]
-  },
-  "sv": {
-    "title": "Delar och helheter",
-    "subtitle": "Ändra gränsen, inte världen.",
-    "intro": "Utforska tre förenklade system. Välj vad som räknas som helheten, jämför med en annan inramning eller välj egna delar. Delarna och sambanden är desamma.",
-    "choose": "Välj ett system",
-    "frame": "Välj en systemgräns",
-    "custom": "Egen gräns",
-    "members": "Delar som ingår",
-    "compare": "Jämför med",
-    "none": "Ingen jämförelse",
-    "inside": "Inom den valda gränsen",
-    "cross": "Över den valda gränsen",
-    "outside": "Utanför den valda gränsen",
-    "both": "I båda",
-    "onlyA": "Bara inom vald gräns",
-    "onlyB": "Bara inom jämförelsegräns",
-    "neither": "I ingen av dem",
-    "connections": "Samband",
-    "fixed": "Diagrammet visar tillhörighet med färgade konturer, inte fysiska gränser. Sambanden är illustrativa och oviktade; deras antal mäter inte betydelse.",
-    "question": "Reflektera",
-    "notes": "Din reflektion",
-    "export": "Reflektion att kopiera",
-    "reset": "Återställ systemet",
-    "selected": "Vald",
-    "compared": "Jämförelse",
-    "empty": "Inga samband i denna grupp.",
-    "customHint": "Välj valfria delar. Det skapar en modellgräns, men visar inte att samlingen verkligen är ett sammanhängande system.",
-    "privacy": "Anteckningar stannar på sidan tills du lämnar den eller återställer. Inga uppgifter skickas.",
-    "legend": "Heldragen turkos: vald · streckad bärnsten: jämförelse · streckat samband: korsar vald gräns",
-    "compareHint": "Gränserna kan överlappa, vara inneslutna i varandra eller vara åtskilda.",
-    "cases": [
-      {
-        "id": "tree",
-        "title": "Ett träd och dess omgivning",
-        "intro": "Ett träd är en urskiljbar organism, men dess liv är också beroende av utbyten med omgivningen. Diagrammet är en förenklad modell, inte en fullständig ekologi.",
-        "nodes": [
-          {
-            "id": "leaf",
-            "label": "Blad",
-            "x": 105,
-            "y": 45
-          },
-          {
-            "id": "trunk",
-            "label": "Stam",
-            "x": 105,
-            "y": 110
-          },
-          {
-            "id": "roots",
-            "label": "Rötter",
-            "x": 105,
-            "y": 175
-          },
-          {
-            "id": "fungi",
-            "label": "Svampar",
-            "x": 245,
-            "y": 175
-          },
-          {
-            "id": "soil",
-            "label": "Jord",
-            "x": 245,
-            "y": 110
-          },
-          {
-            "id": "air",
-            "label": "Luft",
-            "x": 245,
-            "y": 45
-          }
-        ],
-        "edges": [
-          {
-            "a": "air",
-            "b": "leaf",
-            "label": "Gasutbyte"
-          },
-          {
-            "a": "leaf",
-            "b": "trunk",
-            "label": "Socker"
-          },
-          {
-            "a": "trunk",
-            "b": "roots",
-            "label": "Transport"
-          },
-          {
-            "a": "roots",
-            "b": "fungi",
-            "label": "Utbyte"
-          },
-          {
-            "a": "soil",
-            "b": "roots",
-            "label": "Vatten och mineraler"
-          },
-          {
-            "a": "fungi",
-            "b": "soil",
-            "label": "Näringskretslopp"
-          }
-        ],
-        "frames": [
-          {
-            "id": "leaf",
-            "title": "Ett blad",
-            "members": [
-              "leaf"
-            ],
-            "desc": "Ett blad kan studeras som en helhet med egna inre strukturer, samtidigt som det är en del av trädet."
-          },
-          {
-            "id": "organism",
-            "title": "Trädet",
-            "members": [
-              "leaf",
-              "trunk",
-              "roots"
-            ],
-            "desc": "Den här gränsen lyfter fram organismen. Den får inte beroendet av omgivningen att försvinna."
-          },
-          {
-            "id": "ecosystem",
-            "title": "Ett lokalt ekologiskt system",
-            "members": [
-              "leaf",
-              "trunk",
-              "roots",
-              "fungi",
-              "soil",
-              "air"
-            ],
-            "desc": "En vidare gräns innefattar fler utbyten. Andra faktorer, som väder och solljus, är fortfarande utelämnade."
-          }
-        ],
-        "prompt": "Vilken gräns är användbar för att undersöka ett skadat blad? Trädets hälsa? Bevarandet av en skog?"
-      },
-      {
-        "id": "community",
-        "title": "En person i överlappande gemenskaper",
-        "intro": "En person kan delta i flera gemenskaper samtidigt. Relationerna bildar inte nödvändigtvis en enda hierarki av inneslutna grupper.",
-        "nodes": [
-          {
-            "id": "person",
-            "label": "Person",
-            "x": 175,
-            "y": 110
-          },
-          {
-            "id": "family",
-            "label": "Familj",
-            "x": 80,
-            "y": 45
-          },
-          {
-            "id": "friend",
-            "label": "Vän",
-            "x": 270,
-            "y": 45
-          },
-          {
-            "id": "team",
-            "label": "Arbetslag",
-            "x": 80,
-            "y": 175
-          },
-          {
-            "id": "neighbor",
-            "label": "Granne",
-            "x": 270,
-            "y": 175
-          }
-        ],
-        "edges": [
-          {
-            "a": "person",
-            "b": "family",
-            "label": "Omsorg"
-          },
-          {
-            "a": "person",
-            "b": "friend",
-            "label": "Vänskap"
-          },
-          {
-            "a": "person",
-            "b": "team",
-            "label": "Gemensamt arbete"
-          },
-          {
-            "a": "person",
-            "b": "neighbor",
-            "label": "Lokala band"
-          },
-          {
-            "a": "friend",
-            "b": "neighbor",
-            "label": "Gemensamma intressen"
-          },
-          {
-            "a": "family",
-            "b": "neighbor",
-            "label": "Ömsesidig hjälp"
-          }
-        ],
-        "frames": [
-          {
-            "id": "home",
-            "title": "Hushåll",
-            "members": [
-              "person",
-              "family"
-            ],
-            "desc": "En hushållsgräns kan tydliggöra gemensamt ansvar och resurser."
-          },
-          {
-            "id": "work",
-            "title": "Arbetsgrupp",
-            "members": [
-              "person",
-              "team"
-            ],
-            "desc": "Personen ingår i båda grupperna. Ingen av grupperna är en delmängd av den andra."
-          },
-          {
-            "id": "local",
-            "title": "Lokalt socialt nätverk",
-            "members": [
-              "person",
-              "family",
-              "friend",
-              "neighbor"
-            ],
-            "desc": "Ett nätverk kan överskrida institutionella kategorier, men alla betydelsefulla relationer är inte lokala."
-          }
-        ],
-        "prompt": "Kan någon tillhöra flera helheter utan att någon av dem helt definierar vem personen är?"
-      },
-      {
-        "id": "water",
-        "title": "En flod över gränser",
-        "intro": "Samma flod kan beskrivas med ekologiska, administrativa eller infrastrukturella gränser. Det fiktiva exemplet visar endast några samband.",
-        "nodes": [
-          {
-            "id": "upper",
-            "label": "Övre flod",
-            "x": 80,
-            "y": 40
-          },
-          {
-            "id": "town",
-            "label": "Ort A",
-            "x": 80,
-            "y": 115
-          },
-          {
-            "id": "farm",
-            "label": "Gård",
-            "x": 80,
-            "y": 190
-          },
-          {
-            "id": "lower",
-            "label": "Nedre flod",
-            "x": 270,
-            "y": 40
-          },
-          {
-            "id": "townb",
-            "label": "Ort B",
-            "x": 270,
-            "y": 115
-          },
-          {
-            "id": "wet",
-            "label": "Våtmark",
-            "x": 270,
-            "y": 190
-          }
-        ],
-        "edges": [
-          {
-            "a": "upper",
-            "b": "lower",
-            "label": "Flodflöde"
-          },
-          {
-            "a": "upper",
-            "b": "town",
-            "label": "Vattenuttag"
-          },
-          {
-            "a": "farm",
-            "b": "lower",
-            "label": "Avrinning"
-          },
-          {
-            "a": "lower",
-            "b": "townb",
-            "label": "Vattenuttag"
-          },
-          {
-            "a": "lower",
-            "b": "wet",
-            "label": "Vattenflöde"
-          },
-          {
-            "a": "town",
-            "b": "farm",
-            "label": "Lokalt utbyte"
-          }
-        ],
-        "frames": [
-          {
-            "id": "municipal",
-            "title": "Kommun A",
-            "members": [
-              "upper",
-              "town",
-              "farm"
-            ],
-            "desc": "En administrativ gräns kan tydliggöra befogenheter, men vatten och konsekvenser korsar den."
-          },
-          {
-            "id": "watershed",
-            "title": "Avrinningsområde",
-            "members": [
-              "upper",
-              "lower",
-              "farm",
-              "wet"
-            ],
-            "desc": "En ekologisk inramning lyfter fram vattenflöden. Den kan utelämna människor och institutioner som är viktiga för beslut."
-          },
-          {
-            "id": "service",
-            "title": "Gemensam vattenförsörjning",
-            "members": [
-              "upper",
-              "lower",
-              "town",
-              "townb"
-            ],
-            "desc": "En verksamhetsgräns för samman användare och infrastruktur men lämnar vissa ekologiska konsekvenser utanför."
-          }
-        ],
-        "prompt": "Vem blir synlig eller osynlig när ansvar organiseras efter kommungränser, ekologi eller vattenförsörjning?"
-      }
-    ]
-  }
+	"en": {
+		"title": "Parts & Wholes",
+		"subtitle": "Change the boundary, not the world.",
+		"intro": "Explore three simplified systems. Choose what counts as the whole, compare it with another framing, or draw your own membership. The entities and connections stay the same.",
+		"choose": "Choose a system",
+		"frame": "Choose a boundary",
+		"custom": "Custom boundary",
+		"members": "Included entities",
+		"compare": "Compare with",
+		"none": "No comparison",
+		"inside": "Within the selected boundary",
+		"cross": "Across the selected boundary",
+		"outside": "Outside the selected boundary",
+		"both": "In both",
+		"onlyA": "Only in selected boundary",
+		"onlyB": "Only in comparison boundary",
+		"neither": "In neither",
+		"connections": "Connections",
+		"fixed": "The diagram shows membership through colored outlines, not physical borders. Connections are illustrative and unweighted; counting them does not measure importance.",
+		"question": "Reflect",
+		"notes": "Your reflection",
+		"export": "Copyable reflection",
+		"reset": "Reset this system",
+		"selected": "Selected",
+		"compared": "Comparison",
+		"empty": "No connections in this group.",
+		"customHint": "Select any entities. This constructs a model boundary; it does not establish that the resulting collection is a coherent system.",
+		"privacy": "Notes stay on this page until you leave or reset. No data is submitted.",
+		"legend": "Solid teal: selected · dashed amber: comparison · dashed line: crosses selected boundary",
+		"compareHint": "The two boundaries may overlap, be nested, or be disjoint.",
+		"cases": [
+			{
+				"id": "tree",
+				"title": "A tree and its surroundings",
+				"intro": "A tree is a recognizable organism, but its life also depends on exchanges with its surroundings. The diagram is a simplified model, not a complete ecology.",
+				"nodes": [
+					{
+						"id": "leaf",
+						"label": "Leaf",
+						"x": 105,
+						"y": 45
+					},
+					{
+						"id": "trunk",
+						"label": "Trunk",
+						"x": 105,
+						"y": 110
+					},
+					{
+						"id": "roots",
+						"label": "Roots",
+						"x": 105,
+						"y": 175
+					},
+					{
+						"id": "fungi",
+						"label": "Fungi",
+						"x": 245,
+						"y": 175
+					},
+					{
+						"id": "soil",
+						"label": "Soil",
+						"x": 245,
+						"y": 110
+					},
+					{
+						"id": "air",
+						"label": "Air",
+						"x": 245,
+						"y": 45
+					}
+				],
+				"edges": [
+					{
+						"a": "air",
+						"b": "leaf",
+						"label": "Gas exchange"
+					},
+					{
+						"a": "leaf",
+						"b": "trunk",
+						"label": "Sugars"
+					},
+					{
+						"a": "trunk",
+						"b": "roots",
+						"label": "Transport"
+					},
+					{
+						"a": "roots",
+						"b": "fungi",
+						"label": "Exchange"
+					},
+					{
+						"a": "soil",
+						"b": "roots",
+						"label": "Water & minerals"
+					},
+					{
+						"a": "fungi",
+						"b": "soil",
+						"label": "Nutrient cycling"
+					}
+				],
+				"frames": [
+					{
+						"id": "leaf",
+						"title": "A leaf",
+						"members": ["leaf"],
+						"desc": "A leaf can be studied as a whole with its own internal structures, while remaining a part of the tree."
+					},
+					{
+						"id": "organism",
+						"title": "The tree",
+						"members": ["leaf", "trunk", "roots"],
+						"desc": "This boundary foregrounds the organism. It does not make its environmental dependencies disappear."
+					},
+					{
+						"id": "ecosystem",
+						"title": "A local ecological system",
+						"members": ["leaf", "trunk", "roots", "fungi", "soil", "air"],
+						"desc": "A broader boundary includes more exchanges. Other influences, such as weather and sunlight, are still omitted."
+					}
+				],
+				"prompt": "Which boundary is useful for treating a damaged leaf? For understanding the health of the tree? For conserving a forest?"
+			},
+			{
+				"id": "community",
+				"title": "A person in overlapping communities",
+				"intro": "One person can participate in several communities at once. Their relationships do not necessarily form a single nested hierarchy.",
+				"nodes": [
+					{
+						"id": "person",
+						"label": "Person",
+						"x": 175,
+						"y": 110
+					},
+					{
+						"id": "family",
+						"label": "Family",
+						"x": 80,
+						"y": 45
+					},
+					{
+						"id": "friend",
+						"label": "Friend",
+						"x": 270,
+						"y": 45
+					},
+					{
+						"id": "team",
+						"label": "Team",
+						"x": 80,
+						"y": 175
+					},
+					{
+						"id": "neighbor",
+						"label": "Neighbor",
+						"x": 270,
+						"y": 175
+					}
+				],
+				"edges": [
+					{
+						"a": "person",
+						"b": "family",
+						"label": "Care"
+					},
+					{
+						"a": "person",
+						"b": "friend",
+						"label": "Friendship"
+					},
+					{
+						"a": "person",
+						"b": "team",
+						"label": "Shared work"
+					},
+					{
+						"a": "person",
+						"b": "neighbor",
+						"label": "Local ties"
+					},
+					{
+						"a": "friend",
+						"b": "neighbor",
+						"label": "Shared interests"
+					},
+					{
+						"a": "family",
+						"b": "neighbor",
+						"label": "Mutual help"
+					}
+				],
+				"frames": [
+					{
+						"id": "home",
+						"title": "Household",
+						"members": ["person", "family"],
+						"desc": "A household boundary can help clarify shared responsibilities and resources."
+					},
+					{
+						"id": "work",
+						"title": "Working group",
+						"members": ["person", "team"],
+						"desc": "The person is part of both groups. Neither group is a subset of the other."
+					},
+					{
+						"id": "local",
+						"title": "Local social network",
+						"members": ["person", "family", "friend", "neighbor"],
+						"desc": "A network can cross institutional categories, but not every meaningful relationship is local."
+					}
+				],
+				"prompt": "Can someone belong to several wholes without any of them fully defining who that person is?"
+			},
+			{
+				"id": "water",
+				"title": "A river across boundaries",
+				"intro": "The same river can be represented through ecological, administrative or infrastructure boundaries. This fictional example shows only a few connections.",
+				"nodes": [
+					{
+						"id": "upper",
+						"label": "Upper river",
+						"x": 80,
+						"y": 40
+					},
+					{
+						"id": "town",
+						"label": "Town A",
+						"x": 80,
+						"y": 115
+					},
+					{
+						"id": "farm",
+						"label": "Farm",
+						"x": 80,
+						"y": 190
+					},
+					{
+						"id": "lower",
+						"label": "Lower river",
+						"x": 270,
+						"y": 40
+					},
+					{
+						"id": "townb",
+						"label": "Town B",
+						"x": 270,
+						"y": 115
+					},
+					{
+						"id": "wet",
+						"label": "Wetland",
+						"x": 270,
+						"y": 190
+					}
+				],
+				"edges": [
+					{
+						"a": "upper",
+						"b": "lower",
+						"label": "River flow"
+					},
+					{
+						"a": "upper",
+						"b": "town",
+						"label": "Water intake"
+					},
+					{
+						"a": "farm",
+						"b": "lower",
+						"label": "Runoff"
+					},
+					{
+						"a": "lower",
+						"b": "townb",
+						"label": "Water intake"
+					},
+					{
+						"a": "lower",
+						"b": "wet",
+						"label": "Water flow"
+					},
+					{
+						"a": "town",
+						"b": "farm",
+						"label": "Local exchange"
+					}
+				],
+				"frames": [
+					{
+						"id": "municipal",
+						"title": "Municipality A",
+						"members": ["upper", "town", "farm"],
+						"desc": "An administrative boundary can clarify authority, but water and consequences cross it."
+					},
+					{
+						"id": "watershed",
+						"title": "Watershed",
+						"members": ["upper", "lower", "farm", "wet"],
+						"desc": "An ecological framing highlights water flows. It may leave out people and institutions essential for decisions."
+					},
+					{
+						"id": "service",
+						"title": "Shared water service",
+						"members": ["upper", "lower", "town", "townb"],
+						"desc": "A service boundary brings users and infrastructure together while leaving some ecological impacts outside."
+					}
+				],
+				"prompt": "Who gains or loses visibility when responsibility is organized around municipal, ecological or service boundaries?"
+			}
+		]
+	},
+	"sv": {
+		"title": "Delar och helheter",
+		"subtitle": "Ändra gränsen, inte världen.",
+		"intro": "Utforska tre förenklade system. Välj vad som räknas som helheten, jämför med en annan inramning eller välj egna delar. Delarna och sambanden är desamma.",
+		"choose": "Välj ett system",
+		"frame": "Välj en systemgräns",
+		"custom": "Egen gräns",
+		"members": "Delar som ingår",
+		"compare": "Jämför med",
+		"none": "Ingen jämförelse",
+		"inside": "Inom den valda gränsen",
+		"cross": "Över den valda gränsen",
+		"outside": "Utanför den valda gränsen",
+		"both": "I båda",
+		"onlyA": "Bara inom vald gräns",
+		"onlyB": "Bara inom jämförelsegräns",
+		"neither": "I ingen av dem",
+		"connections": "Samband",
+		"fixed": "Diagrammet visar tillhörighet med färgade konturer, inte fysiska gränser. Sambanden är illustrativa och oviktade; deras antal mäter inte betydelse.",
+		"question": "Reflektera",
+		"notes": "Din reflektion",
+		"export": "Reflektion att kopiera",
+		"reset": "Återställ systemet",
+		"selected": "Vald",
+		"compared": "Jämförelse",
+		"empty": "Inga samband i denna grupp.",
+		"customHint": "Välj valfria delar. Det skapar en modellgräns, men visar inte att samlingen verkligen är ett sammanhängande system.",
+		"privacy": "Anteckningar stannar på sidan tills du lämnar den eller återställer. Inga uppgifter skickas.",
+		"legend": "Heldragen turkos: vald · streckad bärnsten: jämförelse · streckat samband: korsar vald gräns",
+		"compareHint": "Gränserna kan överlappa, vara inneslutna i varandra eller vara åtskilda.",
+		"cases": [
+			{
+				"id": "tree",
+				"title": "Ett träd och dess omgivning",
+				"intro": "Ett träd är en urskiljbar organism, men dess liv är också beroende av utbyten med omgivningen. Diagrammet är en förenklad modell, inte en fullständig ekologi.",
+				"nodes": [
+					{
+						"id": "leaf",
+						"label": "Blad",
+						"x": 105,
+						"y": 45
+					},
+					{
+						"id": "trunk",
+						"label": "Stam",
+						"x": 105,
+						"y": 110
+					},
+					{
+						"id": "roots",
+						"label": "Rötter",
+						"x": 105,
+						"y": 175
+					},
+					{
+						"id": "fungi",
+						"label": "Svampar",
+						"x": 245,
+						"y": 175
+					},
+					{
+						"id": "soil",
+						"label": "Jord",
+						"x": 245,
+						"y": 110
+					},
+					{
+						"id": "air",
+						"label": "Luft",
+						"x": 245,
+						"y": 45
+					}
+				],
+				"edges": [
+					{
+						"a": "air",
+						"b": "leaf",
+						"label": "Gasutbyte"
+					},
+					{
+						"a": "leaf",
+						"b": "trunk",
+						"label": "Socker"
+					},
+					{
+						"a": "trunk",
+						"b": "roots",
+						"label": "Transport"
+					},
+					{
+						"a": "roots",
+						"b": "fungi",
+						"label": "Utbyte"
+					},
+					{
+						"a": "soil",
+						"b": "roots",
+						"label": "Vatten och mineraler"
+					},
+					{
+						"a": "fungi",
+						"b": "soil",
+						"label": "Näringskretslopp"
+					}
+				],
+				"frames": [
+					{
+						"id": "leaf",
+						"title": "Ett blad",
+						"members": ["leaf"],
+						"desc": "Ett blad kan studeras som en helhet med egna inre strukturer, samtidigt som det är en del av trädet."
+					},
+					{
+						"id": "organism",
+						"title": "Trädet",
+						"members": ["leaf", "trunk", "roots"],
+						"desc": "Den här gränsen lyfter fram organismen. Den får inte beroendet av omgivningen att försvinna."
+					},
+					{
+						"id": "ecosystem",
+						"title": "Ett lokalt ekologiskt system",
+						"members": ["leaf", "trunk", "roots", "fungi", "soil", "air"],
+						"desc": "En vidare gräns innefattar fler utbyten. Andra faktorer, som väder och solljus, är fortfarande utelämnade."
+					}
+				],
+				"prompt": "Vilken gräns är användbar för att undersöka ett skadat blad? Trädets hälsa? Bevarandet av en skog?"
+			},
+			{
+				"id": "community",
+				"title": "En person i överlappande gemenskaper",
+				"intro": "En person kan delta i flera gemenskaper samtidigt. Relationerna bildar inte nödvändigtvis en enda hierarki av inneslutna grupper.",
+				"nodes": [
+					{
+						"id": "person",
+						"label": "Person",
+						"x": 175,
+						"y": 110
+					},
+					{
+						"id": "family",
+						"label": "Familj",
+						"x": 80,
+						"y": 45
+					},
+					{
+						"id": "friend",
+						"label": "Vän",
+						"x": 270,
+						"y": 45
+					},
+					{
+						"id": "team",
+						"label": "Arbetslag",
+						"x": 80,
+						"y": 175
+					},
+					{
+						"id": "neighbor",
+						"label": "Granne",
+						"x": 270,
+						"y": 175
+					}
+				],
+				"edges": [
+					{
+						"a": "person",
+						"b": "family",
+						"label": "Omsorg"
+					},
+					{
+						"a": "person",
+						"b": "friend",
+						"label": "Vänskap"
+					},
+					{
+						"a": "person",
+						"b": "team",
+						"label": "Gemensamt arbete"
+					},
+					{
+						"a": "person",
+						"b": "neighbor",
+						"label": "Lokala band"
+					},
+					{
+						"a": "friend",
+						"b": "neighbor",
+						"label": "Gemensamma intressen"
+					},
+					{
+						"a": "family",
+						"b": "neighbor",
+						"label": "Ömsesidig hjälp"
+					}
+				],
+				"frames": [
+					{
+						"id": "home",
+						"title": "Hushåll",
+						"members": ["person", "family"],
+						"desc": "En hushållsgräns kan tydliggöra gemensamt ansvar och resurser."
+					},
+					{
+						"id": "work",
+						"title": "Arbetsgrupp",
+						"members": ["person", "team"],
+						"desc": "Personen ingår i båda grupperna. Ingen av grupperna är en delmängd av den andra."
+					},
+					{
+						"id": "local",
+						"title": "Lokalt socialt nätverk",
+						"members": ["person", "family", "friend", "neighbor"],
+						"desc": "Ett nätverk kan överskrida institutionella kategorier, men alla betydelsefulla relationer är inte lokala."
+					}
+				],
+				"prompt": "Kan någon tillhöra flera helheter utan att någon av dem helt definierar vem personen är?"
+			},
+			{
+				"id": "water",
+				"title": "En flod över gränser",
+				"intro": "Samma flod kan beskrivas med ekologiska, administrativa eller infrastrukturella gränser. Det fiktiva exemplet visar endast några samband.",
+				"nodes": [
+					{
+						"id": "upper",
+						"label": "Övre flod",
+						"x": 80,
+						"y": 40
+					},
+					{
+						"id": "town",
+						"label": "Ort A",
+						"x": 80,
+						"y": 115
+					},
+					{
+						"id": "farm",
+						"label": "Gård",
+						"x": 80,
+						"y": 190
+					},
+					{
+						"id": "lower",
+						"label": "Nedre flod",
+						"x": 270,
+						"y": 40
+					},
+					{
+						"id": "townb",
+						"label": "Ort B",
+						"x": 270,
+						"y": 115
+					},
+					{
+						"id": "wet",
+						"label": "Våtmark",
+						"x": 270,
+						"y": 190
+					}
+				],
+				"edges": [
+					{
+						"a": "upper",
+						"b": "lower",
+						"label": "Flodflöde"
+					},
+					{
+						"a": "upper",
+						"b": "town",
+						"label": "Vattenuttag"
+					},
+					{
+						"a": "farm",
+						"b": "lower",
+						"label": "Avrinning"
+					},
+					{
+						"a": "lower",
+						"b": "townb",
+						"label": "Vattenuttag"
+					},
+					{
+						"a": "lower",
+						"b": "wet",
+						"label": "Vattenflöde"
+					},
+					{
+						"a": "town",
+						"b": "farm",
+						"label": "Lokalt utbyte"
+					}
+				],
+				"frames": [
+					{
+						"id": "municipal",
+						"title": "Kommun A",
+						"members": ["upper", "town", "farm"],
+						"desc": "En administrativ gräns kan tydliggöra befogenheter, men vatten och konsekvenser korsar den."
+					},
+					{
+						"id": "watershed",
+						"title": "Avrinningsområde",
+						"members": ["upper", "lower", "farm", "wet"],
+						"desc": "En ekologisk inramning lyfter fram vattenflöden. Den kan utelämna människor och institutioner som är viktiga för beslut."
+					},
+					{
+						"id": "service",
+						"title": "Gemensam vattenförsörjning",
+						"members": ["upper", "lower", "town", "townb"],
+						"desc": "En verksamhetsgräns för samman användare och infrastruktur men lämnar vissa ekologiska konsekvenser utanför."
+					}
+				],
+				"prompt": "Vem blir synlig eller osynlig när ansvar organiseras efter kommungränser, ekologi eller vattenförsörjning?"
+			}
+		]
+	}
 }

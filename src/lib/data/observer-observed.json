@@ -1,204 +1,204 @@
 {
-  "en": {
-    "title": "Observer & Observed",
-    "subtitle": "Same world, different windows.",
-    "intro": "Compare two observations of the same simplified system. Change the observer’s position, the sampling window or the instrument. What changes in the report, and what remains unchanged in the model?",
-    "notice": "These are constructed demonstrations, not empirical studies. They explore limits of observation, not whether reality is ultimately independent of an observer. The models do not simulate an observer physically changing the system.",
-    "choose": "Choose an experiment",
-    "first": "Observer A",
-    "second": "Observer B",
-    "reference": "Reveal the model reference",
-    "hideReference": "Hide the model reference",
-    "known": "Known within this toy model",
-    "report": "Observation report",
-    "occupied": "Occupied squares in projection",
-    "samples": "Intervals observed",
-    "mean": "Mean count per observed interval",
-    "above": "Readings at or above 20.5 °C",
-    "notObserved": "Not observed",
-    "interval": "Time interval",
-    "reading": "Reading",
-    "question": "Questions to carry further",
-    "notes": "Your reflection",
-    "export": "Copyable reflection",
-    "reset": "Reset this experiment",
-    "privacy": "Notes stay in this page’s memory; leaving or reloading the page clears them. Nothing is submitted.",
-    "projectionKey": "Filled squares show where at least one cube lies along the viewing direction; they do not reveal depth.",
-    "sampleKey": "A dash means no observation, not zero crossings. Each interval has the same duration.",
-    "instrumentKey": "Ideal rounding only; no random error, calibration error or physical disturbance is modeled.",
-    "cubeCount": "Cubes in the model",
-    "coordinateKey": "Cube positions (x, y, z), in a 3 × 3 × 3 grid",
-    "referenceSample": "Complete synthetic counts",
-    "referenceMeasure": "Unrounded synthetic temperatures",
-    "difference": "Compare before drawing a conclusion",
-    "cases": [
-      {
-        "id": "viewpoint",
-        "title": "One object, several silhouettes",
-        "tag": "Position",
-        "intro": "Imagine a sculpture assembled from equal cubes. Observers look along different axes from far away, so depth is flattened into a two-dimensional silhouette. Neither observer is looking at a different sculpture.",
-        "modes": [
-          {
-            "id": "front",
-            "label": "Front (x–z)"
-          },
-          {
-            "id": "side",
-            "label": "Side (y–z)"
-          },
-          {
-            "id": "top",
-            "label": "Top (x–y)"
-          }
-        ],
-        "insight": "A silhouette can be accurate while leaving depth invisible. Even multiple silhouettes may not uniquely determine a three-dimensional object.",
-        "prompt": "What does each view establish? What remains unknown? When might another viewpoint, or a different kind of measurement, resolve the uncertainty?"
-      },
-      {
-        "id": "sampling",
-        "title": "One crossing, different hours",
-        "tag": "Access & timing",
-        "intro": "Two observers count people passing a footbridge during a fictional four-hour observation period. The eight half-hour intervals below form the complete toy dataset. One observer visits early, another later. Compare their estimates without treating unobserved intervals as zero.",
-        "modes": [
-          {
-            "id": "early",
-            "label": "First three intervals"
-          },
-          {
-            "id": "late",
-            "label": "Last three intervals"
-          },
-          {
-            "id": "all",
-            "label": "All eight intervals"
-          }
-        ],
-        "insight": "Both reports can be faithful to their samples yet give different pictures of the period. Neither short window alone establishes the pattern across all eight intervals.",
-        "prompt": "If you wanted to plan bridge maintenance, when would you observe? Whose experiences could remain invisible even in a complete count of crossings?"
-      },
-      {
-        "id": "instrument",
-        "title": "One temperature series, different instruments",
-        "tag": "Resolution",
-        "intro": "Three ideal instruments round the same synthetic temperatures to the nearest 0.1, 1 or 2 degrees Celsius. Imagine that an illustrative alert threshold is 20.5 °C. Watch how reported readings can change the number of threshold crossings.",
-        "modes": [
-          {
-            "id": "fine",
-            "label": "Nearest 0.1 °C"
-          },
-          {
-            "id": "unit",
-            "label": "Nearest 1 °C"
-          },
-          {
-            "id": "coarse",
-            "label": "Nearest 2 °C"
-          }
-        ],
-        "insight": "The measuring convention can affect decisions without changing the underlying temperatures. Finer displayed resolution does not by itself guarantee real-world accuracy.",
-        "prompt": "How much resolution is sufficient for your purpose? What should happen if a reading is near a consequential threshold? What other sources of error would matter in reality?"
-      }
-    ]
-  },
-  "sv": {
-    "title": "Observatör och observerat",
-    "subtitle": "Samma värld, olika fönster.",
-    "intro": "Jämför två observationer av samma förenklade system. Byt observatörens position, urval av tider eller mätinstrument. Vad förändras i observationen, och vad förblir oförändrat i modellen?",
-    "notice": "Detta är konstruerade demonstrationer, inte empiriska studier. De utforskar observationens begränsningar, inte huruvida verkligheten ytterst är oberoende av en observatör. Modellerna simulerar inte hur en observatör fysiskt förändrar systemet.",
-    "choose": "Välj ett experiment",
-    "first": "Observatör A",
-    "second": "Observatör B",
-    "reference": "Visa modellens referens",
-    "hideReference": "Dölj modellens referens",
-    "known": "Känt inom denna förenklade modell",
-    "report": "Observation",
-    "occupied": "Fyllda rutor i projektionen",
-    "samples": "Observerade tidsintervall",
-    "mean": "Genomsnittligt antal per observerat intervall",
-    "above": "Mätvärden på minst 20,5 °C",
-    "notObserved": "Inte observerat",
-    "interval": "Tidsintervall",
-    "reading": "Mätvärde",
-    "question": "Frågor att bära med sig",
-    "notes": "Din reflektion",
-    "export": "Kopierbar reflektion",
-    "reset": "Nollställ experimentet",
-    "privacy": "Anteckningarna finns bara i sidans minne och försvinner när du lämnar eller laddar om sidan. Inget skickas in.",
-    "projectionKey": "Fyllda rutor visar var minst en kub finns längs siktriktningen, men inte djupet.",
-    "sampleKey": "Ett streck betyder att ingen observation gjordes, inte att ingen passerade. Alla intervall är lika långa.",
-    "instrumentKey": "Endast ideal avrundning; slumpfel, kalibreringsfel och fysisk påverkan ingår inte.",
-    "cubeCount": "Kuber i modellen",
-    "coordinateKey": "Kubernas positioner (x, y, z) i ett rutnät på 3 × 3 × 3",
-    "referenceSample": "Hela den syntetiska serien",
-    "referenceMeasure": "Oavrundade syntetiska temperaturer",
-    "difference": "Jämför innan du drar en slutsats",
-    "cases": [
-      {
-        "id": "viewpoint",
-        "title": "Ett föremål, flera silhuetter",
-        "tag": "Position",
-        "intro": "Föreställ dig en skulptur av lika stora kuber. Observatörerna tittar längs olika axlar på så stort avstånd att djupet försvinner i en tvådimensionell silhuett. De betraktar samma skulptur.",
-        "modes": [
-          {
-            "id": "front",
-            "label": "Framifrån (x–z)"
-          },
-          {
-            "id": "side",
-            "label": "Från sidan (y–z)"
-          },
-          {
-            "id": "top",
-            "label": "Ovanifrån (x–y)"
-          }
-        ],
-        "insight": "En silhuett kan vara korrekt utan att visa djup. Inte ens flera silhuetter behöver entydigt bestämma ett tredimensionellt föremål.",
-        "prompt": "Vad kan varje vy fastställa? Vad förblir okänt? När skulle en annan synvinkel eller en annan sorts mätning kunna minska osäkerheten?"
-      },
-      {
-        "id": "sampling",
-        "title": "En gångbro, olika tider",
-        "tag": "Tillgång och tidpunkt",
-        "intro": "Två observatörer räknar personer som passerar en gångbro under en fiktiv fyratimmarsperiod. De åtta halvtimmesintervallen utgör hela modellens data. Den ena besöker bron tidigt, den andra sent. Jämför deras uppskattningar utan att tolka icke observerade intervall som noll.",
-        "modes": [
-          {
-            "id": "early",
-            "label": "De tre första intervallen"
-          },
-          {
-            "id": "late",
-            "label": "De tre sista intervallen"
-          },
-          {
-            "id": "all",
-            "label": "Alla åtta intervallen"
-          }
-        ],
-        "insight": "Båda rapporterna kan återge sina urval korrekt och ändå ge olika bilder av perioden. Inget av de korta urvalen räcker ensamt för att fastställa mönstret under alla åtta intervallen.",
-        "prompt": "Om du skulle planera underhåll av bron, när skulle du observera? Vems erfarenheter kan förbli osynliga även om alla passager räknas?"
-      },
-      {
-        "id": "instrument",
-        "title": "En temperaturserie, olika instrument",
-        "tag": "Upplösning",
-        "intro": "Tre ideala instrument avrundar samma syntetiska temperaturer till närmaste 0,1, 1 eller 2 grader Celsius. Föreställ dig en illustrativ larmgräns på 20,5 °C. Se hur de visade mätvärdena påverkar antalet gånger gränsen nås.",
-        "modes": [
-          {
-            "id": "fine",
-            "label": "Närmaste 0,1 °C"
-          },
-          {
-            "id": "unit",
-            "label": "Närmaste 1 °C"
-          },
-          {
-            "id": "coarse",
-            "label": "Närmaste 2 °C"
-          }
-        ],
-        "insight": "Mätkonventionen kan påverka beslut utan att temperaturerna förändras. Finare visad upplösning garanterar inte i sig bättre noggrannhet i verkligheten.",
-        "prompt": "Vilken upplösning räcker för ditt syfte? Vad bör hända om ett värde ligger nära en gräns med stora konsekvenser? Vilka andra felkällor skulle spela roll i verkligheten?"
-      }
-    ]
-  }
+	"en": {
+		"title": "Observer & Observed",
+		"subtitle": "Same world, different windows.",
+		"intro": "Compare two observations of the same simplified system. Change the observer’s position, the sampling window or the instrument. What changes in the report, and what remains unchanged in the model?",
+		"notice": "These are constructed demonstrations, not empirical studies. They explore limits of observation, not whether reality is ultimately independent of an observer. The models do not simulate an observer physically changing the system.",
+		"choose": "Choose an experiment",
+		"first": "Observer A",
+		"second": "Observer B",
+		"reference": "Reveal the model reference",
+		"hideReference": "Hide the model reference",
+		"known": "Known within this toy model",
+		"report": "Observation report",
+		"occupied": "Occupied squares in projection",
+		"samples": "Intervals observed",
+		"mean": "Mean count per observed interval",
+		"above": "Readings at or above 20.5 °C",
+		"notObserved": "Not observed",
+		"interval": "Time interval",
+		"reading": "Reading",
+		"question": "Questions to carry further",
+		"notes": "Your reflection",
+		"export": "Copyable reflection",
+		"reset": "Reset this experiment",
+		"privacy": "Notes stay in this page’s memory; leaving or reloading the page clears them. Nothing is submitted.",
+		"projectionKey": "Filled squares show where at least one cube lies along the viewing direction; they do not reveal depth.",
+		"sampleKey": "A dash means no observation, not zero crossings. Each interval has the same duration.",
+		"instrumentKey": "Ideal rounding only; no random error, calibration error or physical disturbance is modeled.",
+		"cubeCount": "Cubes in the model",
+		"coordinateKey": "Cube positions (x, y, z), in a 3 × 3 × 3 grid",
+		"referenceSample": "Complete synthetic counts",
+		"referenceMeasure": "Unrounded synthetic temperatures",
+		"difference": "Compare before drawing a conclusion",
+		"cases": [
+			{
+				"id": "viewpoint",
+				"title": "One object, several silhouettes",
+				"tag": "Position",
+				"intro": "Imagine a sculpture assembled from equal cubes. Observers look along different axes from far away, so depth is flattened into a two-dimensional silhouette. Neither observer is looking at a different sculpture.",
+				"modes": [
+					{
+						"id": "front",
+						"label": "Front (x–z)"
+					},
+					{
+						"id": "side",
+						"label": "Side (y–z)"
+					},
+					{
+						"id": "top",
+						"label": "Top (x–y)"
+					}
+				],
+				"insight": "A silhouette can be accurate while leaving depth invisible. Even multiple silhouettes may not uniquely determine a three-dimensional object.",
+				"prompt": "What does each view establish? What remains unknown? When might another viewpoint, or a different kind of measurement, resolve the uncertainty?"
+			},
+			{
+				"id": "sampling",
+				"title": "One crossing, different hours",
+				"tag": "Access & timing",
+				"intro": "Two observers count people passing a footbridge during a fictional four-hour observation period. The eight half-hour intervals below form the complete toy dataset. One observer visits early, another later. Compare their estimates without treating unobserved intervals as zero.",
+				"modes": [
+					{
+						"id": "early",
+						"label": "First three intervals"
+					},
+					{
+						"id": "late",
+						"label": "Last three intervals"
+					},
+					{
+						"id": "all",
+						"label": "All eight intervals"
+					}
+				],
+				"insight": "Both reports can be faithful to their samples yet give different pictures of the period. Neither short window alone establishes the pattern across all eight intervals.",
+				"prompt": "If you wanted to plan bridge maintenance, when would you observe? Whose experiences could remain invisible even in a complete count of crossings?"
+			},
+			{
+				"id": "instrument",
+				"title": "One temperature series, different instruments",
+				"tag": "Resolution",
+				"intro": "Three ideal instruments round the same synthetic temperatures to the nearest 0.1, 1 or 2 degrees Celsius. Imagine that an illustrative alert threshold is 20.5 °C. Watch how reported readings can change the number of threshold crossings.",
+				"modes": [
+					{
+						"id": "fine",
+						"label": "Nearest 0.1 °C"
+					},
+					{
+						"id": "unit",
+						"label": "Nearest 1 °C"
+					},
+					{
+						"id": "coarse",
+						"label": "Nearest 2 °C"
+					}
+				],
+				"insight": "The measuring convention can affect decisions without changing the underlying temperatures. Finer displayed resolution does not by itself guarantee real-world accuracy.",
+				"prompt": "How much resolution is sufficient for your purpose? What should happen if a reading is near a consequential threshold? What other sources of error would matter in reality?"
+			}
+		]
+	},
+	"sv": {
+		"title": "Observatör och observerat",
+		"subtitle": "Samma värld, olika fönster.",
+		"intro": "Jämför två observationer av samma förenklade system. Byt observatörens position, urval av tider eller mätinstrument. Vad förändras i observationen, och vad förblir oförändrat i modellen?",
+		"notice": "Detta är konstruerade demonstrationer, inte empiriska studier. De utforskar observationens begränsningar, inte huruvida verkligheten ytterst är oberoende av en observatör. Modellerna simulerar inte hur en observatör fysiskt förändrar systemet.",
+		"choose": "Välj ett experiment",
+		"first": "Observatör A",
+		"second": "Observatör B",
+		"reference": "Visa modellens referens",
+		"hideReference": "Dölj modellens referens",
+		"known": "Känt inom denna förenklade modell",
+		"report": "Observation",
+		"occupied": "Fyllda rutor i projektionen",
+		"samples": "Observerade tidsintervall",
+		"mean": "Genomsnittligt antal per observerat intervall",
+		"above": "Mätvärden på minst 20,5 °C",
+		"notObserved": "Inte observerat",
+		"interval": "Tidsintervall",
+		"reading": "Mätvärde",
+		"question": "Frågor att bära med sig",
+		"notes": "Din reflektion",
+		"export": "Kopierbar reflektion",
+		"reset": "Nollställ experimentet",
+		"privacy": "Anteckningarna finns bara i sidans minne och försvinner när du lämnar eller laddar om sidan. Inget skickas in.",
+		"projectionKey": "Fyllda rutor visar var minst en kub finns längs siktriktningen, men inte djupet.",
+		"sampleKey": "Ett streck betyder att ingen observation gjordes, inte att ingen passerade. Alla intervall är lika långa.",
+		"instrumentKey": "Endast ideal avrundning; slumpfel, kalibreringsfel och fysisk påverkan ingår inte.",
+		"cubeCount": "Kuber i modellen",
+		"coordinateKey": "Kubernas positioner (x, y, z) i ett rutnät på 3 × 3 × 3",
+		"referenceSample": "Hela den syntetiska serien",
+		"referenceMeasure": "Oavrundade syntetiska temperaturer",
+		"difference": "Jämför innan du drar en slutsats",
+		"cases": [
+			{
+				"id": "viewpoint",
+				"title": "Ett föremål, flera silhuetter",
+				"tag": "Position",
+				"intro": "Föreställ dig en skulptur av lika stora kuber. Observatörerna tittar längs olika axlar på så stort avstånd att djupet försvinner i en tvådimensionell silhuett. De betraktar samma skulptur.",
+				"modes": [
+					{
+						"id": "front",
+						"label": "Framifrån (x–z)"
+					},
+					{
+						"id": "side",
+						"label": "Från sidan (y–z)"
+					},
+					{
+						"id": "top",
+						"label": "Ovanifrån (x–y)"
+					}
+				],
+				"insight": "En silhuett kan vara korrekt utan att visa djup. Inte ens flera silhuetter behöver entydigt bestämma ett tredimensionellt föremål.",
+				"prompt": "Vad kan varje vy fastställa? Vad förblir okänt? När skulle en annan synvinkel eller en annan sorts mätning kunna minska osäkerheten?"
+			},
+			{
+				"id": "sampling",
+				"title": "En gångbro, olika tider",
+				"tag": "Tillgång och tidpunkt",
+				"intro": "Två observatörer räknar personer som passerar en gångbro under en fiktiv fyratimmarsperiod. De åtta halvtimmesintervallen utgör hela modellens data. Den ena besöker bron tidigt, den andra sent. Jämför deras uppskattningar utan att tolka icke observerade intervall som noll.",
+				"modes": [
+					{
+						"id": "early",
+						"label": "De tre första intervallen"
+					},
+					{
+						"id": "late",
+						"label": "De tre sista intervallen"
+					},
+					{
+						"id": "all",
+						"label": "Alla åtta intervallen"
+					}
+				],
+				"insight": "Båda rapporterna kan återge sina urval korrekt och ändå ge olika bilder av perioden. Inget av de korta urvalen räcker ensamt för att fastställa mönstret under alla åtta intervallen.",
+				"prompt": "Om du skulle planera underhåll av bron, när skulle du observera? Vems erfarenheter kan förbli osynliga även om alla passager räknas?"
+			},
+			{
+				"id": "instrument",
+				"title": "En temperaturserie, olika instrument",
+				"tag": "Upplösning",
+				"intro": "Tre ideala instrument avrundar samma syntetiska temperaturer till närmaste 0,1, 1 eller 2 grader Celsius. Föreställ dig en illustrativ larmgräns på 20,5 °C. Se hur de visade mätvärdena påverkar antalet gånger gränsen nås.",
+				"modes": [
+					{
+						"id": "fine",
+						"label": "Närmaste 0,1 °C"
+					},
+					{
+						"id": "unit",
+						"label": "Närmaste 1 °C"
+					},
+					{
+						"id": "coarse",
+						"label": "Närmaste 2 °C"
+					}
+				],
+				"insight": "Mätkonventionen kan påverka beslut utan att temperaturerna förändras. Finare visad upplösning garanterar inte i sig bättre noggrannhet i verkligheten.",
+				"prompt": "Vilken upplösning räcker för ditt syfte? Vad bör hända om ett värde ligger nära en gräns med stora konsekvenser? Vilka andra felkällor skulle spela roll i verkligheten?"
+			}
+		]
+	}
 }

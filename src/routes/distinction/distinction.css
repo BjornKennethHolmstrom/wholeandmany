@@ -1,18 +1,67 @@
 /* Local accents, shared experiment primitives and theme tokens. */
-.wm-distinction .wm-panel-bg {background:var(--wm-surface)}
-.wm-distinction .wm-raised-bg {background:var(--wm-surface-raised)}
-.wm-distinction .wm-gold-bg {background:var(--wm-distinction-tint)}
-.wm-distinction .wm-blue-bg {background:var(--wm-perspective-tint)}
-.wm-distinction .wm-ink {color:var(--wm-ink)}
-.wm-distinction a {text-underline-offset:3px}
-.wm-distinction .wm-choice {overflow-wrap:anywhere;max-width:100%}
-.wm-distinction .wm-choice:disabled {opacity:.55;cursor:default}
-.wm-distinction .wm-choice.small {font-size:.875rem;padding:.35rem .6rem}
-.wm-distinction .wm-field {font-weight:400}
-.wm-distinction input[type=number].wm-field {width:8rem;display:inline-block}
-.wm-distinction .range {display:block;width:100%;margin-top:.6rem;accent-color:var(--wm-accent)}
-.wm-distinction .legend {display:inline-block;width:.8rem;height:.8rem;border-radius:2px}
-.wm-distinction .region {background:var(--wm-perspective-tint);border:1px solid var(--wm-line);padding:1rem;border-radius:.8rem;min-width:0}
-.wm-distinction .region.overlap {background:var(--wm-relationship-tint)}
-.wm-distinction .region.outside,.wm-distinction .region.pending {background:var(--wm-surface-raised)}
-.wm-distinction .region.pending {border-style:dashed}
+.wm-distinction .wm-panel-bg {
+	background: var(--wm-surface);
+}
+.wm-distinction .wm-raised-bg {
+	background: var(--wm-surface-raised);
+}
+.wm-distinction .wm-gold-bg {
+	background: var(--wm-distinction-tint);
+}
+.wm-distinction .wm-blue-bg {
+	background: var(--wm-perspective-tint);
+}
+.wm-distinction .wm-ink {
+	color: var(--wm-ink);
+}
+.wm-distinction a {
+	text-underline-offset: 3px;
+}
+.wm-distinction .wm-choice {
+	overflow-wrap: anywhere;
+	max-width: 100%;
+}
+.wm-distinction .wm-choice:disabled {
+	opacity: 0.55;
+	cursor: default;
+}
+.wm-distinction .wm-choice.small {
+	font-size: 0.875rem;
+	padding: 0.35rem 0.6rem;
+}
+.wm-distinction .wm-field {
+	font-weight: 400;
+}
+.wm-distinction input[type='number'].wm-field {
+	width: 8rem;
+	display: inline-block;
+}
+.wm-distinction .range {
+	display: block;
+	width: 100%;
+	margin-top: 0.6rem;
+	accent-color: var(--wm-accent);
+}
+.wm-distinction .legend {
+	display: inline-block;
+	width: 0.8rem;
+	height: 0.8rem;
+	border-radius: 2px;
+}
+.wm-distinction .region {
+	background: var(--wm-perspective-tint);
+	border: 1px solid var(--wm-line);
+	padding: 1rem;
+	border-radius: 0.8rem;
+	min-width: 0;
+}
+.wm-distinction .region.overlap {
+	background: var(--wm-relationship-tint);
+}
+.wm-distinction .region.outside,
+.wm-distinction .region.pending {
+	background: var(--wm-surface-raised);
+}
+.wm-distinction .region.pending {
+	border-style: dashed;
+}

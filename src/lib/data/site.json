@@ -1,196 +1,194 @@
 {
-  "en": {
-    "skip": "Skip to content",
-    "explore": "Explore",
-    "about": "About",
-    "tag": "An open space for inquiry",
-    "headline": "The art of seeing more fully.",
-    "intro": "Explore different perspectives, discover unexpected relationships and question the distinctions through which we understand our world.",
-    "start": "Find something to explore",
-    "aboutLink": "What guides this project?",
-    "three": "Three ways to inquire",
-    "threeDesc": "Start anywhere. Each environment opens a different window onto the same world.",
-    "visit": "Explore",
-    "status": "Migration in progress",
-    "statusBody": "This environment was developed on Spiralize. Its experiments will be brought here in the next stage; for now, you can explore the existing version there.",
-    "original": "Visit the existing environment on Spiralize",
-    "back": "All environments",
-    "curiosity": "Curiosity is enough.",
-    "curiosityBody": "No required beliefs. No stages to attain. No predetermined conclusions. Just an invitation to explore.",
-    "motto": "The whole need not diminish the many. The many need not diminish the whole.",
-    "footer": "An evolving experiment in inquiry",
-    "aboutTitle": "A space for inquiry, experience and discovery.",
-    "aboutIntro": "Whole & Many explores how we see, how things relate, how we draw distinctions and how we inquire. It grew out of experiments on Spiralize, and invites many ways of investigating reality without demanding a shared worldview.",
-    "principlesTitle": "What guides us",
-    "principles": [
-      [
-        "Openness",
-        "Make room for different worldviews, and for questions that remain unanswered."
-      ],
-      [
-        "Discernment",
-        "Distinguish evidence, interpretation, illustration and speculation."
-      ],
-      [
-        "Integration",
-        "Explore relationships without forcing agreement or dissolving real differences."
-      ],
-      [
-        "Care",
-        "Attend to consequences and people, without confusing understanding with endorsement."
-      ],
-      [
-        "Play",
-        "Make room for curiosity, creativity and wonder."
-      ]
-    ],
-    "aboutEnd": "The experiments are invitations, not assessments of maturity or prescriptions for how to live.",
-    "labs": [
-      {
-        "id": "perspective",
-        "title": "Perspective Lab",
-        "question": "How do we see?",
-        "desc": "Encounter different values, viewpoints and ways of observing the same reality.",
-        "wings": [
-          "Dilemmas",
-          "Observer & Observed"
-        ],
-        "source": "https://spiralize.org/lab/"
-      },
-      {
-        "id": "paradox",
-        "title": "Paradox Playground",
-        "question": "How do things relate?",
-        "desc": "Play with opposites, tensions, complementarities and the possibilities between them.",
-        "wings": [
-          "Navigate",
-          "Interrelate",
-          "Contemplate"
-        ],
-        "source": "https://spiralize.org/paradox/"
-      },
-      {
-        "id": "distinction",
-        "title": "Distinction Lab",
-        "question": "How do we differentiate?",
-        "desc": "Investigate categories, boundaries, identity and the relationship between parts and wholes.",
-        "wings": [
-          "Experiments",
-          "Canvas",
-          "Parts & Wholes",
-          "Maps & Reality"
-        ],
-        "source": "https://spiralize.org/distinction/"
-      },
-      {
-        "id": "garden",
-        "title": "Inquiry Garden",
-        "question": "How do we discover?",
-        "desc": "Cultivate open questions through thought, experience, imagination and reflection.",
-        "wings": [
-          "Living Questions",
-          "Possibilities"
-        ]
-      }
-    ],
-    "four": "Four ways to inquire",
-    "fourDesc": "Start anywhere. Each environment opens a different window onto the world and our experience of it."
-  },
-  "sv": {
-    "skip": "Hoppa till innehållet",
-    "explore": "Utforska",
-    "about": "Om",
-    "tag": "En öppen plats för utforskande",
-    "headline": "Konsten att se mer av helheten.",
-    "intro": "Utforska olika perspektiv, upptäck oväntade samband och ifrågasätt de distinktioner genom vilka vi förstår vår värld.",
-    "start": "Hitta något att utforska",
-    "aboutLink": "Vad vägleder projektet?",
-    "three": "Tre sätt att utforska",
-    "threeDesc": "Börja var du vill. Varje miljö öppnar ett annat fönster mot samma värld.",
-    "visit": "Utforska",
-    "status": "Flytt pågår",
-    "statusBody": "Den här miljön utvecklades på Spiralize. Experimenten flyttas hit i nästa steg; tills dess kan du utforska den befintliga versionen där.",
-    "original": "Besök den befintliga miljön på Spiralize",
-    "back": "Alla miljöer",
-    "curiosity": "Nyfikenhet räcker.",
-    "curiosityBody": "Inga trosföreställningar krävs. Inga stadier att uppnå. Inga förutbestämda slutsatser. Bara en inbjudan att utforska.",
-    "motto": "Helheten behöver inte förminska mångfalden. Mångfalden behöver inte förminska helheten.",
-    "footer": "Ett växande experiment i utforskande",
-    "aboutTitle": "En plats för frågor, erfarenhet och upptäckter.",
-    "aboutIntro": "Whole & Many utforskar hur vi ser, hur saker förhåller sig till varandra, hur vi gör åtskillnader och hur vi undersöker det vi möter. Projektet växte fram ur experiment på Spiralize och välkomnar många sätt att undersöka verkligheten, utan krav på en gemensam världsbild.",
-    "principlesTitle": "Vad vägleder oss",
-    "principles": [
-      [
-        "Öppenhet",
-        "Ge utrymme för olika världsbilder och för frågor som förblir obesvarade."
-      ],
-      [
-        "Urskillning",
-        "Skilj mellan evidens, tolkning, illustration och spekulation."
-      ],
-      [
-        "Integration",
-        "Utforska samband utan att tvinga fram enighet eller upplösa verkliga skillnader."
-      ],
-      [
-        "Omsorg",
-        "Var uppmärksam på människor och konsekvenser, utan att förväxla förståelse med godkännande."
-      ],
-      [
-        "Lekfullhet",
-        "Ge utrymme för nyfikenhet, kreativitet och förundran."
-      ]
-    ],
-    "aboutEnd": "Experimenten är inbjudningar, inte mätningar av mognad eller föreskrifter om hur man bör leva.",
-    "labs": [
-      {
-        "id": "perspective",
-        "title": "Perspektivlabbet",
-        "question": "Hur ser vi?",
-        "desc": "Möt olika värderingar, synsätt och sätt att observera samma verklighet.",
-        "wings": [
-          "Dilemman",
-          "Observatör och observerat"
-        ],
-        "source": "https://spiralize.org/lab/"
-      },
-      {
-        "id": "paradox",
-        "title": "Paradoxverkstaden",
-        "question": "Hur förhåller sig saker till varandra?",
-        "desc": "Lek med motsatser, spänningar, komplementaritet och möjligheterna däremellan.",
-        "wings": [
-          "Navigera",
-          "Samspel",
-          "Kontemplera"
-        ],
-        "source": "https://spiralize.org/paradox/"
-      },
-      {
-        "id": "distinction",
-        "title": "Distinktionslabbet",
-        "question": "Hur skiljer vi saker åt?",
-        "desc": "Undersök kategorier, gränser, identitet och relationen mellan delar och helheter.",
-        "wings": [
-          "Experiment",
-          "Canvas",
-          "Delar och helheter",
-          "Kartor och verklighet"
-        ],
-        "source": "https://spiralize.org/distinction/"
-      },
-      {
-        "id": "garden",
-        "title": "Utforskandets trädgård",
-        "question": "Hur upptäcker vi?",
-        "desc": "Odla öppna frågor genom tanke, erfarenhet, fantasi och reflektion.",
-        "wings": [
-          "Levande frågor",
-          "Möjligheter"
-        ]
-      }
-    ],
-    "four": "Fyra sätt att utforska",
-    "fourDesc": "Börja var du vill. Varje miljö öppnar ett annat fönster mot världen och vår upplevelse av den."
-  }
+	"en": {
+		"skip": "Skip to content",
+		"explore": "Explore",
+		"about": "About",
+		"tag": "An open space for inquiry",
+		"headline": "The art of seeing more fully.",
+		"intro": "Explore different perspectives, discover unexpected relationships and question the distinctions through which we understand our world.",
+		"start": "Find something to explore",
+		"aboutLink": "What guides this project?",
+		"visit": "Explore",
+		"back": "All environments",
+		"curiosity": "Curiosity is enough.",
+		"curiosityBody": "No required beliefs. No stages to attain. No predetermined conclusions. Just an invitation to explore.",
+		"motto": "The whole need not diminish the many. The many need not diminish the whole.",
+		"footer": "An evolving experiment in inquiry",
+		"notFoundTitle": "This page could not be found.",
+		"notFoundBody": "The address may be mistyped, or the page may have moved. You can start again from the beginning.",
+		"notFoundHome": "Back to Whole & Many",
+		"aboutTitle": "A space for inquiry, experience and discovery.",
+		"aboutIntro": "Whole & Many explores how we see, how things relate, how we draw distinctions and how we inquire. It grew out of experiments on Spiralize, and invites many ways of investigating reality without demanding a shared worldview.",
+		"principlesTitle": "What guides us",
+		"principles": [
+			[
+				"Openness",
+				"Make room for different worldviews, and for questions that remain unanswered."
+			],
+			[
+				"Discernment",
+				"Distinguish evidence, interpretation, illustration and speculation."
+			],
+			[
+				"Integration",
+				"Explore relationships without forcing agreement or dissolving real differences."
+			],
+			[
+				"Care",
+				"Attend to consequences and people, without confusing understanding with endorsement."
+			],
+			[
+				"Play",
+				"Make room for curiosity, creativity and wonder."
+			]
+		],
+		"aboutEnd": "The experiments are invitations, not assessments of maturity or prescriptions for how to live.",
+		"labs": [
+			{
+				"id": "perspective",
+				"page": "perspective",
+				"title": "Perspective Lab",
+				"question": "How do we see?",
+				"desc": "Encounter different values, viewpoints and ways of observing the same reality.",
+				"wings": [
+					"Dilemmas",
+					"Observer & Observed"
+				]
+			},
+			{
+				"id": "paradox",
+				"page": "paradox",
+				"title": "Paradox Playground",
+				"question": "How do things relate?",
+				"desc": "Play with opposites, tensions, complementarities and the possibilities between them.",
+				"wings": [
+					"Navigate",
+					"Interrelate",
+					"Contemplate"
+				]
+			},
+			{
+				"id": "distinction",
+				"page": "distinction",
+				"title": "Distinction Lab",
+				"question": "How do we differentiate?",
+				"desc": "Investigate categories, boundaries, identity and the relationship between parts and wholes.",
+				"wings": [
+					"Experiments",
+					"Canvas",
+					"Parts & Wholes",
+					"Maps & Reality"
+				]
+			},
+			{
+				"id": "garden",
+				"title": "Inquiry Garden",
+				"question": "How do we discover?",
+				"desc": "Cultivate open questions through thought, experience, imagination and reflection.",
+				"wings": [
+					"Living Questions",
+					"Possibilities"
+				],
+				"page": "garden"
+			}
+		],
+		"four": "Four ways to inquire",
+		"fourDesc": "Start anywhere. Each environment opens a different window onto the world and our experience of it."
+	},
+	"sv": {
+		"skip": "Hoppa till innehållet",
+		"explore": "Utforska",
+		"about": "Om",
+		"tag": "En öppen plats för utforskande",
+		"headline": "Konsten att se mer av helheten.",
+		"intro": "Utforska olika perspektiv, upptäck oväntade samband och ifrågasätt de distinktioner genom vilka vi förstår vår värld.",
+		"start": "Hitta något att utforska",
+		"aboutLink": "Vad vägleder projektet?",
+		"visit": "Utforska",
+		"back": "Alla miljöer",
+		"curiosity": "Nyfikenhet räcker.",
+		"curiosityBody": "Inga trosföreställningar krävs. Inga stadier att uppnå. Inga förutbestämda slutsatser. Bara en inbjudan att utforska.",
+		"motto": "Helheten behöver inte förminska mångfalden. Mångfalden behöver inte förminska helheten.",
+		"footer": "Ett växande experiment i utforskande",
+		"notFoundTitle": "Sidan kunde inte hittas.",
+		"notFoundBody": "Adressen kan vara felskriven, eller så har sidan flyttats. Du kan börja om från början.",
+		"notFoundHome": "Tillbaka till Whole & Many",
+		"aboutTitle": "En plats för frågor, erfarenhet och upptäckter.",
+		"aboutIntro": "Whole & Many utforskar hur vi ser, hur saker förhåller sig till varandra, hur vi gör åtskillnader och hur vi undersöker det vi möter. Projektet växte fram ur experiment på Spiralize och välkomnar många sätt att undersöka verkligheten, utan krav på en gemensam världsbild.",
+		"principlesTitle": "Vad vägleder oss",
+		"principles": [
+			[
+				"Öppenhet",
+				"Ge utrymme för olika världsbilder och för frågor som förblir obesvarade."
+			],
+			[
+				"Urskillning",
+				"Skilj mellan evidens, tolkning, illustration och spekulation."
+			],
+			[
+				"Integration",
+				"Utforska samband utan att tvinga fram enighet eller upplösa verkliga skillnader."
+			],
+			[
+				"Omsorg",
+				"Var uppmärksam på människor och konsekvenser, utan att förväxla förståelse med godkännande."
+			],
+			[
+				"Lekfullhet",
+				"Ge utrymme för nyfikenhet, kreativitet och förundran."
+			]
+		],
+		"aboutEnd": "Experimenten är inbjudningar, inte mätningar av mognad eller föreskrifter om hur man bör leva.",
+		"labs": [
+			{
+				"id": "perspective",
+				"page": "perspective",
+				"title": "Perspektivlabbet",
+				"question": "Hur ser vi?",
+				"desc": "Möt olika värderingar, synsätt och sätt att observera samma verklighet.",
+				"wings": [
+					"Dilemman",
+					"Observatör och observerat"
+				]
+			},
+			{
+				"id": "paradox",
+				"page": "paradox",
+				"title": "Paradoxverkstaden",
+				"question": "Hur förhåller sig saker till varandra?",
+				"desc": "Lek med motsatser, spänningar, komplementaritet och möjligheterna däremellan.",
+				"wings": [
+					"Navigera",
+					"Samspel",
+					"Kontemplera"
+				]
+			},
+			{
+				"id": "distinction",
+				"page": "distinction",
+				"title": "Distinktionslabbet",
+				"question": "Hur skiljer vi saker åt?",
+				"desc": "Undersök kategorier, gränser, identitet och relationen mellan delar och helheter.",
+				"wings": [
+					"Experiment",
+					"Canvas",
+					"Delar och helheter",
+					"Kartor och verklighet"
+				]
+			},
+			{
+				"id": "garden",
+				"title": "Utforskandets trädgård",
+				"question": "Hur upptäcker vi?",
+				"desc": "Odla öppna frågor genom tanke, erfarenhet, fantasi och reflektion.",
+				"wings": [
+					"Levande frågor",
+					"Möjligheter"
+				],
+				"page": "garden"
+			}
+		],
+		"four": "Fyra sätt att utforska",
+		"fourDesc": "Börja var du vill. Varje miljö öppnar ett annat fönster mot världen och vår upplevelse av den."
+	}
 }

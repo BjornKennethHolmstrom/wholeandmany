@@ -1,5 +1,7 @@
 <script lang="ts">
-  import { asset, resolve } from '$app/paths';
+  import Seo from '../../lib/components/Seo.svelte';
+  import { asset } from '$app/paths';
+  import DeepLink from '../../lib/components/DeepLink.svelte';
   import { language } from '../../lib/stores/language';
   import content from '../../lib/data/site.json';
 
@@ -60,20 +62,12 @@
     }
   };
 
-  const websites = {
-    spiralize: 'https://spiralize.org/',
-    personal: 'https://bjornkennethholmstrom.org/',
-    nondualize: 'https://nondualize.org/'
-  };
 
   let t = $derived(content[$language]);
   let a = $derived(about[$language]);
 </script>
 
-<svelte:head>
-  <title>{t.about} — Whole &amp; Many</title>
-  <meta name="description" content={t.aboutIntro} />
-</svelte:head>
+<Seo title={`${t.about} — Whole & Many`} description={t.aboutIntro} />
 
 <article class="wm-wrap wm-inner about-page">
   <header>
@@ -121,7 +115,7 @@
     <h2 id="related-title">{a.relatedTitle}</h2>
     <p>{a.relatedIntro}</p>
     <div class="related-grid">
-      <a class="related-card" href={websites.spiralize}>
+      <a class="related-card" href="https://spiralize.org/">
         <span class="logo-tile">
           <img src={asset('spiralize-logo.svg')} alt="" width="64" height="64" loading="lazy" />
         </span>
@@ -129,7 +123,7 @@
         <p>{a.spiral}</p>
         <span class="related-visit">{a.visit} <span aria-hidden="true">↗</span></span>
       </a>
-      <a class="related-card" href={websites.personal}>
+      <a class="related-card" href="https://bjornkennethholmstrom.org/">
         <span class="logo-tile">
           <img src={asset('bkh-logo.svg')} alt="" width="64" height="64" loading="lazy" />
         </span>
@@ -139,17 +133,17 @@
       </a>
     </div>
     <p class="related-note">
-      {a.nondualLead} <a class="wm-text-link" href={websites.nondualize}>Nondualize</a>.
+      {a.nondualLead} <a class="wm-text-link" href="https://nondualize.org/">Nondualize</a>.
     </p>
   </section>
 
   <section class="feedback" aria-labelledby="feedback-title">
     <h2 id="feedback-title">{a.feedbackTitle}</h2>
     <p>{a.feedback}</p>
-    <a class="wm-text-link" href={websites.personal}>{a.feedbackLink} <span aria-hidden="true">↗</span></a>
+    <a class="wm-text-link" href="https://bjornkennethholmstrom.org/">{a.feedbackLink} <span aria-hidden="true">↗</span></a>
   </section>
 
-  <a class="wm-text-link" href={`${resolve('/')}#explore`}>← {t.back}</a>
+  <DeepLink page="explore" class="wm-text-link">← {t.back}</DeepLink>
 </article>
 
 <style>

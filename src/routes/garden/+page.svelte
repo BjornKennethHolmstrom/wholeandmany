@@ -1,4 +1,6 @@
 <script lang="ts">
+  import DeepLink from '../../lib/components/DeepLink.svelte';
+  import Seo from '../../lib/components/Seo.svelte';
   import { resolve } from '$app/paths';
   import { language } from '../../lib/stores/language';
   import { gardenText, questionIds } from '../../lib/data/garden';
@@ -7,14 +9,11 @@
   let possibilities = $derived(possibilitiesText[$language]);
 </script>
 
-<svelte:head>
-  <title>{t.name} — Whole &amp; Many</title>
-  <meta name="description" content={t.intro} />
-</svelte:head>
+<Seo title={`${t.name} — Whole & Many`} description={t.intro} />
 
 <div class="wm-wrap garden-page">
   <nav class="garden-nav" aria-label={$language === 'sv' ? 'Relaterade sidor' : 'Related pages'}>
-    <a href={`${resolve('/')}#explore`}>{t.all}</a>
+    <DeepLink page="explore">{t.all}</DeepLink>
   </nav>
   <header class="garden-hero">
     <svg viewBox="0 0 200 160" class="garden-flower" aria-hidden="true">

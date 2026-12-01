@@ -1,16 +1,65 @@
 /* Playground-specific semantic surfaces; shared controls from experiments.css. */
-.wm-paradox .paradox-surface { background:var(--wm-surface); }
-.wm-paradox .paradox-raised { background:var(--wm-surface-raised); }
-.wm-paradox .paradox-ink { color:var(--wm-ink); }
-.wm-paradox .paradox-tint-blue { background:var(--wm-perspective-tint); }
-.wm-paradox .paradox-tint-green { background:var(--wm-relationship-tint); }
-.wm-paradox .paradox-tint-gold { background:var(--wm-distinction-tint); }
-.wm-paradox .paradox-tint-violet { background:var(--wm-closing); }
-.wm-paradox .pole { background:var(--wm-perspective-tint); border-color:var(--wm-line); color:var(--wm-perspective); }
-.wm-paradox .pole.second { background:var(--wm-relationship-tint); color:var(--wm-relationship); }
-.wm-paradox .eyebrow { font-size:.75rem; font-weight:650; text-transform:uppercase; letter-spacing:.045em; color:var(--wm-muted); }
-.wm-paradox .paradox-symbol { display:grid;place-items:center;flex-shrink:0;width:3rem;height:3rem;border-radius:1rem;background:var(--wm-tint);color:var(--wm-accent);font-size:1.8rem; }
-.wm-paradox .wm-step { font-size:.8rem; padding:.45rem .65rem; }
-.wm-paradox .wm-choice:disabled { opacity:.5; cursor:default; }
-.wm-paradox.wm-contemplate { --wm-accent:var(--wm-contemplation); --wm-tint:var(--wm-closing); }
-.wm-paradox .wing { min-width:0; overflow-wrap:anywhere; }
+.wm-paradox .paradox-surface {
+	background: var(--wm-surface);
+}
+.wm-paradox .paradox-raised {
+	background: var(--wm-surface-raised);
+}
+.wm-paradox .paradox-ink {
+	color: var(--wm-ink);
+}
+.wm-paradox .paradox-tint-blue {
+	background: var(--wm-perspective-tint);
+}
+.wm-paradox .paradox-tint-green {
+	background: var(--wm-relationship-tint);
+}
+.wm-paradox .paradox-tint-gold {
+	background: var(--wm-distinction-tint);
+}
+.wm-paradox .paradox-tint-violet {
+	background: var(--wm-closing);
+}
+.wm-paradox .pole {
+	background: var(--wm-perspective-tint);
+	border-color: var(--wm-line);
+	color: var(--wm-perspective);
+}
+.wm-paradox .pole.second {
+	background: var(--wm-relationship-tint);
+	color: var(--wm-relationship);
+}
+.wm-paradox .eyebrow {
+	font-size: 0.75rem;
+	font-weight: 650;
+	text-transform: uppercase;
+	letter-spacing: 0.045em;
+	color: var(--wm-muted);
+}
+.wm-paradox .paradox-symbol {
+	display: grid;
+	place-items: center;
+	flex-shrink: 0;
+	width: 3rem;
+	height: 3rem;
+	border-radius: 1rem;
+	background: var(--wm-tint);
+	color: var(--wm-accent);
+	font-size: 1.8rem;
+}
+.wm-paradox .wm-step {
+	font-size: 0.8rem;
+	padding: 0.45rem 0.65rem;
+}
+.wm-paradox .wm-choice:disabled {
+	opacity: 0.5;
+	cursor: default;
+}
+.wm-paradox.wm-contemplate {
+	--wm-accent: var(--wm-contemplation);
+	--wm-tint: var(--wm-closing);
+}
+.wm-paradox .wing {
+	min-width: 0;
+	overflow-wrap: anywhere;
+}
