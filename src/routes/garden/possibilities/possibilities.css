@@ -1,0 +1,31 @@
+.possibility-mark { display: block; width: min(100%, 150px); height: auto; margin: 0 auto 16px; color: var(--garden-accent); }
+.possibility-activities .garden-choice { flex: 1 1 180px; }
+.possibility-workspace h2 { font-size: clamp(1.8rem, 4vw, 2.6rem); }
+.possibility-workspace .possibility-intro { color: var(--wm-muted); margin-bottom: 28px; }
+.possibility-workspace .possibility-context { margin: 16px 0 24px; color: var(--wm-muted); }
+.possibility-premises .garden-choice { flex: 1 1 160px; }
+.possibility-result { margin-top: 24px; }
+.possibility-contrast { display: grid; grid-template-columns: minmax(0, 1fr) 44px minmax(0, 1fr); align-items: center; gap: 12px; margin-bottom: 20px; }
+.possibility-premise, .possibility-alternative { padding: 18px; border: 1px solid var(--wm-line); border-radius: 12px; min-width: 0; align-self: stretch; }
+.possibility-premise { background: var(--wm-paper); }
+.possibility-alternative { background: var(--wm-relationship-tint); border-color: var(--wm-relationship); }
+.possibility-alternative .wm-eyebrow { color: var(--wm-relationship); }
+.possibility-contrast p:last-child { margin-bottom: 0; }
+.possibility-arrow { width: 44px; height: 44px; color: var(--garden-accent); }
+.possibility-combine-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.possibility-column { flex-direction: column; }
+.possibility-column .garden-choice { width: 100%; }
+.possibility-merge { display: block; width: min(100%, 250px); height: auto; margin: 0 auto 16px; color: var(--garden-accent); }
+.possibility-carry { display: inline-flex; gap: 12px; align-items: center; margin-top: 18px; }
+.possibility-carry:disabled { opacity: .6; cursor: not-allowed; }
+.possibility-inspiration { margin-bottom: 24px; }
+.possibility-fields { display: grid; gap: 22px; }
+.possibility-field label { display: block; font-weight: 650; color: var(--wm-ink); margin-bottom: 6px; }
+.possibility-field p { color: var(--wm-muted); font-size: .9rem; margin-bottom: 9px; }
+.possibility-field textarea { display: block; box-sizing: border-box; width: 100%; min-width: 0; resize: vertical; border: 1px solid var(--wm-control-line); border-radius: 10px; padding: 12px; background: var(--wm-paper); color: var(--wm-ink); font: inherit; }
+.possibility-field textarea::placeholder { color: var(--wm-muted); opacity: 1; }
+@media (max-width: 560px) {
+  .possibility-contrast, .possibility-combine-grid { grid-template-columns: minmax(0, 1fr); }
+  .possibility-arrow { margin: auto; transform: rotate(90deg); }
+  .possibility-column .garden-choice { flex: 0 1 auto; }
+}

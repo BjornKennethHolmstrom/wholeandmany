@@ -32,6 +32,7 @@
   <nav class="garden-nav" aria-label={$language === 'sv' ? 'Relaterade sidor' : 'Related pages'}>
     <a href={`${resolve('/')}#explore`}>{t.all}</a>
     <a href={resolve('/garden')}>{t.gardenLink}</a>
+    <a href={resolve('/garden/possibilities')}>{$language === 'sv' ? 'Möjligheter' : 'Possibilities'}</a>
   </nav>
   <header class="garden-hero garden-hero-small">
     <p class="wm-eyebrow">{t.name}</p>

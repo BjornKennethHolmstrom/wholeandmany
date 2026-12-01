@@ -2,7 +2,9 @@
   import { resolve } from '$app/paths';
   import { language } from '../../lib/stores/language';
   import { gardenText, questionIds } from '../../lib/data/garden';
+  import { possibilitiesText, activityIds } from '../../lib/data/possibilities';
   let t = $derived(gardenText[$language]);
+  let possibilities = $derived(possibilitiesText[$language]);
 </script>
 
 <svelte:head>
@@ -35,6 +37,16 @@
       {/each}
     </ul>
     <a class="wm-button" href={resolve('/garden/living')}>{t.enter} <span aria-hidden="true">→</span></a>
+  </section>
+  <section class="garden-panel" aria-labelledby="possibilities-title">
+    <h2 id="possibilities-title">{possibilities.name}</h2>
+    <p>{possibilities.gardenIntro}</p>
+    <ul class="garden-question-list">
+      {#each activityIds as id (id)}
+        <li>{possibilities.activities[id].title}</li>
+      {/each}
+    </ul>
+    <a class="wm-button" href={resolve('/garden/possibilities')}>{possibilities.enter} <span aria-hidden="true">→</span></a>
   </section>
   <p class="garden-rhythm">{t.rhythm}</p>
 </div>
